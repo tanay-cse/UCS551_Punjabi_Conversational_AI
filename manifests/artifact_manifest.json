@@ -1,7 +1,7 @@
 {
-  "manifest_version": "1.1.0",
-  "last_updated": "2026-12-21T00:42:00+05:30",
-  "authoritative_methodology_version": "P0-v1.0",
+  "manifest_version": "1.2.1",
+  "last_updated": "2026-12-21T01:40:00+05:30",
+  "authoritative_methodology_version": "P0-v1.0 + Hybrid Amendment v1.0 / Schema v2.0 (Frozen)",
   "phase_roadmap": "P0-P11",
   "artifacts": [
     {
@@ -33,7 +33,9 @@
       "version": "1.0.0",
       "size_bytes": 4756,
       "sha256": "bb4eac3711d03bd47c042cad98b42a36d6b667f070f7c539ed6f1a362d018ef7",
-      "input_dependencies": ["Lab-Assignment-Mini-Project-UCS551.pdf"],
+      "input_dependencies": [
+        "Lab-Assignment-Mini-Project-UCS551.pdf"
+      ],
       "creation_or_modification_status": "Recovered",
       "approval_freeze_status": "Frozen (superseded where noted by literature_verification_addendum.md)"
     },
@@ -44,7 +46,9 @@
       "version": "1.0.0",
       "size_bytes": 3335,
       "sha256": "d604462cc9f15cc86d728d6a163a427291b029e4e6b3f82a3cebf4bfb539784c",
-      "input_dependencies": ["Lab-Assignment-Mini-Project-UCS551.pdf"],
+      "input_dependencies": [
+        "Lab-Assignment-Mini-Project-UCS551.pdf"
+      ],
       "creation_or_modification_status": "Recovered",
       "approval_freeze_status": "Frozen"
     },
@@ -55,7 +59,9 @@
       "version": "1.0.0",
       "size_bytes": 3295,
       "sha256": "64c34f47675911c24ccca17a57bee1d27c8b40a8bb000bb3e1cc4d197a51de91",
-      "input_dependencies": ["docs/phase1/01_literature_review_and_gap.md"],
+      "input_dependencies": [
+        "docs/phase1/01_literature_review_and_gap.md"
+      ],
       "creation_or_modification_status": "Recovered",
       "approval_freeze_status": "Frozen (amended by p0_methodological_amendment.md)"
     },
@@ -109,7 +115,9 @@
       "version": "1.0.0",
       "size_bytes": 4033,
       "sha256": "a0a45d1a934af89eb58006592f5373f6053229a7d7b6597f2ed32a98fcc5549e",
-      "input_dependencies": ["Lab-Assignment-Mini-Project-UCS551.pdf"],
+      "input_dependencies": [
+        "Lab-Assignment-Mini-Project-UCS551.pdf"
+      ],
       "creation_or_modification_status": "Recovered",
       "approval_freeze_status": "Frozen (phase numbering reconciled in project_status.md)"
     },
@@ -131,7 +139,10 @@
       "version": "1.1.0",
       "size_bytes": 3702,
       "sha256": "6484e82ab9a885a4311445e5df3315ad4cbc9ac692699c618fdd109a5dd8ce23",
-      "input_dependencies": ["Lab-Assignment-Mini-Project-UCS551.pdf", "docs/p0_methodological_amendment.md"],
+      "input_dependencies": [
+        "Lab-Assignment-Mini-Project-UCS551.pdf",
+        "docs/p0_methodological_amendment.md"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -142,7 +153,11 @@
       "version": "1.1.0",
       "size_bytes": 3647,
       "sha256": "8cb253ba645c8dabb5f0539911480bceca0796576aff67bea6a39df54f27e2b5",
-      "input_dependencies": ["docs/phase1/*", "docs/p0_methodological_amendment.md", "docs/literature_verification_addendum.md"],
+      "input_dependencies": [
+        "docs/phase1/*",
+        "docs/p0_methodological_amendment.md",
+        "docs/literature_verification_addendum.md"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -150,10 +165,14 @@
       "path": "docs/requirement_traceability.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.1.0",
-      "size_bytes": 4191,
-      "sha256": "6420071f3ca5ba36e5d0663747376085694bf01dbb80e4dab2568aaaa8fe3eb2",
-      "input_dependencies": ["Lab-Assignment-Mini-Project-UCS551.pdf", "docs/p0_methodological_amendment.md"],
+      "version": "1.2.0",
+      "size_bytes": 4300,
+      "sha256": "da33847fb1234c6b830d49ef09044f0fe2f7fbd613f80e6c1eff94b7db8893fa",
+      "input_dependencies": [
+        "Lab-Assignment-Mini-Project-UCS551.pdf",
+        "docs/p0_methodological_amendment.md",
+        "docs/p0_hybrid_dataset_amendment_v1.md"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -161,10 +180,13 @@
       "path": "docs/project_status.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.1.0",
-      "size_bytes": 2069,
-      "sha256": "9ce54623a95c59e0d23a9527a7fa502b23328887aa4b475ed006192698491ac2",
-      "input_dependencies": ["docs/phase1/07_repo_structure_and_time_budget.md"],
+      "version": "1.2.0",
+      "size_bytes": 2062,
+      "sha256": "851b9f20da111250a1aba9eee41aabce68d11736d5ee32bfc647fbd2b833946b",
+      "input_dependencies": [
+        "docs/phase1/07_repo_structure_and_time_budget.md",
+        "docs/p0_hybrid_dataset_amendment_v1.md"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -172,10 +194,13 @@
       "path": "docs/decision_log.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.1.0",
-      "size_bytes": 3945,
-      "sha256": "b030ee4a38f6979eaba13cac727ebb57dfa394ea3d47405fc1fb9457762f4a7f",
-      "input_dependencies": ["docs/phase1/*"],
+      "version": "1.2.0",
+      "size_bytes": 5496,
+      "sha256": "b910ffbf93551ca4871e98545e7c020482cde3201094d443d765fe1299f14002",
+      "input_dependencies": [
+        "docs/phase1/*",
+        "docs/p0_hybrid_dataset_amendment_v1.md"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -186,7 +211,10 @@
       "version": "1.0.0",
       "size_bytes": 7466,
       "sha256": "5aed9840d42347a7e142d187367a2cc85c70b06f881a20c6407cb21a792643cc",
-      "input_dependencies": ["docs/phase1/*", "manifests/artifact_manifest.json"],
+      "input_dependencies": [
+        "docs/phase1/*",
+        "manifests/artifact_manifest.json"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -197,7 +225,10 @@
       "version": "1.0.0",
       "size_bytes": 7805,
       "sha256": "6aa024de5ca37c8c72a89d3cd96e7201962ff4289f933ece60caf565c91a614b",
-      "input_dependencies": ["docs/phase1/*", "docs/decision_log.md"],
+      "input_dependencies": [
+        "docs/phase1/*",
+        "docs/decision_log.md"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -208,7 +239,38 @@
       "version": "1.0.0",
       "size_bytes": 2612,
       "sha256": "82e0ee6aa652fc951a9f9f2ab35dee98e23cb5d0f429405ccfcebbb47fc67b45",
-      "input_dependencies": ["docs/phase1/01_literature_review_and_gap.md"],
+      "input_dependencies": [
+        "docs/phase1/01_literature_review_and_gap.md"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/p0_hybrid_dataset_amendment_v1.md",
+      "originating_phase": "P0 (Restricted Amendment)",
+      "artifact_type": "governance_doc",
+      "version": "1.0.0",
+      "size_bytes": 8645,
+      "sha256": "72e9a45a9935211911084dbe17c126d32228bba897f912c857f26e91d1ccd331",
+      "input_dependencies": [
+        "docs/p0_methodological_amendment.md",
+        "docs/phase1/04_dataset_schema_and_provenance.md",
+        "docs/phase1/05_scenario_and_pilot_collection_plan.md"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/dataset_schema_amendment_v2.md",
+      "originating_phase": "P0 (Restricted Amendment)",
+      "artifact_type": "governance_doc",
+      "version": "2.0.0",
+      "size_bytes": 4758,
+      "sha256": "141c69300b3fa74deba06031ec7aef1b9394a00ea2d18d901ce53e9a411aa244",
+      "input_dependencies": [
+        "docs/p0_methodological_amendment.md",
+        "docs/p0_hybrid_dataset_amendment_v1.md"
+      ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Frozen"
     },
@@ -216,7 +278,7 @@
       "path": "manifests/artifact_manifest.json",
       "originating_phase": "P0",
       "artifact_type": "manifest",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "size_bytes": null,
       "sha256": null,
       "input_dependencies": [],

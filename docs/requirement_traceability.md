@@ -6,7 +6,7 @@
 ## 1. Assignment Tasks (`Tasks 1–9`)
 | UCS551 Task | Requirement Summary | Roadmap Phase | Target Artifacts | Current Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Task 1** | Data collection & annotation (problem definition, collection, methodology, ethics/privacy) | `P0`–`P1` | `docs/phase1/02..06`, `docs/p0_methodological_amendment.md`, `src/data_collection/`, `data/raw/`, `data/processed/` | `P0` **Complete & Frozen**; `P1` **Pilot Preparation Authorized** |
+| **Task 1** | Data collection & annotation (problem definition, collection, methodology, ethics/privacy) | `P0`–`P1` | `docs/phase1/02..06`, `docs/p0_methodological_amendment.md`, `docs/p0_hybrid_dataset_amendment_v1.md`, `docs/dataset_schema_amendment_v2.md`, `src/data_collection/`, `data/templates/`, `data/raw/`, `data/processed/` | `P0` baseline & hybrid amendment **Frozen**; `P1` **Gate P1-A Authorized** |
 | **Task 2** | EDA & preprocessing (missing/duplicates, class stats, normalization, tokenization, imbalance, plots, train/val/test split) | `P2` | `src/preprocessing/`, `notebooks/01_preprocessing_eda.ipynb`, `data/splits/` | **Not Started** |
 | **Task 3** | Feature extraction & dimensionality reduction (BoW vs TF-IDF; Chi2/MI/PCA/TruncatedSVD comparison) | `P3` | `src/preprocessing/`, `results/tables/`, `results/figures/` | **Not Started** |
 | **Task 4** | Traditional ML models (KNN, Decision Tree, Random Forest, Naive Bayes + approved Logistic Regression & Linear SVM + CV tuning) | `P4` | `src/models/`, `notebooks/02_ml_baselines.ipynb` | **Not Started** |
