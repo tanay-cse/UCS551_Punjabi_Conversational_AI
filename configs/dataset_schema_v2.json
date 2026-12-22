@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0.0",
+  "compatible_with": "1.0.0",
+  "required_columns": [
+    "sample_id",
+    "group_id",
+    "scenario_family_id",
+    "text",
+    "intent",
+    "linguistic_representation",
+    "author_id",
+    "source_type",
+    "source_reference",
+    "is_self_authored",
+    "annotation_status",
+    "review_status",
+    "scenario_topic",
+    "speech_act",
+    "annotation_method",
+    "annotator_id",
+    "created_at",
+    "generation_method",
+    "ai_assisted",
+    "original_base_sample_id",
+    "generation_model",
+    "generation_run_id",
+    "generation_prompt_version",
+    "human_review_status",
+    "human_reviewer_id",
+    "review_timestamp",
+    "review_notes"
+  ],
+  "intents": ["Admission", "Fees", "Examination", "Hostel", "Placement"],
+  "linguistic_representations": ["gurmukhi", "romanized", "code_mixed"],
+  "source_types": [
+    "human_self_authored_elicited",
+    "human_contributor_authored",
+    "publicly_sourced",
+    "ai_generated_or_assisted",
+    "artificial_robustness_perturbation"
+  ],
+  "generation_methods": [
+    "human_independent",
+    "ai_rewrite_unedited",
+    "ai_rewrite_human_edited",
+    "public_direct_source",
+    "perturbation_script"
+  ],
+  "human_review_statuses": [
+    "not_applicable",
+    "PENDING",
+    "ACCEPTED",
+    "ACCEPTED_WITH_EDITS",
+    "REJECTED",
+    "REGENERATION_REQUIRED"
+  ],
+  "collection_modes": ["hybrid", "fully_human"],
+  "pilot_targets": {
+    "total_groups": 50,
+    "hybrid_groups": 40,
+    "fully_human_groups": 10,
+    "total_utterances": 150,
+    "human_utterances": 70,
+    "ai_assisted_utterances": 80,
+    "groups_per_intent": 10,
+    "hybrid_per_intent": 8,
+    "fully_human_per_intent": 2
+  }
+}

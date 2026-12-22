@@ -1,7 +1,7 @@
 {
-  "manifest_version": "1.2.1",
-  "last_updated": "2026-12-21T01:40:00+05:30",
-  "authoritative_methodology_version": "P0-v1.0 + Hybrid Amendment v1.0 / Schema v2.0 (Frozen)",
+  "manifest_version": "1.3.0",
+  "last_updated": "2026-12-22T22:30:00+05:30",
+  "authoritative_methodology_version": "P0-v1.0 + Hybrid Amendment v1.0 / Schema v2.0 (Frozen at 82ba14f) + P1-A Approved",
   "phase_roadmap": "P0-P11",
   "artifacts": [
     {
@@ -165,44 +165,44 @@
       "path": "docs/requirement_traceability.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.2.0",
-      "size_bytes": 4300,
-      "sha256": "da33847fb1234c6b830d49ef09044f0fe2f7fbd613f80e6c1eff94b7db8893fa",
+      "version": "1.3.0",
+      "size_bytes": 4448,
+      "sha256": "9241ac81b55a3bd8b7bd57c67d80c6336757fd9c56e63c5488aee6359ae39f82",
       "input_dependencies": [
         "Lab-Assignment-Mini-Project-UCS551.pdf",
         "docs/p0_methodological_amendment.md",
         "docs/p0_hybrid_dataset_amendment_v1.md"
       ],
-      "creation_or_modification_status": "Verified",
-      "approval_freeze_status": "Frozen"
+      "creation_or_modification_status": "Modified (Authorized P1-A Governance Tracking)",
+      "approval_freeze_status": "Approved"
     },
     {
       "path": "docs/project_status.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.2.0",
-      "size_bytes": 2062,
-      "sha256": "851b9f20da111250a1aba9eee41aabce68d11736d5ee32bfc647fbd2b833946b",
+      "version": "1.3.0",
+      "size_bytes": 2325,
+      "sha256": "d7f717b95c3c53934ec277176b4ee8c4df944d686d6d7ab6b01af5354722bc35",
       "input_dependencies": [
         "docs/phase1/07_repo_structure_and_time_budget.md",
         "docs/p0_hybrid_dataset_amendment_v1.md"
       ],
-      "creation_or_modification_status": "Verified",
-      "approval_freeze_status": "Frozen"
+      "creation_or_modification_status": "Modified (Authorized P1-A Governance Tracking)",
+      "approval_freeze_status": "Approved"
     },
     {
       "path": "docs/decision_log.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.2.0",
-      "size_bytes": 5496,
-      "sha256": "b910ffbf93551ca4871e98545e7c020482cde3201094d443d765fe1299f14002",
+      "version": "1.3.0",
+      "size_bytes": 6576,
+      "sha256": "14297e4a5f7b0f664f907556c892eda42bc204a6d5ec02a0377e878af7622016",
       "input_dependencies": [
         "docs/phase1/*",
         "docs/p0_hybrid_dataset_amendment_v1.md"
       ],
-      "creation_or_modification_status": "Verified",
-      "approval_freeze_status": "Frozen"
+      "creation_or_modification_status": "Modified (Authorized P1-A Governance Tracking)",
+      "approval_freeze_status": "Approved"
     },
     {
       "path": "docs/phase_reports/P00_recovery_and_audit_report.md",
@@ -278,12 +278,153 @@
       "path": "manifests/artifact_manifest.json",
       "originating_phase": "P0",
       "artifact_type": "manifest",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "size_bytes": null,
       "sha256": null,
       "input_dependencies": [],
+      "creation_or_modification_status": "Modified (Authorized P1-A Registration)",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "configs/dataset_schema_v2.json",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "config",
+      "version": "2.0.0",
+      "size_bytes": 1693,
+      "sha256": "8f58efe07340fc322d4ef7e15a4db72d396b5018607b97b6db77b4147882d0df",
+      "input_dependencies": [
+        "docs/dataset_schema_amendment_v2.md"
+      ],
       "creation_or_modification_status": "Verified",
-      "approval_freeze_status": "Frozen"
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "prompts/linguistic_rewrite_v1.md",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "prompt",
+      "version": "1.0.0",
+      "size_bytes": 2276,
+      "sha256": "dd9488c2ad92f58339a96cb960eff573dd0ba1b083857ace8c25fc251969eba8",
+      "input_dependencies": [
+        "docs/p0_hybrid_dataset_amendment_v1.md",
+        "docs/phase1/03_linguistic_representation_criteria.md"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "src/data_collection/hybrid_provenance.py",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 5327,
+      "sha256": "8ca23df30800a7c1827988a2954f5558da06997c66adff26317250f273152029",
+      "input_dependencies": [
+        "configs/dataset_schema_v2.json",
+        "prompts/linguistic_rewrite_v1.md"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "src/data_collection/hybrid_worksheet_tools.py",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 13652,
+      "sha256": "b7638b854ffb054a97ff81c6484bff601ab3cbf0cfd8236478454f8367b377fc",
+      "input_dependencies": [
+        "configs/dataset_schema_v2.json",
+        "src/data_collection/hybrid_provenance.py",
+        "src/data_collection/generate_pilot_template.py",
+        "src/data_collection/worksheet_tools.py"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "src/data_collection/validate_hybrid_pilot.py",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 15964,
+      "sha256": "2c4d3fc4ef5aa109d8b12e4b037ba60f9eb210624d37a657a7602ff64331a9a2",
+      "input_dependencies": [
+        "configs/dataset_schema_v2.json",
+        "src/data_collection/hybrid_provenance.py",
+        "src/data_collection/validate_pilot.py"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "tests/test_hybrid_pilot_tools.py",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "test",
+      "version": "1.0.0",
+      "size_bytes": 6681,
+      "sha256": "383bc5adbc595759503f9a1cb6be99284f50e83bb905d90b496b6977dad3724f",
+      "input_dependencies": [
+        "src/data_collection/hybrid_provenance.py",
+        "src/data_collection/hybrid_worksheet_tools.py",
+        "src/data_collection/validate_hybrid_pilot.py"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "data/templates/pilot_hybrid_worksheet_v2.csv",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "template",
+      "version": "2.0.0",
+      "size_bytes": 22321,
+      "sha256": "3af9665e020c7242b66c440611df270ca0fb191eb805858da167aecdac342a38",
+      "input_dependencies": [
+        "src/data_collection/hybrid_worksheet_tools.py"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "data/templates/hybrid_review_worksheet_v1.csv",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "template",
+      "version": "1.0.0",
+      "size_bytes": 394,
+      "sha256": "b4366044ae4be86b0fa4c01dbd14940c414bd799d63241deba0119d357c0b654",
+      "input_dependencies": [
+        "src/data_collection/hybrid_worksheet_tools.py"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved (preserved; v2 extension proposed in PEND-P1B-01 for 7/7 review criteria)"
+    },
+    {
+      "path": "docs/p1_hybrid_collection_guide.md",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 2091,
+      "sha256": "b1ee42455e2e1f84076f57a3b420b49e264fa5d32ccbfb300385934ed7758944",
+      "input_dependencies": [
+        "docs/p0_hybrid_dataset_amendment_v1.md",
+        "data/templates/pilot_hybrid_worksheet_v2.csv"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "docs/phase_reports/P01_hybrid_preparation_report.md",
+      "originating_phase": "P1 (Gate P1-A)",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 1379,
+      "sha256": "50b56f20e4f6edbbc95d9bb97dabfa7db7cf7cd4e350cb5fa0c5472f4be03cbd",
+      "input_dependencies": [
+        "configs/dataset_schema_v2.json",
+        "prompts/linguistic_rewrite_v1.md"
+      ],
+      "creation_or_modification_status": "Verified",
+      "approval_freeze_status": "Approved"
     }
   ]
 }
