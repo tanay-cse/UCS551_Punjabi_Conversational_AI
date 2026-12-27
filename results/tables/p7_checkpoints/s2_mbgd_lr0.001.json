@@ -1,0 +1,89 @@
+{
+  "config_id": "s2_mbgd_lr0.001",
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "n_hidden_layers": 2,
+  "parameter_count": 130309,
+  "activation": "tanh",
+  "init": "he",
+  "opt_type": "minibatch_gd",
+  "opt_kwargs": {
+    "lr": 0.001
+  },
+  "batch_size": 32,
+  "epochs": 150,
+  "cv_acc_mean": 0.2929,
+  "cv_acc_std": 0.0488,
+  "cv_macro_f1_mean": 0.2745,
+  "cv_macro_f1_std": 0.0613,
+  "cv_train_loss_mean": 1.5931,
+  "cv_val_loss_mean": 1.6025,
+  "cv_train_acc_mean": 0.3776,
+  "mean_fold_time_sec": 2.236,
+  "mean_loss_spikes": 0.0,
+  "n_diverged_folds": 0,
+  "fold_rows": [
+    {
+      "fold": 0,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.1536,
+      "train_loss": 1.594285,
+      "train_acc": 0.373016,
+      "val_loss": 1.601424,
+      "val_acc": 0.269841,
+      "val_macro_f1": 0.255646,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 1,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.4175,
+      "train_loss": 1.595423,
+      "train_acc": 0.353414,
+      "val_loss": 1.608388,
+      "val_acc": 0.212121,
+      "val_macro_f1": 0.168838,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 2,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.3878,
+      "train_loss": 1.591315,
+      "train_acc": 0.392857,
+      "val_loss": 1.60251,
+      "val_acc": 0.333333,
+      "val_macro_f1": 0.303173,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 3,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.0917,
+      "train_loss": 1.593315,
+      "train_acc": 0.34127,
+      "val_loss": 1.598737,
+      "val_acc": 0.349206,
+      "val_macro_f1": 0.352728,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 4,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.1277,
+      "train_loss": 1.591101,
+      "train_acc": 0.427451,
+      "val_loss": 1.601236,
+      "val_acc": 0.3,
+      "val_macro_f1": 0.292009,
+      "epoch_snaps": {}
+    }
+  ]
+}

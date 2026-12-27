@@ -1,0 +1,13 @@
+config_id,hidden_dims,n_hidden_layers,parameter_count,activation,init,opt_type,opt_kwargs,batch_size,epochs,cv_acc_mean,cv_acc_std,cv_macro_f1_mean,cv_macro_f1_std,cv_train_loss_mean,cv_val_loss_mean,cv_train_acc_mean,mean_fold_time_sec,mean_loss_spikes,n_diverged_folds
+s1_sigmoid_random,"[64, 32]",2,130309,sigmoid,random,minibatch_gd,{'lr': 0.1},32,150,0.1906,0.0058,0.064,0.0016,1.6099,1.6116,0.2024,2.021,0.0,0
+s1_sigmoid_xavier,"[64, 32]",2,130309,sigmoid,xavier,minibatch_gd,{'lr': 0.1},32,150,0.1906,0.0058,0.064,0.0016,1.6075,1.6101,0.2024,2.062,0.0,0
+s1_sigmoid_he,"[64, 32]",2,130309,sigmoid,he,minibatch_gd,{'lr': 0.1},32,150,0.1906,0.0058,0.064,0.0016,1.6058,1.6089,0.2024,2.072,0.0,0
+s1_tanh_random,"[64, 32]",2,130309,tanh,random,minibatch_gd,{'lr': 0.1},32,150,0.1906,0.0058,0.064,0.0016,1.6092,1.6117,0.2024,2.115,0.0,0
+s1_tanh_xavier,"[64, 32]",2,130309,tanh,xavier,minibatch_gd,{'lr': 0.1},32,150,0.8315,0.0463,0.831,0.0455,0.0399,0.5145,0.9952,2.137,0.0,0
+s1_tanh_he,"[64, 32]",2,130309,tanh,he,minibatch_gd,{'lr': 0.1},32,150,0.8347,0.0505,0.834,0.0495,0.0355,0.5109,0.996,2.269,0.0,0
+s1_relu_random,"[64, 32]",2,130309,relu,random,minibatch_gd,{'lr': 0.1},32,150,0.1906,0.0058,0.064,0.0016,1.6092,1.6117,0.2024,1.937,0.0,0
+s1_relu_xavier,"[64, 32]",2,130309,relu,xavier,minibatch_gd,{'lr': 0.1},32,150,0.8222,0.0321,0.8212,0.0327,0.0468,0.5452,0.9952,1.882,0.0,0
+s1_relu_he,"[64, 32]",2,130309,relu,he,minibatch_gd,{'lr': 0.1},32,150,0.8285,0.0365,0.8271,0.0358,0.0405,0.5378,0.9952,1.855,0.0,0
+s1_leaky_relu_random,"[64, 32]",2,130309,leaky_relu,random,minibatch_gd,{'lr': 0.1},32,150,0.1906,0.0058,0.064,0.0016,1.6092,1.6117,0.2024,1.976,0.0,0
+s1_leaky_relu_xavier,"[64, 32]",2,130309,leaky_relu,xavier,minibatch_gd,{'lr': 0.1},32,150,0.8222,0.0321,0.8214,0.0325,0.0469,0.5495,0.9952,1.865,0.0,0
+s1_leaky_relu_he,"[64, 32]",2,130309,leaky_relu,he,minibatch_gd,{'lr': 0.1},32,150,0.8317,0.0407,0.8303,0.0399,0.0404,0.535,0.9952,1.886,0.0,0

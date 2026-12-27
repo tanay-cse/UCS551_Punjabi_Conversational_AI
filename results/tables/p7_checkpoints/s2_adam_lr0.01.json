@@ -1,0 +1,92 @@
+{
+  "config_id": "s2_adam_lr0.01",
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "n_hidden_layers": 2,
+  "parameter_count": 130309,
+  "activation": "tanh",
+  "init": "he",
+  "opt_type": "adam",
+  "opt_kwargs": {
+    "lr": 0.01,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "eps": 1e-08
+  },
+  "batch_size": 32,
+  "epochs": 150,
+  "cv_acc_mean": 0.7781,
+  "cv_acc_std": 0.0686,
+  "cv_macro_f1_mean": 0.7779,
+  "cv_macro_f1_std": 0.0675,
+  "cv_train_loss_mean": 0.0012,
+  "cv_val_loss_mean": 1.4781,
+  "cv_train_acc_mean": 0.9992,
+  "mean_fold_time_sec": 5.298,
+  "mean_loss_spikes": 0.0,
+  "n_diverged_folds": 0,
+  "fold_rows": [
+    {
+      "fold": 0,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 5.4899,
+      "train_loss": 2.2e-05,
+      "train_acc": 1.0,
+      "val_loss": 1.606646,
+      "val_acc": 0.857143,
+      "val_macro_f1": 0.850872,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 1,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 4.6933,
+      "train_loss": 2e-05,
+      "train_acc": 1.0,
+      "val_loss": 2.031354,
+      "val_acc": 0.681818,
+      "val_macro_f1": 0.682682,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 2,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 5.6788,
+      "train_loss": 0.005918,
+      "train_acc": 0.996032,
+      "val_loss": 1.315871,
+      "val_acc": 0.84127,
+      "val_macro_f1": 0.844702,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 3,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 5.0779,
+      "train_loss": 2.5e-05,
+      "train_acc": 1.0,
+      "val_loss": 1.125687,
+      "val_acc": 0.793651,
+      "val_macro_f1": 0.793893,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 4,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 5.5479,
+      "train_loss": 1.8e-05,
+      "train_acc": 1.0,
+      "val_loss": 1.311045,
+      "val_acc": 0.716667,
+      "val_macro_f1": 0.717451,
+      "epoch_snaps": {}
+    }
+  ]
+}

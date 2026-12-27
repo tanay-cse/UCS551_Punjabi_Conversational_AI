@@ -1,0 +1,18 @@
+{
+  "finalist_id": "p7_compact_tradeoff",
+  "seed": 43,
+  "parameter_count": 64645,
+  "train_time_sec": 1.2817,
+  "diverged": false,
+  "n_loss_spikes": 0,
+  "final_train_loss": 0.030283,
+  "final_train_acc": 1.0,
+  "final_val_loss": 0.88776,
+  "val_accuracy": 0.7246,
+  "val_macro_f1": 0.722,
+  "val_roc_auc_ovr": 0.936,
+  "exploratory_best_val_f1": 0.758493,
+  "exploratory_best_val_epoch": 55,
+  "acc_gen_gap": 0.2754,
+  "loss_gen_gap": 0.8575
+}

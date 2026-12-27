@@ -1,0 +1,89 @@
+{
+  "config_id": "s1_tanh_xavier",
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "n_hidden_layers": 2,
+  "parameter_count": 130309,
+  "activation": "tanh",
+  "init": "xavier",
+  "opt_type": "minibatch_gd",
+  "opt_kwargs": {
+    "lr": 0.1
+  },
+  "batch_size": 32,
+  "epochs": 150,
+  "cv_acc_mean": 0.8315,
+  "cv_acc_std": 0.0463,
+  "cv_macro_f1_mean": 0.831,
+  "cv_macro_f1_std": 0.0455,
+  "cv_train_loss_mean": 0.0399,
+  "cv_val_loss_mean": 0.5145,
+  "cv_train_acc_mean": 0.9952,
+  "mean_fold_time_sec": 2.137,
+  "mean_loss_spikes": 0.0,
+  "n_diverged_folds": 0,
+  "fold_rows": [
+    {
+      "fold": 0,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 1.9099,
+      "train_loss": 0.038126,
+      "train_acc": 0.996032,
+      "val_loss": 0.592405,
+      "val_acc": 0.857143,
+      "val_macro_f1": 0.852121,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 1,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.2796,
+      "train_loss": 0.039072,
+      "train_acc": 0.995984,
+      "val_loss": 0.499877,
+      "val_acc": 0.787879,
+      "val_macro_f1": 0.784691,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 2,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.2887,
+      "train_loss": 0.048448,
+      "train_acc": 0.992063,
+      "val_loss": 0.442421,
+      "val_acc": 0.857143,
+      "val_macro_f1": 0.857883,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 3,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 1.9967,
+      "train_loss": 0.04139,
+      "train_acc": 0.992063,
+      "val_loss": 0.384371,
+      "val_acc": 0.888889,
+      "val_macro_f1": 0.889619,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 4,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.2093,
+      "train_loss": 0.032712,
+      "train_acc": 1.0,
+      "val_loss": 0.653288,
+      "val_acc": 0.766667,
+      "val_macro_f1": 0.770837,
+      "epoch_snaps": {}
+    }
+  ]
+}

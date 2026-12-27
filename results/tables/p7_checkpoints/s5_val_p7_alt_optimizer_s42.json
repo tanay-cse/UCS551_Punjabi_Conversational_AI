@@ -1,0 +1,18 @@
+{
+  "finalist_id": "p7_alt_optimizer",
+  "seed": 42,
+  "parameter_count": 130309,
+  "train_time_sec": 5.8762,
+  "diverged": false,
+  "n_loss_spikes": 0,
+  "final_train_loss": 0.098608,
+  "final_train_acc": 0.993651,
+  "final_val_loss": 0.733586,
+  "val_accuracy": 0.7826,
+  "val_macro_f1": 0.7764,
+  "val_roc_auc_ovr": 0.937,
+  "exploratory_best_val_f1": 0.776355,
+  "exploratory_best_val_epoch": 134,
+  "acc_gen_gap": 0.211,
+  "loss_gen_gap": 0.635
+}

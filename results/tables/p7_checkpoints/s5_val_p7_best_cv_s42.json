@@ -1,0 +1,18 @@
+{
+  "finalist_id": "p7_best_cv",
+  "seed": 42,
+  "parameter_count": 130309,
+  "train_time_sec": 2.5327,
+  "diverged": false,
+  "n_loss_spikes": 0,
+  "final_train_loss": 0.025779,
+  "final_train_acc": 1.0,
+  "final_val_loss": 0.925523,
+  "val_accuracy": 0.7391,
+  "val_macro_f1": 0.7321,
+  "val_roc_auc_ovr": 0.9383,
+  "exploratory_best_val_f1": 0.777653,
+  "exploratory_best_val_epoch": 33,
+  "acc_gen_gap": 0.2609,
+  "loss_gen_gap": 0.8997
+}

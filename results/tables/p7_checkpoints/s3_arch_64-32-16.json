@@ -1,0 +1,90 @@
+{
+  "config_id": "s3_arch_64-32-16",
+  "hidden_dims": [
+    64,
+    32,
+    16
+  ],
+  "n_hidden_layers": 3,
+  "parameter_count": 130757,
+  "activation": "tanh",
+  "init": "he",
+  "opt_type": "minibatch_gd",
+  "opt_kwargs": {
+    "lr": 0.1
+  },
+  "batch_size": 32,
+  "epochs": 150,
+  "cv_acc_mean": 0.8343,
+  "cv_acc_std": 0.0619,
+  "cv_macro_f1_mean": 0.8334,
+  "cv_macro_f1_std": 0.0619,
+  "cv_train_loss_mean": 0.012,
+  "cv_val_loss_mean": 0.5448,
+  "cv_train_acc_mean": 0.9984,
+  "mean_fold_time_sec": 2.414,
+  "mean_loss_spikes": 0.4,
+  "n_diverged_folds": 0,
+  "fold_rows": [
+    {
+      "fold": 0,
+      "diverged": false,
+      "n_loss_spikes": 1,
+      "train_time_sec": 2.4235,
+      "train_loss": 0.009742,
+      "train_acc": 1.0,
+      "val_loss": 0.569789,
+      "val_acc": 0.904762,
+      "val_macro_f1": 0.90231,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 1,
+      "diverged": false,
+      "n_loss_spikes": 1,
+      "train_time_sec": 2.4235,
+      "train_loss": 0.009906,
+      "train_acc": 1.0,
+      "val_loss": 0.505397,
+      "val_acc": 0.80303,
+      "val_macro_f1": 0.802427,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 2,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.3931,
+      "train_loss": 0.019076,
+      "train_acc": 0.996032,
+      "val_loss": 0.50022,
+      "val_acc": 0.84127,
+      "val_macro_f1": 0.8422,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 3,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.3429,
+      "train_loss": 0.013022,
+      "train_acc": 0.996032,
+      "val_loss": 0.375211,
+      "val_acc": 0.888889,
+      "val_macro_f1": 0.888252,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 4,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 2.4858,
+      "train_loss": 0.008112,
+      "train_acc": 1.0,
+      "val_loss": 0.773201,
+      "val_acc": 0.733333,
+      "val_macro_f1": 0.731578,
+      "epoch_snaps": {}
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "config_id": "s3_arch_32",
+  "hidden_dims": [
+    32
+  ],
+  "n_hidden_layers": 1,
+  "parameter_count": 64197,
+  "activation": "tanh",
+  "init": "he",
+  "opt_type": "minibatch_gd",
+  "opt_kwargs": {
+    "lr": 0.1
+  },
+  "batch_size": 32,
+  "epochs": 150,
+  "cv_acc_mean": 0.8285,
+  "cv_acc_std": 0.0653,
+  "cv_macro_f1_mean": 0.8281,
+  "cv_macro_f1_std": 0.0636,
+  "cv_train_loss_mean": 0.2548,
+  "cv_val_loss_mean": 0.6455,
+  "cv_train_acc_mean": 0.9865,
+  "mean_fold_time_sec": 1.028,
+  "mean_loss_spikes": 0.0,
+  "n_diverged_folds": 0,
+  "fold_rows": [
+    {
+      "fold": 0,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 1.1217,
+      "train_loss": 0.247841,
+      "train_acc": 0.988095,
+      "val_loss": 0.632192,
+      "val_acc": 0.857143,
+      "val_macro_f1": 0.852121,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 1,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 0.9926,
+      "train_loss": 0.258962,
+      "train_acc": 0.991968,
+      "val_loss": 0.681446,
+      "val_acc": 0.757576,
+      "val_macro_f1": 0.753968,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 2,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 0.9944,
+      "train_loss": 0.277741,
+      "train_acc": 0.984127,
+      "val_loss": 0.592391,
+      "val_acc": 0.857143,
+      "val_macro_f1": 0.86,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 3,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 1.0251,
+      "train_loss": 0.256346,
+      "train_acc": 0.984127,
+      "val_loss": 0.556094,
+      "val_acc": 0.920635,
+      "val_macro_f1": 0.917763,
+      "epoch_snaps": {}
+    },
+    {
+      "fold": 4,
+      "diverged": false,
+      "n_loss_spikes": 0,
+      "train_time_sec": 1.0075,
+      "train_loss": 0.232892,
+      "train_acc": 0.984314,
+      "val_loss": 0.765414,
+      "val_acc": 0.75,
+      "val_macro_f1": 0.756892,
+      "epoch_snaps": {}
+    }
+  ]
+}
