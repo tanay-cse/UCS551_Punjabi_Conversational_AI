@@ -1,0 +1,26 @@
+{
+  "submission_dir": "submission/UCS551_Punjabi_Conversational_AI_Submission",
+  "zip_path": "submission/UCS551_Punjabi_Conversational_AI_Submission.zip",
+  "zip_size_bytes": 7673974,
+  "zip_size_mb": 7.32,
+  "zip_sha256": "d2e9d69dbe634253c2cada275302bfd1ebc60b53f23cc0d1229891e4db32d81e",
+  "total_files": 648,
+  "testzip_passed": true,
+  "forbidden_entries_found": 0,
+  "notebooks_validated_in_zip": 4,
+  "deliverable_file_counts": {
+    "data/raw": 5,
+    "data/processed": 20,
+    "data/splits": 4,
+    "src/data_collection": 23,
+    "src/optimization": 8,
+    "notebooks": 4,
+    "results/tables": 465,
+    "results/figures": 40,
+    "report": 2
+  },
+  "root_files_present": {
+    "README.md": true,
+    "requirements.txt": true
+  }
+}

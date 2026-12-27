@@ -1,7 +1,7 @@
 {
-  "manifest_version": "1.3.1",
-  "last_updated": "2026-12-22T23:48:00+05:30",
-  "authoritative_methodology_version": "P0-v1.0 + Hybrid Amendment v1.0 / Schema v2.0 (Frozen at 82ba14f) + P1-A Approved",
+  "manifest_version": "2.6.0",
+  "last_updated": "2026-12-27T19:45:00+05:30",
+  "authoritative_methodology_version": "P0-v1.0 + Schema v2.0 + Deadline v1.0 (Dec 31) + Provenance v1.1 (Option B Approved) + 150-Group Contingency v1.0",
   "phase_roadmap": "P0-P11",
   "artifacts": [
     {
@@ -165,44 +165,44 @@
       "path": "docs/requirement_traceability.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.3.0",
-      "size_bytes": 4448,
-      "sha256": "9241ac81b55a3bd8b7bd57c67d80c6336757fd9c56e63c5488aee6359ae39f82",
+      "version": "2.5.0",
+      "size_bytes": 6296,
+      "sha256": "22882e611d5e68aa38d851e03af4c076dbafc005b6db2ea1af2d188bf4b0cd0a",
       "input_dependencies": [
         "Lab-Assignment-Mini-Project-UCS551.pdf",
         "docs/p0_methodological_amendment.md",
         "docs/p0_hybrid_dataset_amendment_v1.md"
       ],
-      "creation_or_modification_status": "Modified (Authorized P1-A Governance Tracking)",
-      "approval_freeze_status": "Approved"
+      "creation_or_modification_status": "Updated (P11)",
+      "approval_freeze_status": "Pending review"
     },
     {
       "path": "docs/project_status.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.3.0",
-      "size_bytes": 2325,
-      "sha256": "d7f717b95c3c53934ec277176b4ee8c4df944d686d6d7ab6b01af5354722bc35",
+      "version": "2.5.0",
+      "size_bytes": 3247,
+      "sha256": "b40173c44b555f1c4c93689a6370404f8f3f39341874de0d4a6c5926cf81a5c6",
       "input_dependencies": [
         "docs/phase1/07_repo_structure_and_time_budget.md",
         "docs/p0_hybrid_dataset_amendment_v1.md"
       ],
-      "creation_or_modification_status": "Modified (Authorized P1-A Governance Tracking)",
-      "approval_freeze_status": "Approved"
+      "creation_or_modification_status": "Updated (P11)",
+      "approval_freeze_status": "Pending review"
     },
     {
       "path": "docs/decision_log.md",
       "originating_phase": "P0",
       "artifact_type": "governance_doc",
-      "version": "1.3.1",
-      "size_bytes": 6711,
-      "sha256": "3545300df1546e638d0e95459644238b678deedc9b382b2178c452da6d89a622",
+      "version": "2.5.0",
+      "size_bytes": 19944,
+      "sha256": "3dae207f99f8224541ae95eeb1c7251bbd1a535173a275f21f7d089debc509a8",
       "input_dependencies": [
         "docs/phase1/*",
         "docs/p0_hybrid_dataset_amendment_v1.md"
       ],
-      "creation_or_modification_status": "Modified (PEND-P1B-01 Resolution)",
-      "approval_freeze_status": "Approved"
+      "creation_or_modification_status": "Updated (P11)",
+      "approval_freeze_status": "Pending review"
     },
     {
       "path": "docs/phase_reports/P00_recovery_and_audit_report.md",
@@ -278,12 +278,12 @@
       "path": "manifests/artifact_manifest.json",
       "originating_phase": "P0",
       "artifact_type": "manifest",
-      "version": "1.3.1",
+      "version": "2.5.0",
       "size_bytes": null,
       "sha256": null,
       "input_dependencies": [],
-      "creation_or_modification_status": "Modified (Authorized P1-A Registration)",
-      "approval_freeze_status": "Approved"
+      "creation_or_modification_status": "Modified (v2.5.0 P10 Registration & P9 Freeze \u2014 Uncommitted)",
+      "approval_freeze_status": "Pending review"
     },
     {
       "path": "configs/dataset_schema_v2.json",
@@ -466,6 +466,2770 @@
       ],
       "creation_or_modification_status": "Verified",
       "approval_freeze_status": "Approved"
+    },
+    {
+      "path": "docs/p0_deadline_schedule_amendment_v1.md",
+      "originating_phase": "P0 (Deadline Amendment)",
+      "artifact_type": "governance_doc",
+      "version": "1.0.0",
+      "size_bytes": 3399,
+      "sha256": "a6b8f5adb748bcba5c7551d22f98e38e16e7441bc386474c56c7ad6ff7e408af",
+      "input_dependencies": [
+        "docs/project_status.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Approved (Uncommitted)"
+    },
+    {
+      "path": "docs/p0_human_authored_fallback_amendment_v1.md",
+      "originating_phase": "P0 (Fallback Amendment)",
+      "artifact_type": "governance_doc",
+      "version": "1.0.0",
+      "size_bytes": 5567,
+      "sha256": "2cff5fc169054209e93d788291fdb94b6bff2563c486c6520e0e50154b337d39",
+      "input_dependencies": [
+        "docs/p0_hybrid_dataset_amendment_v1.md",
+        "docs/p0_deadline_schedule_amendment_v1.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Approved (Uncommitted)"
+    },
+    {
+      "path": "prompts/linguistic_rewrite_v2.md",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "prompt",
+      "version": "2.0.0",
+      "size_bytes": 4123,
+      "sha256": "8b4c8ea53c2d1288574d181dfa963fa0aef96c54d17b1d86c8d1e6337e198901",
+      "input_dependencies": [
+        "prompts/linguistic_rewrite_v1.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Negative-Trial Artifact (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/ollama_rewrite_runner.py",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 8871,
+      "sha256": "2c575700dceefd1bed7eefe6dcf24179e24064e5db7675565a357c11881b488f",
+      "input_dependencies": [
+        "prompts/linguistic_rewrite_v1.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Trial Tool (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/ollama_rewrite_runner_v2.py",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "source_code",
+      "version": "2.0.0",
+      "size_bytes": 9053,
+      "sha256": "fd00a40956d781fe1e940071e8f97785ac74bb394af0114b2326418cb81cc2e8",
+      "input_dependencies": [
+        "prompts/linguistic_rewrite_v2.md",
+        "src/data_collection/representation_qa_v2.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Trial Tool (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/representation_qa_v2.py",
+      "originating_phase": "P1 (Gate P1-B QA)",
+      "artifact_type": "source_code",
+      "version": "2.0.0",
+      "size_bytes": 6761,
+      "sha256": "296cf793531d34959f61146142e9b9eff69ec6973d473e3444ced853de2bec4e",
+      "input_dependencies": [
+        "src/data_collection/schema.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "tests/test_representation_qa_v2.py",
+      "originating_phase": "P1 (Gate P1-B QA)",
+      "artifact_type": "test",
+      "version": "2.0.0",
+      "size_bytes": 2728,
+      "sha256": "3104fb2d25b9471e709655cb7da788b840617ba9484440174ed494aadb291812",
+      "input_dependencies": [
+        "src/data_collection/representation_qa_v2.py",
+        "results/trials/p1b_qwen3_4b_trial_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "results/trials/p1b_rewrite_trial_v1.csv",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "1.0.0",
+      "size_bytes": 3142,
+      "sha256": "12d45a8c12a82745ce0d6c67978899336371251a0736bca945a4b37c147806b7",
+      "input_dependencies": [
+        "prompts/linguistic_rewrite_v1.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "results/trials/p1b_rewrite_trial_review_table.md",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "1.0.0",
+      "size_bytes": 1947,
+      "sha256": "a7b4777033d002d25d3a69c89fb5f375c948e19dd618b367238fb2669832b7b6",
+      "input_dependencies": [
+        "results/trials/p1b_rewrite_trial_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "results/trials/p1b_qwen3_4b_trial_v1.csv",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "1.0.0",
+      "size_bytes": 3399,
+      "sha256": "dc8fd7e3be0f68b5e975e520050f1e093fa0175a301ceb4eba155dea63fc35c9",
+      "input_dependencies": [
+        "prompts/linguistic_rewrite_v1.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Failed Trial \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "results/trials/p1b_qwen3_4b_trial_review_table.md",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "1.0.0",
+      "size_bytes": 1744,
+      "sha256": "3c5669cf76efae8016effeecee56890c96793b5a26fffe788ecf901593c4358f",
+      "input_dependencies": [
+        "results/trials/p1b_qwen3_4b_trial_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Failed Trial \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "results/trials/p1b_qwen3_4b_v2_trial.csv",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "2.0.0",
+      "size_bytes": 3935,
+      "sha256": "6df6ab5c86e88c06ae03694a30c80c89416cfbacb57579f92cace1e5ecc0eef3",
+      "input_dependencies": [
+        "prompts/linguistic_rewrite_v2.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Failed Trial \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "results/trials/p1b_qwen3_4b_v2_trial.md",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "2.0.0",
+      "size_bytes": 1909,
+      "sha256": "7c744f363e608f68d9273258fae135489b8bca8c676388933b62cb8a483a52c1",
+      "input_dependencies": [
+        "results/trials/p1b_qwen3_4b_v2_trial.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Failed Trial \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "results/trials/p1b_qwen25_7b_v2_trial.csv",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "2.0.0",
+      "size_bytes": 3947,
+      "sha256": "d6efd7c3fc650d5a13b8c9648a6a22e9ddc1f4f252d1a340343336ff4503c842",
+      "input_dependencies": [
+        "prompts/linguistic_rewrite_v2.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Failed Trial \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "results/trials/p1b_qwen25_7b_v2_trial.md",
+      "originating_phase": "P1 (Gate P1-B Trial)",
+      "artifact_type": "trial_output",
+      "version": "2.0.0",
+      "size_bytes": 1928,
+      "sha256": "e302eee631269acfd8d0dae306e68a68a59172d545e117c77e766226f8e18917",
+      "input_dependencies": [
+        "results/trials/p1b_qwen25_7b_v2_trial.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Preserved Failed Trial \u2014 Excluded from Dataset"
+    },
+    {
+      "path": "src/data_collection/human_completion_v3.py",
+      "originating_phase": "P1 (Human Fallback)",
+      "artifact_type": "source_code",
+      "version": "3.0.0",
+      "size_bytes": 18152,
+      "sha256": "8699a5525b36175bada4eb5815b6b7148ea3144a4a7718ae3f82266f3119d9b9",
+      "input_dependencies": [
+        "configs/dataset_schema_v2.json",
+        "src/data_collection/representation_qa_v2.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "data/templates/pilot_human_completion_v3.csv",
+      "originating_phase": "P1 (Human Fallback)",
+      "artifact_type": "template",
+      "version": "3.0.0",
+      "size_bytes": 30162,
+      "sha256": "e4b6b959d9e51b3dd724c305797ef1369c02c38cc22d73cef871e88be3562d7d",
+      "input_dependencies": [
+        "data/raw/pilot_hybrid_human_base_v1.csv",
+        "src/data_collection/human_completion_v3.py"
+      ],
+      "creation_or_modification_status": "Reconciled (Historical Hash Preserved)",
+      "approval_freeze_status": "Reconciled \u2014 Preserved",
+      "historical_sha256": "df78ab0ce78d841e16017a1f775b80abfb1560b20a1cabe8de935d4e07e9b247",
+      "historical_note": "Original blank template hash df78ab0c... preserved; edited in place on 2026-12-24 02:38 during authoring. Clean blank copy regenerated at data/templates/pilot_human_completion_v3_blank.csv."
+    },
+    {
+      "path": "tests/test_human_completion_v3.py",
+      "originating_phase": "P1 (Human Fallback)",
+      "artifact_type": "test",
+      "version": "3.0.0",
+      "size_bytes": 4003,
+      "sha256": "efc2cbe87a9453ed1ef7d2b6c4aeeb5a34e7b7a839bb2409a850b93cf9331e6a",
+      "input_dependencies": [
+        "src/data_collection/human_completion_v3.py",
+        "data/raw/pilot_hybrid_human_base_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "docs/p0_provenance_reconciliation_amendment_v1.md",
+      "originating_phase": "P0 (Provenance Reconciliation)",
+      "artifact_type": "governance_doc",
+      "version": "1.0.0",
+      "size_bytes": 5467,
+      "sha256": "3ae885855042d3963e8893dca847b1fc400181b71bf248029ee3eaefbc01a3ce",
+      "input_dependencies": [
+        "results/p1c/p1c_field_level_provenance_audit.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Superseded by v1.1 (Preserved)"
+    },
+    {
+      "path": "docs/p0_provenance_reconciliation_amendment_v1_1.md",
+      "originating_phase": "P0 (Provenance Reconciliation)",
+      "artifact_type": "governance_doc",
+      "version": "1.1.0",
+      "size_bytes": 6267,
+      "sha256": "6b600294688305c67d2321c49ea33946171f7734244c76983e248c6d28e7ce43",
+      "input_dependencies": [
+        "docs/p0_provenance_reconciliation_amendment_v1.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Conditionally Approved (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/representation_qa_v3.py",
+      "originating_phase": "P1-C (QA v3)",
+      "artifact_type": "source_code",
+      "version": "3.0.0",
+      "size_bytes": 4807,
+      "sha256": "795f6bcfe6391f6de58149de1bbd0fd4d7e965e460577591c56b9d7f60a3b103",
+      "input_dependencies": [
+        "src/data_collection/representation_qa_v2.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Approved (Uncommitted)"
+    },
+    {
+      "path": "tests/test_representation_qa_v3.py",
+      "originating_phase": "P1-C (QA v3)",
+      "artifact_type": "test",
+      "version": "3.0.0",
+      "size_bytes": 2186,
+      "sha256": "a3085808f52f9f9df8039566c562097f4cf5b176fcb85df6e605fffac5ba3f5d",
+      "input_dependencies": [
+        "src/data_collection/representation_qa_v3.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Approved (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/p1c_provenance_reconstruction.py",
+      "originating_phase": "P1-C",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 9466,
+      "sha256": "ce227b79de6b24410a75ff0e425c24a759a8ff0406364d50e069bc2d21a9b180",
+      "input_dependencies": [
+        "data/raw/pilot_human_completed_v3.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/p1c_prepare_reconciliation_artifacts.py",
+      "originating_phase": "P1-C",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 10694,
+      "sha256": "8bef98fee8e1c7cc47a06bbea928defee93c24cdf03abe3799b873ff710ae8bd",
+      "input_dependencies": [
+        "results/p1c/p1c_field_level_provenance_audit.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/p1c_finalize_review_candidate.py",
+      "originating_phase": "P1-C",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 12629,
+      "sha256": "dd89bbce702346c5756278d36074bd6c16c9ff2d4addfffed7d50e81cf556a60",
+      "input_dependencies": [
+        "data/processed/pilot_flagged_revisions_proposed_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "requirements_p2_p4.txt",
+      "originating_phase": "P1-C (Env)",
+      "artifact_type": "config",
+      "version": "1.0.0",
+      "size_bytes": 850,
+      "sha256": "61668b30dc3442a1493f5b5c749585f4e54368bda9aa767af00dcdc075ca0a0f",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Approved (Uncommitted)"
+    },
+    {
+      "path": "data/templates/pilot_human_completion_v3_blank.csv",
+      "originating_phase": "P1-C (T6)",
+      "artifact_type": "template",
+      "version": "3.0.0",
+      "size_bytes": 21755,
+      "sha256": "df78ab0ce78d841e16017a1f775b80abfb1560b20a1cabe8de935d4e07e9b247",
+      "input_dependencies": [
+        "data/raw/pilot_hybrid_human_base_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified Blank Template (Uncommitted)"
+    },
+    {
+      "path": "data/processed/pilot_review_candidate_v4.csv",
+      "originating_phase": "P1-C (Final Review Candidate)",
+      "artifact_type": "dataset_candidate",
+      "version": "4.0.0",
+      "size_bytes": 62098,
+      "sha256": "2b7bd4e1ffff8b62eb06a21925de3953a4a5f4a3c43e94ca6ab97f858a493400",
+      "input_dependencies": [
+        "data/raw/pilot_human_completed_v3.csv",
+        "data/processed/pilot_flagged_revisions_proposed_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "NOT_APPROVED_FOR_TRAINING"
+    },
+    {
+      "path": "data/processed/pilot_human_review_worksheet_v4.csv",
+      "originating_phase": "P1-C (Review Worksheet)",
+      "artifact_type": "review_worksheet",
+      "version": "4.0.0",
+      "size_bytes": 24996,
+      "sha256": "be361bc8be80a6580e6a40bfd20c03b9a4079a3a8f6822cebcfc06bc8c68ff06",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "PENDING Human 7-Criteria Review"
+    },
+    {
+      "path": "data/processed/pilot_blind_reannotation_v4.csv",
+      "originating_phase": "P1-C (Blind Pass)",
+      "artifact_type": "blind_worksheet",
+      "version": "4.0.0",
+      "size_bytes": 3632,
+      "sha256": "e085196cbdc3773fcaa2b6ff9f2bd4c7e96ce0839718757d446dd9d3fb4cdee3",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "PENDING 24h Cooling-Off & Re-Annotation"
+    },
+    {
+      "path": "data/processed/pilot_blind_key_v4_DO_NOT_OPEN.json",
+      "originating_phase": "P1-C (Blind Key)",
+      "artifact_type": "blind_key",
+      "version": "4.0.0",
+      "size_bytes": 7469,
+      "sha256": "008c7439c3894cf6021b8259407f7548aa759fe6677e2631b283428fc105177b",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Sealed Answer Key \u2014 DO NOT OPEN"
+    },
+    {
+      "path": "src/data_collection/p1c_build_v5.py",
+      "originating_phase": "P1-C (v5)",
+      "artifact_type": "source_code",
+      "version": "5.0.0",
+      "size_bytes": 9792,
+      "sha256": "24f06d7b9f48d66d0c6343ad5675d55398f01d1a6e15b8bd3d8dff2073ed089f",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v4.csv",
+        "data/processed/pilot_human_review_completed_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "data/processed/pilot_review_candidate_v5.csv",
+      "originating_phase": "P1-C (v5 Review Candidate)",
+      "artifact_type": "dataset_candidate",
+      "version": "5.1.0",
+      "size_bytes": 66777,
+      "sha256": "53bdae370ff38615930c54b4e6372d05f2166cf1e497a7ee458f5a2f1313e300",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "PILOT CONDITIONAL GO (40 AI-containing groups train_only; 10 human-only eligible for val/test)"
+    },
+    {
+      "path": "data/processed/pilot_human_review_log_v5.csv",
+      "originating_phase": "P1-C (v5 Review Log)",
+      "artifact_type": "review_worksheet",
+      "version": "5.1.0",
+      "size_bytes": 33035,
+      "sha256": "5d981d132a80d23abc4ab506e4d3f91619ccfce37e417df5a4c614dadf96da29",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v5.csv",
+        "data/processed/pilot_human_review_completed_v4.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "50/50 ACCEPTED (Reviewer 001 \u2014 Awaiting Blind Pass)"
+    },
+    {
+      "path": "data/processed/pilot_blind_reannotation_v5.csv",
+      "originating_phase": "P1-C (v5 Blind Pass)",
+      "artifact_type": "blind_worksheet",
+      "version": "5.0.0",
+      "size_bytes": 4266,
+      "sha256": "c02641d73d76fa7eb6c55b013f95472fecf08b550d2d174f245b272dea19202c",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v5.csv"
+      ],
+      "creation_or_modification_status": "Reconciled Exception (Historical Hash Preserved)",
+      "approval_freeze_status": "Documented Exception \u2014 Filled In Place",
+      "historical_sha256": "53296912200d5555364b7d128b0fe0c545fe6e91b4cd263c09012bd72f220fdf",
+      "historical_note": "Documented manifest exception: original blank blind sheet hash 53296912200d5555364b7d128b0fe0c545fe6e91b4cd263c09012bd72f220fdf preserved; filled in place and copied to pilot_blind_reannotation_completed_v5.csv (c02641d7...)."
+    },
+    {
+      "path": "data/processed/pilot_blind_key_v5_DO_NOT_OPEN.json",
+      "originating_phase": "P1-C (v5 Blind Key)",
+      "artifact_type": "blind_key",
+      "version": "5.0.0",
+      "size_bytes": 7529,
+      "sha256": "4a676bfafb4363cde0dca4c42f5177bf815dfdef46c14aa846d7615ff4ecf622",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v5.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Sealed Answer Key \u2014 DO NOT OPEN"
+    },
+    {
+      "path": "docs/p0_150_group_contingency_amendment_v1.md",
+      "originating_phase": "P0 (150-Group Contingency)",
+      "artifact_type": "governance_doc",
+      "version": "1.0.0",
+      "size_bytes": 4465,
+      "sha256": "8916a740378637d3397386204137d49c27813d4158aea6d21386a1dcdbad1bea",
+      "input_dependencies": [
+        "docs/p0_provenance_reconciliation_amendment_v1_1.md",
+        "data/processed/pilot_review_candidate_v5.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Approved (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/generate_expansion_template_100.py",
+      "originating_phase": "P1-D (Prep)",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 3142,
+      "sha256": "73ad59fdf04e6ca59e7b4d021e512277a8fea5f25a9c960c8f75a87e52ffbd0f",
+      "input_dependencies": [
+        "docs/p0_150_group_contingency_amendment_v1.md"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "data/templates/expansion_100_human_template_v1.csv",
+      "originating_phase": "P1-D (Prep)",
+      "artifact_type": "template",
+      "version": "1.0.0",
+      "size_bytes": 14355,
+      "sha256": "10ed88f0c2cc716b8249f8e8e292a021159dc78eb15db78954b275749b8fc943",
+      "input_dependencies": [
+        "src/data_collection/generate_expansion_template_100.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Blank Template Ready \u2014 Awaiting Human Authoring"
+    },
+    {
+      "path": "src/data_collection/p1d_validate_expansion.py",
+      "originating_phase": "P1-D (QA)",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 14924,
+      "sha256": "17ceaf5d1086054d3b4d330f97fefab6f879e0f07edece1bb884ba4bf27584ce",
+      "input_dependencies": [
+        "data/raw/expansion_100_human_completed_v1.csv",
+        "src/data_collection/representation_qa_v3.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "results/p1d/p1d_expansion_qa_report.json",
+      "originating_phase": "P1-D (QA)",
+      "artifact_type": "qa_report",
+      "version": "1.0.0",
+      "size_bytes": 20242,
+      "sha256": "1023b6cf6a803f9666b0cbe385ba39a888d152ba5218ddade72c81af75b57407",
+      "input_dependencies": [
+        "data/raw/expansion_100_human_completed_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "data/processed/expansion_100_human_review_worksheet_v1.csv",
+      "originating_phase": "P1-D (Review)",
+      "artifact_type": "review_worksheet",
+      "version": "1.0.0",
+      "size_bytes": 53428,
+      "sha256": "e5f9de188e09793eafc087b1d53f4dce9c070aaecf38cadd9a0d21c351e1e8c2",
+      "input_dependencies": [
+        "data/raw/expansion_100_human_completed_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "PENDING Human 7-Criteria Review"
+    },
+    {
+      "path": "src/data_collection/representation_qa_v4.py",
+      "originating_phase": "P1-D (QA v4)",
+      "artifact_type": "source_code",
+      "version": "4.0.0",
+      "size_bytes": 4383,
+      "sha256": "4befdb1308d321d195e82fb9785cfff319d6bc8c1d8ce1e0ef6944e9f9bcb607",
+      "input_dependencies": [
+        "src/data_collection/representation_qa_v3.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "tests/test_representation_qa_v4.py",
+      "originating_phase": "P1-D (QA v4)",
+      "artifact_type": "test",
+      "version": "4.0.0",
+      "size_bytes": 1226,
+      "sha256": "0d8ef3e8f1ba823ca68213f4323c5ab9d9be7e4f951c389b6d37f825c7425d02",
+      "input_dependencies": [
+        "src/data_collection/representation_qa_v4.py"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "src/data_collection/p1d_build_expansion_v2.py",
+      "originating_phase": "P1-D (v2)",
+      "artifact_type": "source_code",
+      "version": "2.0.0",
+      "size_bytes": 13637,
+      "sha256": "ef34398aa903605cacb897b711da778b81b443715eb02a3007f032d20adb92c6",
+      "input_dependencies": [
+        "data/raw/expansion_100_human_completed_v1.csv",
+        "data/processed/expansion_100_human_review_completed_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "data/processed/expansion_100_human_v2.csv",
+      "originating_phase": "P1-D (v2)",
+      "artifact_type": "dataset_candidate",
+      "version": "2.0.0",
+      "size_bytes": 55379,
+      "sha256": "c80eae681de4bf8fdb6f2323b395040db235a8e24fecaa0dcf74c4b275dc7956",
+      "input_dependencies": [
+        "data/raw/expansion_100_human_completed_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "PENDING G062/G126 Re-Review & Metadata Approval"
+    },
+    {
+      "path": "data/processed/expansion_100_rereview_G062_G126_v2.csv",
+      "originating_phase": "P1-D (v2)",
+      "artifact_type": "review_worksheet",
+      "version": "2.0.0",
+      "size_bytes": 1371,
+      "sha256": "e033fb9e9bfb3901442d48972be3e7e22b047dd33dc84d0042a45b7e1dac4e56",
+      "input_dependencies": [
+        "data/processed/expansion_100_human_v2.csv"
+      ],
+      "creation_or_modification_status": "Reconciled Exception (Historical Hash Preserved)",
+      "approval_freeze_status": "Documented Exception \u2014 Filled In Place",
+      "historical_sha256": "834526d2c3e45066cd877d885db946b49703fe17da522a8df1ed793ca6ae89e1",
+      "historical_note": "Documented manifest exception (P3/P4 preflight): original blank re-review sheet hash 834526d2c3e45066cd877d885db946b49703fe17da522a8df1ed793ca6ae89e1 (1330 bytes) preserved; filled in place by Reviewer 001 with ACCEPTED decisions for G062 and G126 (e033fb9e..., 1371 bytes)."
+    },
+    {
+      "path": "results/p1d/p1d_expansion_v2_qa_report.json",
+      "originating_phase": "P1-D (v2)",
+      "artifact_type": "qa_report",
+      "version": "2.0.0",
+      "size_bytes": 658,
+      "sha256": "c644d5c9a7f90efe1524b1a0c52294c11e60fa109375522bc72938e9d10a3f3c",
+      "input_dependencies": [
+        "data/processed/expansion_100_human_v2.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "src/preprocessing/p2_merge_and_split.py",
+      "originating_phase": "P2",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 9180,
+      "sha256": "8abe9beedfaa311cf13e79443a0c3c7a3b7445667d6741238609171895fc2750",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v5.csv",
+        "data/processed/expansion_100_human_v2.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "src/preprocessing/p2_features.py",
+      "originating_phase": "P2",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 7848,
+      "sha256": "7c3d8847540140a0b7ea43776d3c3e1c1029261a34f90d7749c9bce4598a36c1",
+      "input_dependencies": [
+        "data/splits/train.csv",
+        "data/splits/val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "tests/test_p2_splits_and_features.py",
+      "originating_phase": "P2",
+      "artifact_type": "test",
+      "version": "1.0.0",
+      "size_bytes": 2160,
+      "sha256": "22c0071e08215209c8fe20d06146b311079669efe4b374e7dec81db1d7dfc274",
+      "input_dependencies": [
+        "data/splits/split_metadata.json"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "data/processed/punjabi_intent_final_150g_v1.csv",
+      "originating_phase": "P2",
+      "artifact_type": "final_dataset",
+      "version": "1.0.0",
+      "size_bytes": 225431,
+      "sha256": "e27938693529385326169f1451a34a2c19cf8d54f2da3af5eef72d3a203ced84",
+      "input_dependencies": [
+        "data/processed/pilot_review_candidate_v5.csv",
+        "data/processed/expansion_100_human_v2.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Frozen (150g/450u)"
+    },
+    {
+      "path": "data/splits/train.csv",
+      "originating_phase": "P2",
+      "artifact_type": "data_split",
+      "version": "1.0.0",
+      "size_bytes": 158822,
+      "sha256": "da3ac8b971ab3dd27e1907c1f063ed5d5d78273e86c7a03bb385ffc46f39b0dc",
+      "input_dependencies": [
+        "data/processed/punjabi_intent_final_150g_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Frozen (105g/315u)"
+    },
+    {
+      "path": "data/splits/val.csv",
+      "originating_phase": "P2",
+      "artifact_type": "data_split",
+      "version": "1.0.0",
+      "size_bytes": 34359,
+      "sha256": "b57887696d46a16ae68f694adcbbfbe5d42f4d69c9bf3f32c14eb2d46588617d",
+      "input_dependencies": [
+        "data/processed/punjabi_intent_final_150g_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Frozen (23g/69u, 100% Human)"
+    },
+    {
+      "path": "data/splits/test_SEALED.csv",
+      "originating_phase": "P2",
+      "artifact_type": "data_split",
+      "version": "1.0.0",
+      "size_bytes": 33210,
+      "sha256": "706554b305143d5809663343789a475dc5afbaa6d811d4c3e92ddaaee97779af",
+      "input_dependencies": [
+        "data/processed/punjabi_intent_final_150g_v1.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Officially Evaluated (P10) \u2014 Preserved Unchanged"
+    },
+    {
+      "path": "data/splits/split_metadata.json",
+      "originating_phase": "P2",
+      "artifact_type": "split_metadata",
+      "version": "1.0.0",
+      "size_bytes": 2276,
+      "sha256": "350346500d043cc9b8a64bf3fa130a54cef57f5caddd528bb6148c724fe7cc37",
+      "input_dependencies": [
+        "data/splits/train.csv",
+        "data/splits/val.csv",
+        "data/splits/test_SEALED.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p2_eda_summary.json",
+      "originating_phase": "P2",
+      "artifact_type": "eda_report",
+      "version": "1.0.0",
+      "size_bytes": 5473,
+      "sha256": "fdde558830dd87298f2fdf5fc97d758bc008cc2effb0aa28073b590c0f5f8d99",
+      "input_dependencies": [
+        "data/splits/train.csv",
+        "data/splits/val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "results/tables/p2_feature_summary.json",
+      "originating_phase": "P2",
+      "artifact_type": "feature_summary",
+      "version": "1.0.0",
+      "size_bytes": 2059,
+      "sha256": "5c78cc1168d978a74a0ea693ca0c3e08cab0b9f7a5e4eb124f30917a730f16e3",
+      "input_dependencies": [
+        "data/splits/train.csv",
+        "data/splits/val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "results/figures/p2_class_representation_distribution.png",
+      "originating_phase": "P2",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 48869,
+      "sha256": "53b41a575e089be8dd4c519d5c229acbd09b71e853f61612832c28a0fe6f4486",
+      "input_dependencies": [
+        "data/splits/train.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "results/figures/p2_train_length_distribution.png",
+      "originating_phase": "P2",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 37176,
+      "sha256": "ffb385b479adfe182977e513c7bf6ff581dd419f36b42936d6fe2be6895c63d1",
+      "input_dependencies": [
+        "data/splits/train.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "results/figures/p2_provenance_composition.png",
+      "originating_phase": "P2",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 39825,
+      "sha256": "87d54efb3ef53b37cfab6deeb7f16a3de53cd55416cebf81d3e108cca890c2e6",
+      "input_dependencies": [
+        "data/splits/split_metadata.json"
+      ],
+      "creation_or_modification_status": "Created & Verified",
+      "approval_freeze_status": "Verified (Uncommitted)"
+    },
+    {
+      "path": "src/models/__init__.py",
+      "originating_phase": "P4",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 60,
+      "sha256": "c27cfb6f223249d0fef0c4ef6b71b133c4185ccdd5078bdef4c4aa4615f7249b",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/preprocessing/p3_feature_experiments.py",
+      "originating_phase": "P3",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 22647,
+      "sha256": "6a16a733732b81512f818125cc341d10c4b3c99b446cc1e9f3d550144e2dce22",
+      "input_dependencies": [
+        "data/splits/train.csv",
+        "data/splits/val.csv",
+        "src/preprocessing/p2_features.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/models/p4_traditional_ml.py",
+      "originating_phase": "P4",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 20820,
+      "sha256": "89e40f94d6f88ac57363ae9315307801861d719e97105f8fba773a0820be4b94",
+      "input_dependencies": [
+        "data/splits/train.csv",
+        "data/splits/val.csv",
+        "results/tables/p3_feature_comparison.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/models/p4_transfer_and_equal_budget.py",
+      "originating_phase": "P4",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 23108,
+      "sha256": "7d9bddd9bb7bd6e1c7f0494ac755ebea3a5eaaf6c1f7349605d8715c625a6a6e",
+      "input_dependencies": [
+        "data/splits/train.csv",
+        "data/splits/val.csv",
+        "src/models/p4_traditional_ml.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "tests/test_p3_p4_pipeline.py",
+      "originating_phase": "P3-P4",
+      "artifact_type": "test_suite",
+      "version": "1.0.0",
+      "size_bytes": 6198,
+      "sha256": "e60f5c2aa7097f404e9eef50c2a3ba6bf5ea5ff1009fbaec6e57c7ede6392757",
+      "input_dependencies": [
+        "src/preprocessing/p3_feature_experiments.py",
+        "src/models/p4_traditional_ml.py",
+        "src/models/p4_transfer_and_equal_budget.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p3_feature_comparison.csv",
+      "originating_phase": "P3",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 21280,
+      "sha256": "3503a5be7e1148af432dd0808b50e3984301e156a43f12775d303cf80e8046c3",
+      "input_dependencies": [
+        "src/preprocessing/p3_feature_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p3_feature_comparison.json",
+      "originating_phase": "P3",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 80754,
+      "sha256": "5db87cd0ed11586afeaecf15b1235387e24017e874553513a66fb514dd684d57",
+      "input_dependencies": [
+        "src/preprocessing/p3_feature_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p3_top_chi2_terms.json",
+      "originating_phase": "P3",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 7972,
+      "sha256": "50192d56004ab99099c9db2682272c58cbda9fa4edd7b9523568e63d79b8505b",
+      "input_dependencies": [
+        "src/preprocessing/p3_feature_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p3_feature_selection_dimred_comparison.png",
+      "originating_phase": "P3",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 216383,
+      "sha256": "0769fe6a1ef8c200bb0a671323d27d768ec58bafffc5e5d53367833366f4de9d",
+      "input_dependencies": [
+        "results/tables/p3_feature_comparison.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_ml_val_results.csv",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 10039,
+      "sha256": "d565ef8d33593585eff4967e821dd780a3f2f971a3449af6c63c1a35b8b3db97",
+      "input_dependencies": [
+        "src/models/p4_traditional_ml.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_ml_val_results.json",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 44452,
+      "sha256": "e5205a63b73d975cd6400b892383afbf887ee2ffec0e01739fd1d36306a1a56d",
+      "input_dependencies": [
+        "src/models/p4_traditional_ml.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_ml_best_per_model.csv",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 2153,
+      "sha256": "f03aec4c333d1f2aef7fe87733ddb40fde1d77e8db6d15adb9dc6bcae061b50c",
+      "input_dependencies": [
+        "src/models/p4_traditional_ml.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_val_predictions.json",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 38636,
+      "sha256": "a8c67a5ab075e6d6b33aa925e6c9697d5c7616b66d5e3f416bfe327e4f620b3a",
+      "input_dependencies": [
+        "src/models/p4_traditional_ml.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p4_ml_model_comparison.png",
+      "originating_phase": "P4",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 125451,
+      "sha256": "51f9f6839567a32dade30f12952c416737fa8dedd2ac20a0f89093f75d767860",
+      "input_dependencies": [
+        "results/tables/p4_ml_val_results.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p4_ml_val_confusion_matrices.png",
+      "originating_phase": "P4",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 142600,
+      "sha256": "a92351d11e993243159d4c7a24f572a0e03b20f3d3d2a86ddd6d88a82e12ad2a",
+      "input_dependencies": [
+        "results/tables/p4_val_predictions.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p4_ml_training_time.png",
+      "originating_phase": "P4",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 83385,
+      "sha256": "acfaf848f97792a6019e35cf412b84a6dd912dbdc48c9e7ad5e4b18e3b3e0e22",
+      "input_dependencies": [
+        "results/tables/p4_ml_best_per_model.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_transfer_matrix_val.csv",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 16143,
+      "sha256": "4ba7756a42eef64ae1f4cabb5ab57d162b9e607104259a0f91baf5bf8efde8b6",
+      "input_dependencies": [
+        "src/models/p4_transfer_and_equal_budget.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_transfer_matrix_val.json",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 69772,
+      "sha256": "89e33606d61323ac5d623bb396ec0c51a8577c9fb56a7e67fa7a475b67050239",
+      "input_dependencies": [
+        "src/models/p4_transfer_and_equal_budget.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_equal_budget_val.csv",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 20537,
+      "sha256": "a52032b8f6b8c5888841009ea5cf70bc511706e196d452f03b2f01cad7d16f30",
+      "input_dependencies": [
+        "src/models/p4_transfer_and_equal_budget.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p4_equal_budget_val.json",
+      "originating_phase": "P4",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 101006,
+      "sha256": "13b6283c577b1c29f5f98ea02e9ea027997bb21006c45d72c9d4635697e122b7",
+      "input_dependencies": [
+        "src/models/p4_transfer_and_equal_budget.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p4_transfer_matrix_heatmap.png",
+      "originating_phase": "P4",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 421419,
+      "sha256": "4cf1c5d6a0aa1c2fa65b0677a526916991e67b4e9d9fa31d5134fbf96b905210",
+      "input_dependencies": [
+        "results/tables/p4_transfer_matrix_val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p4_equal_budget_comparison.png",
+      "originating_phase": "P4",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 164253,
+      "sha256": "aac326e820017747e0ded2c8ff245ef6102bbb0fde3cdc71beff50c512898f55",
+      "input_dependencies": [
+        "results/tables/p4_equal_budget_val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/phase_reports/P03_P04_features_and_ml_report.md",
+      "originating_phase": "P3-P4",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 10291,
+      "sha256": "df335c63ebf9f70bfcbaea366032deda48b9cf3110cb7104eefaf70b76673681",
+      "input_dependencies": [
+        "results/tables/p3_feature_comparison.json",
+        "results/tables/p4_ml_val_results.json",
+        "results/tables/p4_transfer_matrix_val.json",
+        "results/tables/p4_equal_budget_val.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/preprocessing/p3_regenerate_heatmap_v2.py",
+      "originating_phase": "P3 (v2 Fix)",
+      "artifact_type": "source_code",
+      "version": "2.0.0",
+      "size_bytes": 4726,
+      "sha256": "b979d6d375b064097985d8096ec76aeb61d5dcef156aadd5d044fe5af264575a",
+      "input_dependencies": [
+        "results/tables/p3_feature_comparison.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p3_feature_selection_dimred_comparison_v2.png",
+      "originating_phase": "P3 (v2 Fix)",
+      "artifact_type": "figure",
+      "version": "2.0.0",
+      "size_bytes": 293466,
+      "sha256": "9be9971f59edd3d554effc815cf61690b3b66759ddd4ab94659167c62cb52e68",
+      "input_dependencies": [
+        "src/preprocessing/p3_regenerate_heatmap_v2.py",
+        "results/tables/p3_feature_comparison.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/models/scratch_dnn.py",
+      "originating_phase": "P5",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 12209,
+      "sha256": "1e79daad5124b3ef6e454f784747d87d6a7f2c4788708845ec825bf6458ba898",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/models/p5_verify_and_baseline.py",
+      "originating_phase": "P5",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 24281,
+      "sha256": "e9fb34e267777f4d96973e18048bd17da9cf8c87c31228a6fdc95e6b1179a7f5",
+      "input_dependencies": [
+        "src/models/scratch_dnn.py",
+        "data/splits/train.csv",
+        "data/splits/val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "tests/test_p5_scratch_dnn.py",
+      "originating_phase": "P5",
+      "artifact_type": "test_suite",
+      "version": "1.0.0",
+      "size_bytes": 6863,
+      "sha256": "6ad520c367bdf444badfbeb10e63ef86e0e6e5dd95484874efae4836a88803c0",
+      "input_dependencies": [
+        "src/models/scratch_dnn.py",
+        "src/models/p5_verify_and_baseline.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p5_gradient_check.csv",
+      "originating_phase": "P5",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1666,
+      "sha256": "4b9ec81b9be37f9543619c73c492aab64e21473b855d2a6d5f53b84f050cbca0",
+      "input_dependencies": [
+        "src/models/p5_verify_and_baseline.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p5_gradient_check.json",
+      "originating_phase": "P5",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 21837,
+      "sha256": "71355d4c395a3b6cb102b273771e9315844cd030f3c2cbd722360b493539ed59",
+      "input_dependencies": [
+        "src/models/p5_verify_and_baseline.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p5_tiny_overfit_sanity.json",
+      "originating_phase": "P5",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 293,
+      "sha256": "3d4a684284f7bb98c7228aae12e3929ccb06d76035bc20558e016a28103aad53",
+      "input_dependencies": [
+        "src/models/p5_verify_and_baseline.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p5_tiny_overfit_sanity.png",
+      "originating_phase": "P5",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 71387,
+      "sha256": "ae1deb23823023b8d62ee273b05913b850b2b2762f3731af6c848368c0e04265",
+      "input_dependencies": [
+        "results/tables/p5_tiny_overfit_sanity.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p5_dnn_baseline_history.csv",
+      "originating_phase": "P5",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 9341,
+      "sha256": "c55a7d0bd86b230c090f5cf21e2f40fa517a6e56edec0a98c59abaa7e85cc261",
+      "input_dependencies": [
+        "src/models/p5_verify_and_baseline.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p5_dnn_baseline_results.json",
+      "originating_phase": "P5",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1508,
+      "sha256": "d1308fa896f55c68293e07b17e6e6a65dcb870a33ef8ba9d6ab9f209d6fe72a8",
+      "input_dependencies": [
+        "src/models/p5_verify_and_baseline.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p5_dnn_val_predictions.json",
+      "originating_phase": "P5",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 5549,
+      "sha256": "bbd4d63b34e58bf23b6d6033690e9ec1069a16e97746a753468584a415bb82b8",
+      "input_dependencies": [
+        "src/models/p5_verify_and_baseline.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p5_dnn_baseline_curves.png",
+      "originating_phase": "P5",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 290218,
+      "sha256": "79aa2194612a814bf76e59ff082a655f07da48a36bbb423f3436c11c6980d189",
+      "input_dependencies": [
+        "results/tables/p5_dnn_baseline_history.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p5_dnn_val_confusion_matrix.png",
+      "originating_phase": "P5",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 43663,
+      "sha256": "76e28fcad5c4f60aa73d0290ae5aaf5e4348e6eb0e61194b0a4e401008ec4a72",
+      "input_dependencies": [
+        "results/tables/p5_dnn_val_predictions.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/phase_reports/P05_scratch_dnn_report.md",
+      "originating_phase": "P5",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 7465,
+      "sha256": "f373883c63612c9a05a856ed16cb7f011c49b7293db7b4a99e6c1eed3657fe36",
+      "input_dependencies": [
+        "results/tables/p5_gradient_check.json",
+        "results/tables/p5_tiny_overfit_sanity.json",
+        "results/tables/p5_dnn_baseline_results.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/__init__.py",
+      "originating_phase": "P6",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 392,
+      "sha256": "2bd87aa663672be5be4360af0ce22c6cf24c9fbf74c2c36918ce6cedb4803b46",
+      "input_dependencies": [
+        "src/optimization/optimizers.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/optimizers.py",
+      "originating_phase": "P6",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 8465,
+      "sha256": "bdc90c22bf6440707392162971180b0dfc840ed598d78a371d2e3fc05f426fd4",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/trainer.py",
+      "originating_phase": "P6",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 5802,
+      "sha256": "3ea3663ca465637809227487b28ecb2b95f41217b8ed51041d1f92d113eaf3ab",
+      "input_dependencies": [
+        "src/models/scratch_dnn.py",
+        "src/optimization/optimizers.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/p6_optimizer_comparison.py",
+      "originating_phase": "P6",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 24763,
+      "sha256": "9e3c36856b9da9141c40052404acc681202079f2bf07d6b7a7966baee2dc1a51",
+      "input_dependencies": [
+        "src/optimization/trainer.py",
+        "src/models/p5_verify_and_baseline.py",
+        "data/splits/train.csv",
+        "data/splits/val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "tests/test_p6_optimizers.py",
+      "originating_phase": "P6",
+      "artifact_type": "test_suite",
+      "version": "1.0.0",
+      "size_bytes": 7024,
+      "sha256": "da500c7ec1bcd0f6007e506d7d79d71b610763b3fa45299a9493f0268a4dfbc5",
+      "input_dependencies": [
+        "src/optimization/optimizers.py",
+        "src/optimization/trainer.py",
+        "src/optimization/p6_optimizer_comparison.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p6_optimizer_summary.csv",
+      "originating_phase": "P6",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1815,
+      "sha256": "68713cfbb9f3fabfc5c60cff6e135b688712b977c5e7862a5779c11ec1047f7a",
+      "input_dependencies": [
+        "src/optimization/p6_optimizer_comparison.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p6_optimizer_summary.json",
+      "originating_phase": "P6",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 6838,
+      "sha256": "7916f0e5ef73bbbf8d0fde43a90564decaa5732d361fbbf54dd70e8587aff955",
+      "input_dependencies": [
+        "src/optimization/p6_optimizer_comparison.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p6_optimizer_per_seed.csv",
+      "originating_phase": "P6",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 6138,
+      "sha256": "c98b812d0aa14435325b9e5788aa72dafe42310b83e6bcd4d94987b17c3364f1",
+      "input_dependencies": [
+        "src/optimization/p6_optimizer_comparison.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p6_p5_instability_diagnosis.json",
+      "originating_phase": "P6",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 5530,
+      "sha256": "a377ae1f4e7297de71fab1f49d51068465f332f558d22a475361b2d691686837",
+      "input_dependencies": [
+        "src/optimization/p6_optimizer_comparison.py",
+        "results/tables/p5_dnn_baseline_results.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p6_optimizer_convergence.png",
+      "originating_phase": "P6",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 543387,
+      "sha256": "217c33519d388bf0a72ec0515d9212be7774e00b09cfd8409f0030d9cd1e0f6f",
+      "input_dependencies": [
+        "src/optimization/p6_optimizer_comparison.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p6_optimizer_val_macro_f1.png",
+      "originating_phase": "P6",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 424305,
+      "sha256": "0c26c702a20fae906bbf7e07e7b4e7530f2b30ed62453ad6c2e04f7ebc77ef3f",
+      "input_dependencies": [
+        "results/tables/p6_optimizer_summary.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p6_optimizer_efficiency.png",
+      "originating_phase": "P6",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 125777,
+      "sha256": "0b40fd546af587043dad020da1fe914b79bd55b364da6d95c71241e91271ebec",
+      "input_dependencies": [
+        "results/tables/p6_optimizer_summary.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/phase_reports/P06_optimization_algorithms_report.md",
+      "originating_phase": "P6",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 8078,
+      "sha256": "700224932cef51b1cd147b4903023ccd7d6abb53f5a275717609cdd941dcade4",
+      "input_dependencies": [
+        "results/tables/p6_optimizer_summary.json",
+        "results/tables/p6_p5_instability_diagnosis.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/p6_regenerate_plots_v2.py",
+      "originating_phase": "P6 (v2 Fix)",
+      "artifact_type": "source_code",
+      "version": "2.0.0",
+      "size_bytes": 8265,
+      "sha256": "8b0ef0e2834c971aaa40b223b116c31a48d1d8d53ae3eb3a8163a3c1407afcfd",
+      "input_dependencies": [
+        "results/tables/p6_optimizer_per_seed.csv",
+        "results/tables/p6_optimizer_summary.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p6_optimizer_convergence_v2.png",
+      "originating_phase": "P6 (v2 Fix)",
+      "artifact_type": "figure",
+      "version": "2.0.0",
+      "size_bytes": 528893,
+      "sha256": "edc05f0ee22bab548e2d6aee77b4299308786dbf12bca13ec796128a9ebe0552",
+      "input_dependencies": [
+        "src/optimization/p6_regenerate_plots_v2.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p6_optimizer_efficiency_v2.png",
+      "originating_phase": "P6 (v2 Fix)",
+      "artifact_type": "figure",
+      "version": "2.0.0",
+      "size_bytes": 167126,
+      "sha256": "337e298b702723dc0a670d83ffedccb45c6bbadff33e4bd37b72a5d840c1789e",
+      "input_dependencies": [
+        "src/optimization/p6_regenerate_plots_v2.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/p7_hyperparameter_tuning.py",
+      "originating_phase": "P7",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 30339,
+      "sha256": "ee5aad12022b3e596647e81b63d210e00ac4e57c400487623ff4aa8b5902ea2b",
+      "input_dependencies": [
+        "src/models/scratch_dnn.py",
+        "src/optimization/optimizers.py",
+        "src/optimization/trainer.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "tests/test_p7_hyperparameter_tuning.py",
+      "originating_phase": "P7",
+      "artifact_type": "test_suite",
+      "version": "1.0.0",
+      "size_bytes": 3709,
+      "sha256": "064ec6261249fd8746599845e76302c0292d5a3a380f3194eb61d417ab1af5e3",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p7_stage1_activation_init.csv",
+      "originating_phase": "P7",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1976,
+      "sha256": "564f736d9982283ffa4dfcbbc590ada708a20786802bd9af283b0e6eca4c3a16",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p7_stage2_optimizer_lr.csv",
+      "originating_phase": "P7",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 2907,
+      "sha256": "15595a6cd4043f48a757f3ef95681b6b5fed4f4a1f0a1c3a83e8963d5e7f789f",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p7_stage3_architecture.csv",
+      "originating_phase": "P7",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1557,
+      "sha256": "2fcff022d1f25cb78afc893c8daf0ff76c495a326c8815419a2dbd2bb572f8c1",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p7_stage4_batch_epoch.csv",
+      "originating_phase": "P7",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1019,
+      "sha256": "bb8db3687d69f0a9bc3c823576e9f1979226b12c5f12e10905626fd2998110f2",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p7_finalists_summary.csv",
+      "originating_phase": "P7",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1339,
+      "sha256": "127fa30c98daaf46fa9d474e1ec0abd4e34c3d79b080a3fc93a4466f6dcee955",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p7_finalists_per_seed.csv",
+      "originating_phase": "P7",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 2453,
+      "sha256": "2d9340f51e6446e7d4dd9ff57a4d4b412db7163f6467d11d7420db21aa5ddf3f",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p7_tuning_summary.json",
+      "originating_phase": "P7",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 4697,
+      "sha256": "86156da3befa54d60b9deef2dde23a2c61105cfe1c5c545fc7d3cb66533541c2",
+      "input_dependencies": [
+        "src/optimization/p7_hyperparameter_tuning.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p7_activation_init_heatmap.png",
+      "originating_phase": "P7",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 71841,
+      "sha256": "0a3960707be0e28b994f7212fe46a84662699e4d7c6e008d7cec035f123afe11",
+      "input_dependencies": [
+        "results/tables/p7_stage1_activation_init.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p7_lr_optimizer_comparison.png",
+      "originating_phase": "P7",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 97466,
+      "sha256": "e2999665135230d96ad43eb1b1d8087f677a105d44f21cc21ff7ef37cb471e00",
+      "input_dependencies": [
+        "results/tables/p7_stage2_optimizer_lr.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p7_architecture_batch_epoch.png",
+      "originating_phase": "P7",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 133830,
+      "sha256": "307c5b8372bcbf5263dd8181595bd72b0a97d54013ba2a18a9e9a4fc1d236eab",
+      "input_dependencies": [
+        "results/tables/p7_stage3_architecture.csv",
+        "results/tables/p7_stage4_batch_epoch.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p7_finalists_comparison.png",
+      "originating_phase": "P7",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 126450,
+      "sha256": "a51cc47f1d50126845555b8766ff652b87b565f34f70ed35c9630e0fccf8c487",
+      "input_dependencies": [
+        "results/tables/p7_finalists_summary.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/phase_reports/P07_hyperparameter_tuning_report.md",
+      "originating_phase": "P7",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 7625,
+      "sha256": "b61278759c4f53f6a851f6fc8424c7e10186996c4a9843ff0a4b7de3d199fc14",
+      "input_dependencies": [
+        "results/tables/p7_tuning_summary.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/regularization.py",
+      "originating_phase": "P8",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 13670,
+      "sha256": "4f28b46df00b90c0ecf35e271277bc8f559ca21c2446aa0527441f075f337f9d",
+      "input_dependencies": [
+        "src/models/scratch_dnn.py",
+        "src/optimization/optimizers.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/optimization/p8_regularization_experiments.py",
+      "originating_phase": "P8",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 33446,
+      "sha256": "72f86264745f2e3bcdb22fefeff832d5b3615d53d8658fe7dc83f0099bb6e12e",
+      "input_dependencies": [
+        "src/optimization/regularization.py",
+        "results/tables/p7_tuning_summary.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "tests/test_p8_regularization.py",
+      "originating_phase": "P8",
+      "artifact_type": "test_suite",
+      "version": "1.0.0",
+      "size_bytes": 7130,
+      "sha256": "48ddde55c402198b2b57596e81d9718c8d23d5be807e520ad4e2a008dbe749b5",
+      "input_dependencies": [
+        "src/optimization/regularization.py",
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p8_reg_gradient_check.csv",
+      "originating_phase": "P8",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 286,
+      "sha256": "3b690ebddb57afc97b5d88b2c437cbe8a9fbd9b228b59b3e2801f79ce3dbd2f2",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p8_reg_gradient_check.json",
+      "originating_phase": "P8",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1070,
+      "sha256": "03f4511e82ea9be3ad71730ea4d27fb3129307611bce4490b0a1b07976b09546",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p8_stage1_individual_cv.csv",
+      "originating_phase": "P8",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 4026,
+      "sha256": "04e8ff30e5e54ac3c83874d26ff30d1f12cbca9b4dc3e3c6c9d63c5e63aa710c",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p8_stage2_combinations_cv.csv",
+      "originating_phase": "P8",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1599,
+      "sha256": "f7194a2bca8871527ce6182e726a761b62a0588f9fafb9f477a97fa50807a803",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p8_shortlist_val_summary.csv",
+      "originating_phase": "P8",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 2906,
+      "sha256": "63ead82e596c069df10d8d8a8b9c30be18d2181f8297656dc2c76977c06ef8a0",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p8_shortlist_per_seed.csv",
+      "originating_phase": "P8",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 11749,
+      "sha256": "06c2f68874058f0254d98a27a7cf3f946629b5f06183ee873ddc7f7142892547",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p8_regularization_summary.json",
+      "originating_phase": "P8",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 12428,
+      "sha256": "e0511d610d501b8e1751edf749952a1607eda8d836a10406d0950d826c253e64",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p8_regularization_comparison.png",
+      "originating_phase": "P8",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 97193,
+      "sha256": "6c3af93b6cc791c38b4520af1378a8ecdc860ddf0801800786c0d04262d0ae19",
+      "input_dependencies": [
+        "results/tables/p8_stage1_individual_cv.csv",
+        "results/tables/p8_stage2_combinations_cv.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p8_overfitting_learning_curves.png",
+      "originating_phase": "P8",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 210468,
+      "sha256": "7e7b429dcea60fd53a41d2fc3ad1e09347e3ff966a4b2a32be791277f536ac4d",
+      "input_dependencies": [
+        "src/optimization/p8_regularization_experiments.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p8_generalization_gap_and_norms.png",
+      "originating_phase": "P8",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 98636,
+      "sha256": "396314d713cb14f317edec37e08fd8dfdc616c49fd80ea7aed2412f04fa531b9",
+      "input_dependencies": [
+        "results/tables/p8_shortlist_val_summary.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p8_early_stopping_and_tradeoff.png",
+      "originating_phase": "P8",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 147091,
+      "sha256": "6eb16eee14eb11cf06e2316d7cd31106c09d697cbbe3f35c785d5b048402c8c2",
+      "input_dependencies": [
+        "results/tables/p8_shortlist_val_summary.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/phase_reports/P08_regularization_report.md",
+      "originating_phase": "P8",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 8600,
+      "sha256": "7e220025e63e17287cfa8d37040dd29f332a140ff1395412e03357cf2a50c60b",
+      "input_dependencies": [
+        "results/tables/p8_regularization_summary.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/evaluation/__init__.py",
+      "originating_phase": "P9",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 81,
+      "sha256": "1d3113718c1c867786f4faaf348baa170e3844f3e9e99fb425c9745ebc7db89a",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/evaluation/p9_novelty_and_selection.py",
+      "originating_phase": "P9",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 42723,
+      "sha256": "06ea8a150c8b9d01e3ffb6c9797de0aa2915090993faa21c0831caae999a7497",
+      "input_dependencies": [
+        "src/models/scratch_dnn.py",
+        "src/optimization/regularization.py",
+        "results/tables/p4_transfer_matrix_val.csv",
+        "results/tables/p4_equal_budget_val.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "tests/test_p9_novelty_and_selection.py",
+      "originating_phase": "P9",
+      "artifact_type": "test_suite",
+      "version": "1.0.0",
+      "size_bytes": 3292,
+      "sha256": "17c983be15bce67c45f4556eb746d72723221048bee6ffa9070472af654d44dc",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "configs/p10_frozen_evaluation_protocol.json",
+      "originating_phase": "P9",
+      "artifact_type": "config",
+      "version": "1.0.0",
+      "size_bytes": 4638,
+      "sha256": "3f5d0534d08f60a4e8968741ad69d3b87de71145eca3f438cea621448d2a7f54",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_dnn_transfer_matrix_val.csv",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 5576,
+      "sha256": "07df31a929568c4176d2f80c77c82cdf8b5b5772abb33f9b48ddfaad991d4509",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_dnn_transfer_matrix_val.json",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 25829,
+      "sha256": "37aa03de4146d57ee39a94ba7ef3d5b9c73fff39cfa965bf11ade93a256145b5",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_transfer_ml_vs_dnn.csv",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1182,
+      "sha256": "281314a5e3be612b828d02f259e22090236f822fba8d919958d59bcf4e060b0d",
+      "input_dependencies": [
+        "results/tables/p9_dnn_transfer_matrix_val.csv",
+        "results/tables/p4_transfer_matrix_val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_dnn_equal_budget_val.csv",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1978,
+      "sha256": "efd3c9a6834b1c61c7c234e701a6dd7e9415ff32ce415154ce7d96da45cdf5da",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_dnn_equal_budget_val.json",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 8166,
+      "sha256": "d6493e16fb66a74e9d38e348573857d6ca0507be2221ef391a17ebe169d237cf",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_equal_budget_ml_vs_dnn.csv",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 3181,
+      "sha256": "2639b47a49fc7157f094e818dc5dcf868b44edd835a6544dac47fb15f95bf886",
+      "input_dependencies": [
+        "results/tables/p9_dnn_equal_budget_val.csv",
+        "results/tables/p4_equal_budget_val.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_semantic_consistency_val.csv",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 769,
+      "sha256": "a0e0c0eab19e9c0a3e240f0687efe28c7f32bb65ca3070df2a4a2d9fcac0e5f8",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_semantic_consistency_val.json",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 2735,
+      "sha256": "2d1b493ea4f2e954b005ef16296d53ef74aa6bd9f69e297098b3542833265d41",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_semantic_consistency_per_intent.csv",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1146,
+      "sha256": "aab4b6ea2660c233acd97d6618eb5182a7cfa765ab58035125dfada529c3637b",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_comparative_efficiency_and_bootstrap.csv",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 750,
+      "sha256": "532509f87f3f1cc311068b5b02f53995a0ca8a332dcc5aad2e2d5a62eadff948",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p9_comparative_efficiency_and_bootstrap.json",
+      "originating_phase": "P9",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 4473,
+      "sha256": "b3c379eaddb5aec219799fbbb2e2e7ccce402b4687b21f97f7ec46de6f6da554",
+      "input_dependencies": [
+        "src/evaluation/p9_novelty_and_selection.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p9_dnn_transfer_heatmaps.png",
+      "originating_phase": "P9",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 409948,
+      "sha256": "5aa1c7bebf224d9fb1c9f4598ae53045151c97470039f38aa8b16b66eaa9dd1e",
+      "input_dependencies": [
+        "results/tables/p9_dnn_transfer_matrix_val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p9_equal_budget_ml_vs_dnn.png",
+      "originating_phase": "P9",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 126915,
+      "sha256": "c1e0541784d8f9700427a244cc798dba034ef87d6aaac3c59e8265479a79b131",
+      "input_dependencies": [
+        "results/tables/p9_equal_budget_ml_vs_dnn.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p9_semantic_consistency.png",
+      "originating_phase": "P9",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 144152,
+      "sha256": "aee48e17c0bf4266eca3be0c0c33878851800b383e0a7b1de1d3edcf9cb624af",
+      "input_dependencies": [
+        "results/tables/p9_semantic_consistency_val.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p9_efficiency_and_bootstrap.png",
+      "originating_phase": "P9",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 111038,
+      "sha256": "df65d258d2e6232699821cdca22f64bdad388ac16bce51de18f7016144bf73aa",
+      "input_dependencies": [
+        "results/tables/p9_comparative_efficiency_and_bootstrap.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/phase_reports/P09_research_novelty_and_selection_report.md",
+      "originating_phase": "P9",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 9965,
+      "sha256": "c99d1bbf375888bea42d9778667f1eeec8dd8d195027cb928c65e2bbea438dbc",
+      "input_dependencies": [
+        "results/tables/p9_comparative_efficiency_and_bootstrap.json",
+        "configs/p10_frozen_evaluation_protocol.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/evaluation/p9_regenerate_efficiency_plot_v2.py",
+      "originating_phase": "P9 (v2 Fix)",
+      "artifact_type": "source_code",
+      "version": "2.0.0",
+      "size_bytes": 3380,
+      "sha256": "2bb140f4a16fe4d9625d2066d69d39e1f9eb00b3f5e852bdecca70ff3c9088a6",
+      "input_dependencies": [
+        "results/tables/p9_comparative_efficiency_and_bootstrap.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Pending review"
+    },
+    {
+      "path": "results/figures/p9_efficiency_and_bootstrap_v2.png",
+      "originating_phase": "P9 (v2 Fix)",
+      "artifact_type": "figure",
+      "version": "2.0.0",
+      "size_bytes": 131364,
+      "sha256": "bfd8599f030ba678f87dbb986b079966c02e8ebfce4b239e89acae5b3398b84d",
+      "input_dependencies": [
+        "src/evaluation/p9_regenerate_efficiency_plot_v2.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Pending review"
+    },
+    {
+      "path": "src/evaluation/p10_run_sealed_test_eval.py",
+      "originating_phase": "P10",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 19567,
+      "sha256": "3deeba2c4b9cf0a2692d5ad1c4306331567c5a856740bd1d2a16223937324b5f",
+      "input_dependencies": [
+        "configs/p10_frozen_evaluation_protocol.json",
+        "data/splits/train.csv",
+        "data/splits/test_SEALED.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/evaluation/p10_analyze_and_plot.py",
+      "originating_phase": "P10",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 29005,
+      "sha256": "4c5fc674b75ef2e57eb6780352a1b28d5561cb353cf1e1fc0551e63c3e5e1a6b",
+      "input_dependencies": [
+        "results/tables/p10_test_predictions_raw.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "tests/test_p10_final_evaluation.py",
+      "originating_phase": "P10",
+      "artifact_type": "test_suite",
+      "version": "1.0.0",
+      "size_bytes": 4149,
+      "sha256": "2fc87da85ab8225e411cd3b0683b86b70eef7257b00d8588f01f65bdfcd1913e",
+      "input_dependencies": [
+        "src/evaluation/p10_run_sealed_test_eval.py",
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_test_predictions_raw.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 473958,
+      "sha256": "bf31664235bcc2de02436010d80111521028b3adb4462d80e07a8c52da9ba059",
+      "input_dependencies": [
+        "src/evaluation/p10_run_sealed_test_eval.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_test_timing_and_sizes.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 5676,
+      "sha256": "baab5c4dbec8e21cb0f0c01260038ad4ca642f82708511cca914de5c81408085",
+      "input_dependencies": [
+        "src/evaluation/p10_run_sealed_test_eval.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_evaluation_audit.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 946,
+      "sha256": "3c93bbe00aaa306de7e970f8a284310ec95cdb708f3b51e5e598b911268a75b5",
+      "input_dependencies": [
+        "src/evaluation/p10_run_sealed_test_eval.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_test_transfer_and_budget.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 648885,
+      "sha256": "4892e1a78fb729fd1c5a70087996a405915ebea3d8bdf0939b728b93ee762554",
+      "input_dependencies": [
+        "src/evaluation/p10_run_sealed_test_eval.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_final_test_metrics.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 3352,
+      "sha256": "7bbae6d228d6119e1fd4045c4951cffc7eb94b26920c28dcd7866704a6e351fc",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_final_test_metrics.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 11556,
+      "sha256": "c456d9b93fb71ba3cf4def826ba0e4942762fa21b952f6a31931e51349427e4d",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_classwise_report.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 2055,
+      "sha256": "3d54f368494db7ecde3d9a88376b0e0adef9824b397c33c5cf95065c554c5c02",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_val_vs_test_comparison.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 979,
+      "sha256": "50370015e5d085d4c61635ccf2b2d833a84dbe5399c5a4b4a368e94b05d966bf",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_semantic_consistency_test.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 630,
+      "sha256": "8adb6b0580847c65e4413b6b3c8c1bcac0fbd77907483574f7cff6f2321e7ae6",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_semantic_consistency_test.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 2103,
+      "sha256": "03f2320f1903674b0d6df3ba70456e62c979ef9c8bcf260e79f4adfea3c380ba",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_semantic_consistency_per_intent_test.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1146,
+      "sha256": "b304f1403aed750ff772a22bd37dd035ded8412711bb59ff5ae420106dadbc6a",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_paired_bootstrap_test.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1704,
+      "sha256": "6c0886e9ce802c99e6ed81c4157fcea2984aa261ff9fb42f5c4f7c09043112db",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_error_analysis_test.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 6625,
+      "sha256": "532b8becc2e91314344ddc4fa0184ff8f098dcacc9b669d790acfa9245d54408",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_error_analysis_test.json",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1093,
+      "sha256": "f561ae0279e8def69196d16dc107ffba95112d6ace66dfd6f2e9bc340f75c7a9",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_test_transfer_summary.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 767,
+      "sha256": "f2dab5939c51c5b868f012e2f9c71e44e56134ca648c7a3d78f81042cd9a6e19",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/tables/p10_test_equal_budget_summary.csv",
+      "originating_phase": "P10",
+      "artifact_type": "results_table",
+      "version": "1.0.0",
+      "size_bytes": 1358,
+      "sha256": "67bedba73c85bdf5ea3a216bf169fd2f7517a0c235cbe27f552e931353045db4",
+      "input_dependencies": [
+        "src/evaluation/p10_analyze_and_plot.py"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p10_ml_vs_dnn_test_comparison.png",
+      "originating_phase": "P10",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 96948,
+      "sha256": "d9a0780d2b41620b00324f38c1fd10a288cf1bfce4aedb7d870e580d5d6a53fe",
+      "input_dependencies": [
+        "results/tables/p10_val_vs_test_comparison.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p10_test_confusion_matrices.png",
+      "originating_phase": "P10",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 138334,
+      "sha256": "62960642227473cbd4834308ca6e277aac4d3d4850d1694d5f9210bae4354ae3",
+      "input_dependencies": [
+        "results/tables/p10_test_predictions_raw.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p10_test_roc_curves.png",
+      "originating_phase": "P10",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 111843,
+      "sha256": "9484bdd01814172eb147f2b12b65906c208be0ee3ed2d45f7302cdb5edc0233c",
+      "input_dependencies": [
+        "results/tables/p10_test_predictions_raw.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p10_test_per_rep_and_consistency.png",
+      "originating_phase": "P10",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 129365,
+      "sha256": "2eadbd63c69aba146debc95474e590b5bc374c1a35655c4fe718e3789ab47142",
+      "input_dependencies": [
+        "results/tables/p10_semantic_consistency_test.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p10_test_transfer_and_equal_budget.png",
+      "originating_phase": "P10",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 103652,
+      "sha256": "951af0c9abb0531aef26e4675bec1a4e77e6af0df3153b6d6cd0be7710df8b2a",
+      "input_dependencies": [
+        "results/tables/p10_test_transfer_summary.csv",
+        "results/tables/p10_test_equal_budget_summary.csv"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "results/figures/p10_test_bootstrap_and_efficiency.png",
+      "originating_phase": "P10",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 113800,
+      "sha256": "c87a12ed6fe8f2904f4dd434cc2640a2702f42a37f44283bbd2fb58be2ba191b",
+      "input_dependencies": [
+        "results/tables/p10_paired_bootstrap_test.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "docs/phase_reports/P10_final_evaluation_report.md",
+      "originating_phase": "P10",
+      "artifact_type": "phase_report",
+      "version": "1.0.0",
+      "size_bytes": 8662,
+      "sha256": "5c6746ab32f2da67778978928977b32daf370ceeccf3db154baa56b9bc4203b0",
+      "input_dependencies": [
+        "results/tables/p10_final_test_metrics.json",
+        "results/tables/p10_evaluation_audit.json"
+      ],
+      "creation_or_modification_status": "Created & Verified (Uncommitted)",
+      "approval_freeze_status": "Frozen"
+    },
+    {
+      "path": "src/evaluation/p11_regenerate_p10_plots_v2.py",
+      "originating_phase": "P11",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 15864,
+      "sha256": "b59ebb6bfddea3535c4f4cc80c12a6f2e98d57bb6c98c73f3fd36c19daa08bae",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "src/evaluation/p11_render_report_html.py",
+      "originating_phase": "P11",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 6156,
+      "sha256": "2654961628803618fba1acdf261808106db12deb09f552b2402ecaf008ff49fd",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "src/evaluation/p11_build_and_verify_notebooks.py",
+      "originating_phase": "P11",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 21486,
+      "sha256": "5ed6210083417cf41c13f3c43a9e48d09dc0c78629f690699e50c46f73ff55e2",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "src/evaluation/p11_package_submission.py",
+      "originating_phase": "P11",
+      "artifact_type": "source_code",
+      "version": "1.0.0",
+      "size_bytes": 5392,
+      "sha256": "10fd1423ed06bd8a7d67638e9dd0cdd32170e86a9ccfbe06ec5a73d66db8f1e3",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "results/figures/p10_test_confusion_matrices_v2.png",
+      "originating_phase": "P11",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 153175,
+      "sha256": "7d30f12e64bf1882ced8e490401bceb235eecf1fbdfc551dc4187f14266d3fc9",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "results/figures/p10_test_roc_curves_v2.png",
+      "originating_phase": "P11",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 128445,
+      "sha256": "12328b250cbce2053e179118f187fb871fcff1902e50ab093601be9bbd0a749c",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "results/figures/p10_test_bootstrap_and_efficiency_v2.png",
+      "originating_phase": "P11",
+      "artifact_type": "figure",
+      "version": "1.0.0",
+      "size_bytes": 140900,
+      "sha256": "0495d38ac675e68d3602f5d12c0e885682c1ab5bb1939591ed3e3135f50a28d6",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "results/tables/p11_p10_reconciliation_audit.json",
+      "originating_phase": "P11",
+      "artifact_type": "table",
+      "version": "1.0.0",
+      "size_bytes": 5901,
+      "sha256": "72b8ea33eb40b1659e57a0e24f030900593ceeff2557efc80ddc5562a888d9f8",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "docs/p11_assignment_compliance_matrix.md",
+      "originating_phase": "P11",
+      "artifact_type": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 12477,
+      "sha256": "e2bf72043ea18bbeee8b1720d1d0b5432cf42afa85bc373b039f287cc5f04668",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "report/UCS551_Punjabi_Intent_Research_Report.md",
+      "originating_phase": "P11",
+      "artifact_type": "report",
+      "version": "1.0.0",
+      "size_bytes": 49006,
+      "sha256": "d068e81032e9d8961d08a94d984b311b2a09391b1b8c6dc0f36e2df3be3de7ca",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "report/UCS551_Punjabi_Intent_Research_Report.html",
+      "originating_phase": "P11",
+      "artifact_type": "report",
+      "version": "1.0.0",
+      "size_bytes": 66282,
+      "sha256": "ae0e595a22e377c75e39249b400e7dbd13b58baaff73db38a9dc478b806f9acc",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "notebooks/01_preprocessing_eda.ipynb",
+      "originating_phase": "P11",
+      "artifact_type": "notebook",
+      "version": "1.0.0",
+      "size_bytes": 12088,
+      "sha256": "3874a8759388149ed76de5164f7e424bf70e22f4b5861aa0d74cb921c5503eb8",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "notebooks/02_ml_baselines.ipynb",
+      "originating_phase": "P11",
+      "artifact_type": "notebook",
+      "version": "1.0.0",
+      "size_bytes": 13158,
+      "sha256": "db3795e627597ecac9e0bf94f0f436d02ee722bd22d1b363effaeb3df5d0df7c",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "notebooks/03_dnn_experiments.ipynb",
+      "originating_phase": "P11",
+      "artifact_type": "notebook",
+      "version": "1.0.0",
+      "size_bytes": 13428,
+      "sha256": "e288df647a514749007ea61cd0da180ac162f47a64d9f982835522aa12c46ae9",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "notebooks/04_final_evaluation_and_novelty.ipynb",
+      "originating_phase": "P11",
+      "artifact_type": "notebook",
+      "version": "1.0.0",
+      "size_bytes": 17548,
+      "sha256": "074d6d1c013db68870841de9ad0841c8af349030684f6c7458c2ec28c5649870",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "requirements_p11_frozen.txt",
+      "originating_phase": "P11",
+      "artifact_type": "config",
+      "version": "1.0.0",
+      "size_bytes": 850,
+      "sha256": "61668b30dc3442a1493f5b5c749585f4e54368bda9aa767af00dcdc075ca0a0f",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY_GUIDE.md",
+      "originating_phase": "P11",
+      "artifact_type": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 5436,
+      "sha256": "52934107cab407025cd73318a9851c4e3ce76725be59353fb88ce3b46957eb26",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "tests/test_p11_submission_integrity.py",
+      "originating_phase": "P11",
+      "artifact_type": "test",
+      "version": "1.0.0",
+      "size_bytes": 5105,
+      "sha256": "1a2ba5c07136f73d2038864df66367d1fe960532b0fa3ba2e3f913f2980415cd",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
+    },
+    {
+      "path": "docs/phase_reports/P11_submission_and_verification_report.md",
+      "originating_phase": "P11",
+      "artifact_type": "report",
+      "version": "1.0.0",
+      "size_bytes": 4811,
+      "sha256": "fd5bd8a21c94f86f387006599dde72da5c8eec96282c6e35068f9bf6beca3b31",
+      "input_dependencies": [],
+      "creation_or_modification_status": "Created (P11)",
+      "approval_freeze_status": "Pending User Review"
     }
   ]
 }

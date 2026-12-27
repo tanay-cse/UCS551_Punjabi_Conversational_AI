@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UCS551 — Punjabi Intent Classification Research Report</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; line-height: 1.55; max-width: 980px; margin: 28px auto; padding: 0 24px; color: #1f2328; background: #fff; }
+  h1 { font-size: 1.85em; border-bottom: 2px solid #2c5282; padding-bottom: 8px; color: #1a365d; }
+  h2 { font-size: 1.38em; margin-top: 28px; border-bottom: 1px solid #cbd5e0; padding-bottom: 4px; color: #2c5282; }
+  h3 { font-size: 1.12em; margin-top: 18px; color: #2d3748; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 0.88em; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  th, td { border: 1px solid #cbd5e0; padding: 6px 8px; text-align: left; }
+  th { background: #edf2f7; font-weight: 600; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  code { font-family: Consolas, "Courier New", monospace; background: #f1f5f9; padding: 1px 4px; border-radius: 3px; font-size: 0.9em; }
+  .equation { background: #f8fafc; border-left: 3px solid #2c5282; padding: 10px 14px; margin: 12px 0; overflow-x: auto; }
+  blockquote { border-left: 3px solid #718096; margin: 10px 0; padding: 6px 12px; background: #f7fafc; font-size: 0.92em; color: #4a5568; }
+  figure { margin: 18px 0; text-align: center; }
+  figure img { max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 4px; }
+  hr { border: none; border-top: 1px solid #cbd5e0; margin: 22px 0; }
+  @media print { body { max-width: 100%; margin: 10px; } h2 { page-break-after: avoid; } table, figure { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+<h1>Beyond Accuracy: Linguistic Robustness and Generalization of Lightweight Intent Classifiers for Low-Resource Punjabi Conversational AI</h1>
+<p><strong>Course:</strong> UCS551 — Conversational AI (Accelerated Data Science Mini Project)</p>
+<p><strong>Researcher:</strong> Individual Student Researcher (Fluent Gurmukhi Proficiency)</p>
+<p><strong>Domain:</strong> University Student Assistance (<code>Admission</code>, <code>Fees</code>, <code>Examination</code>, <code>Hostel</code>, <code>Placement</code>)</p>
+<p><strong>Linguistic Representations:</strong> Gurmukhi Punjabi (<code>ਪੰਜਾਬੀ</code>), Romanized Punjabi, Punjabi–English Code-Mixed</p>
+<p><strong>Submission Deadline:</strong> December 31, 2026 <em>(extended from December 25, 2026; see <code>docs/p0_deadline_schedule_amendment_v1.md</code>)</em></p>
+<p><strong>Report Version:</strong> <code>1.0.0</code> (Phase <code>P11</code>, read-only synthesis of frozen <code>P0</code>–<code>P10</code> experimental artifacts)</p>
+<p><strong>Official Sealed-Test Unsealing Timestamp:</strong> <code>2026-12-27T19:34:07.481895+05:30</code></p>
+<hr/>
+<h2>1. Abstract &amp; Keywords</h2>
+<p>Low-resource conversational AI systems deployed for regional-language university student support rarely encounter utterances written in a single standardized script. Punjabi speakers routinely alternate between native <strong>Gurmukhi</strong> script, informal <strong>Romanized Punjabi</strong>, and <strong>Punjabi–English code-mixed</strong> phrasing to express identical communicative intents. This study investigates the linguistic robustness, cross-representation transferability, data-diversity efficiency, semantic triplet consistency, and computational footprint of lightweight intent classifiers across a custom, group-aligned, 5-intent Punjabi student-assistance corpus (<strong>150 base-query groups; 450 utterances</strong>; 363 independently human-authored + 87 ChatGPT Plus AI-assisted/edited utterances strictly isolated to training).</p>
+<p>All mandatory UCS551 tasks were implemented reproducibly with strict leakage control: <code>train.csv</code> (<strong>105 groups / 315 utterances</strong>), <code>val.csv</code> (<strong>23 groups / 69 utterances, 100% human</strong>), and <code>test_SEALED.csv</code> (<strong>22 groups / 66 utterances, 100% human</strong>, SHA-256 <code>706554b3…</code>, unsealed once for final evaluation). Following a 96-configuration feature-engineering study (<code>char_tfidf</code> 3–5 grams + <code>Chi²(k=2000)</code> selected via group-aware CV), we compare six traditional machine learning baselines against a <strong>pure NumPy Deep Neural Network (<code>ScratchDNN</code>)</strong> implemented entirely from scratch (zero PyTorch, TensorFlow, Keras, or scikit-learn neural networks), verified by central finite-difference gradient checks, six custom optimizers (<code>Batch GD</code>, <code>SGD</code>, <code>Mini-Batch GD</code>, <code>Momentum</code>, <code>RMSProp</code>, <code>Adam</code>), four-stage CV-only hyperparameter tuning, and pure NumPy regularization (<code>L1</code>, <code>L2</code>, inverted <code>Dropout</code>, and internal-monitor <code>Early Stopping</code>).</p>
+<p>On the one-shot sealed test set (<code>n = 66</code> utterances; <code>22</code> triplets), <strong><code>ml_random_forest</code></strong> achieved the highest observed overall Macro-F1 (<strong>0.6710</strong>, Acc <strong>0.6818</strong>, OvR ROC-AUC <strong>0.8560</strong>), <strong><code>ml_logistic_regression</code></strong> achieved the highest observed Macro-F1 among the six pre-selected principal candidates (<strong>0.6179</strong>, Acc <strong>0.6515</strong>, AUC <strong>0.8971</strong>, triplet consistency <strong>0.8182</strong>, All-3-Correct <strong>0.5909</strong>), and <strong><code>dnn_compact_mbgd_es</code></strong> (<code>[2000→32→16→5]</code>, 64,645 parameters, 86-epoch CV-derived refit) achieved the highest observed Macro-F1 among scratch NumPy DNNs (<strong>0.6173 ± 0.0181</strong>, Acc <strong>0.6485 ± 0.0177</strong>, AUC <strong>0.8963</strong>, triplet consistency <strong>0.7909</strong>, All-3-Correct <strong>0.5818</strong>). Paired 22-group bootstrap 95% confidence intervals across all five principal comparisons cross zero, indicating that no statistically significant superiority can be claimed at this test-set size. However, two structural robustness findings replicated cleanly from validation to sealed test across every model family: (1) severe <strong>cross-script transfer collapse</strong> (<code>~0.06–0.07</code> Macro-F1 with <strong>97.72%</strong> all-zero feature vectors between Gurmukhi and Latin scripts), and (2) exact monotonic <strong>equal-budget scenario-diversity gains</strong> (<code>Single-Rep &lt; Parallel 35g &lt; Diverse 105g &lt; Full 315u</code>).</p>
+<p><strong>Keywords:</strong> Low-Resource NLP, Punjabi Intent Classification, Code-Mixing, Cross-Script Robustness, Scratch NumPy DNN, Optimization Algorithms, Group-Aware Evaluation, Semantic Consistency.</p>
+<hr/>
+<h2>2. Introduction</h2>
+<p>University student-assistance chatbots handle high-frequency administrative inquiries spanning admissions, fee deadlines, examination rules, hostel accommodation, and placement eligibility. While English-language FAQ classifiers have matured, regional-language Indian university communities communicate fluidly across multiple orthographic and linguistic registers. In Punjabi higher-education settings, a single student need—such as requesting a hostel room transfer or checking exam registration deadlines—commonly appears in three distinct forms:</p>
+<ol>
+<li>1. <strong>Gurmukhi Punjabi (<code>gurmukhi</code>):</strong> Native abugida script (e.g., <em>“ਮੈਂ ਸਿੰਗਲ ਕਮਰੇ ਲਈ ਅਰਜ਼ੀ ਕਿਵੇਂ ਦੇ ਸਕਦਾ ਹਾਂ?”</em>).</li>
+<li>2. <strong>Romanized Punjabi (<code>romanized</code>):</strong> Informal Latin-script transliteration without standardized spelling (e.g., <em>“Main single kamre layi arzi kiwen de sakda haan?”</em>).</li>
+<li>3. <strong>Punjabi–English Code-Mixed (<code>code_mixed</code>):</strong> Punjabi morphosyntax combined with natural English academic vocabulary (e.g., <em>“Main single room layi request kiwen kar sakda haan?”</em>).</li>
+</ol>
+<p>Standard evaluation practices that report only pooled accuracy on randomly split utterances hide three critical failure modes: (i) <strong>data leakage</strong> when parallel rewrites or closely related scenarios appear across train and test splits, (ii) <strong>cross-script vocabulary collapse</strong> when sparse lexical models trained on one script encounter another, and (iii) <strong>semantic inconsistency</strong> when a classifier predicts different intents for parallel translations of the exact same underlying query.</p>
+<p>This project addresses these challenges within the strict algorithmic, mathematical, and reproducibility constraints of <strong>UCS551</strong>, combining lightweight classical ML baselines with a fully transparent, from-scratch NumPy DNN pipeline.</p>
+<hr/>
+<h2>3. Literature Review &amp; Research Gap</h2>
+<p>The literature foundation for this project follows the verified scope established in <code>docs/literature_verification_addendum.md</code>. <em>(Per guardrail G7, unverified numeric claims—such as broad ranges on social-media corpus sizes or generic chatbot accuracies—are intentionally excluded.)</em></p>
+<ul>
+<li><strong>Cross-Script Safety &amp; Intent Degradation in Punjabi:</strong> <em>PunjabiSafetyBench</em> (<em>“Same Intent, Different Script: Cross-Script Safety Degradation in LLMs Across Punjabi Sociolinguistic Variants”</em>, EMNLP / ACL Anthology) evaluates 2,156 instances (300 base intents) across six Punjabi sociolinguistic variants including Gurmukhi, Shahmukhi, Romanized, and code-mixed text, demonstrating systematic cross-script degradation ($\Delta_{\text{CS}}$) even in modern large language models.</li>
+<li><strong>Multilingual &amp; Indic Intent Benchmarks:</strong></li>
+<li><strong>MASSIVE</strong> (FitzGerald et al., 2023) provides a 51-language natural language understanding benchmark for intent classification and slot filling, highlighting substantial cross-lingual performance gaps for lower-resource languages.</li>
+<li><strong>MuRIL</strong> (Khanuja et al., 2021) introduces multilingual representations pre-trained specifically for Indian languages (including Punjabi) with transliterated text pairs to bridge native-script and Romanized representations.</li>
+<li><strong>XLM-RoBERTa</strong> (Conneau et al., 2020) demonstrates strong multilingual transfer across 100 languages but requires substantial compute and memory compared with lightweight CPU-deployable classifiers.</li>
+<li><strong>Foundational Optimization, Initialization &amp; Evaluation Literature:</strong> Xavier/Glorot initialization (Glorot &amp; Bengio, 2010), He initialization (He et al., 2015), Dropout regularization (Srivastava et al., 2014), Adam adaptive moment estimation (Kingma &amp; Ba, 2015), Cohen&#x27;s kappa for annotator agreement (Cohen, 1960), NumPy array computation (Harris et al., 2020), and <code>scikit-learn</code> classical ML tooling (Pedregosa et al., 2011).</li>
+</ul>
+<p><strong>Research Gap:</strong> Existing Punjabi code-mixed corpora focus primarily on social-media language identification or sentiment rather than <strong>parallel university intent triplets</strong>, while large multilingual transformers are expensive for local, lightweight deployment. Very few educational or reproducible benchmarks simultaneously compare: (a) traditional ML against a pure NumPy DNN across all three Punjabi representations under strict group- and scenario-family-isolated splits, (b) controlled optimization/regularization ablations, (c) cross-representation zero-shot transfer, (d) equal-budget scenario diversity vs. parallel duplication, and (e) semantic prediction consistency across parallel triplets.</p>
+<hr/>
+<h2>4. Research Objectives, Questions &amp; Hypotheses</h2>
+<p>The study evaluates four primary research questions (<strong>RQ1–RQ4</strong>) alongside mandatory UCS551 implementation objectives:</p>
+<ul>
+<li><strong>RQ1 (Cross-Representation Transfer):</strong> How severely do sparse lexical classifiers (both traditional ML and scratch NumPy DNNs) degrade when trained on one Punjabi representation and tested on another—particularly across scripts (Gurmukhi ↔ Latin)?</li>
+<li><em>Hypothesis H1:</em> Same-script transfer (Romanized ↔ Code-Mixed) will retain partial accuracy due to shared Latin tokens and English loanwords, whereas cross-script transfer (Gurmukhi ↔ Latin) will collapse near random chance due to disjoint vocabularies.</li>
+<li><strong>RQ2 (Character vs. Word Features):</strong> Do character n-grams (<code>char_tfidf</code>, 3–5 grams) outperform word unigrams (<code>word_tfidf</code>) for handling informal Punjabi spelling variation and code-mixed morphology?</li>
+<li><em>Hypothesis H2:</em> Character n-grams will better tolerate Romanized spelling noise and inflectional suffixes than word-level features, though neither can bridge Gurmukhi ↔ Latin without transliteration.</li>
+<li><strong>RQ3 (Equal-Budget Scenario Diversity):</strong> Holding total training-utterance budget constant at <strong>105 utterances</strong>, does sampling <strong>1 utterance each from 105 diverse scenario groups</strong> outperform <strong>3 parallel utterances from 35 groups</strong> (or 105 utterances from a single representation)?</li>
+<li><em>Hypothesis H3:</em> <code>Single-Rep (105u) &lt; Parallel (105u/35g) &lt; Diverse (105u/105g) &lt; Full (315u/105g)</code> will hold monotonically across model families.</li>
+<li><strong>RQ4 (Semantic Prediction Consistency):</strong> When evaluated on aligned human-authored test triplets (<code>group_id</code>), how often do classifiers produce <em>all-three-correct</em> predictions versus <em>consistent-incorrect</em> or <em>disagreeing</em> predictions across scripts?</li>
+</ul>
+<hr/>
+<h2>5. Dataset Development, Linguistic Representations, Annotation &amp; Provenance</h2>
+<h3>5.1 Intent Taxonomy &amp; Domain Scope</h3>
+<p>Five balanced university student-assistance intents were defined (<code>docs/phase1/02_intent_taxonomy_and_annotation_guidelines.md</code>), with <strong>30 base-query groups (90 utterances) per intent</strong> in the final 150-group dataset:</p>
+<ol>
+<li>1. <strong><code>Admission</code>:</strong> eligibility, domicile quotas, application portals, documents, counseling.</li>
+<li>2. <strong><code>Fees</code>:</strong> semester deadlines, late fines, scholarships, refunds, payment confirmation.</li>
+<li>3. <strong><code>Examination</code>:</strong> MST/EST dates, admit cards, re-evaluation, backlogs, CGPA/SGPA/DMC.</li>
+<li>4. <strong><code>Hostel</code>:</strong> room allocation, single-room requests, transfers, mess bills, Wi-Fi/maintenance.</li>
+<li>5. <strong><code>Placement</code>:</strong> TPO registration, PPO rules, CGPA cutoffs, internship NOC, interview schedules.</li>
+</ol>
+<p>A protected acronym whitelist (<code>B.Tech</code>, <code>M.Tech</code>, <code>CGPA</code>, <code>SGPA</code>, <code>GPA</code>, <code>NOC</code>, <code>DMC</code>, <code>Wi-Fi</code>, <code>TPO</code>, <code>MST</code>, <code>EST</code>, and <strong><code>PPO</code></strong> added during expansion review of <code>G146</code>) ensured academic abbreviations were preserved consistently without falsely triggering script-contamination flags.</p>
+<h3>5.2 Schema &amp; Controlled Provenance Evolution</h3>
+<p>The final dataset follows <strong>provenance schema v2.0 (27 columns)</strong>, preserving <code>sample_id</code>, <code>group_id</code>, <code>scenario_family_id</code>, <code>text</code>, <code>intent</code>, <code>linguistic_representation</code>, <code>author_id</code>, <code>source_type</code>, <code>source_reference</code>, <code>is_self_authored</code>, <code>annotation_status</code>, <code>review_status</code>, plus metadata (<code>scenario_topic</code>, <code>speech_act</code>, marked as AI-assisted metadata).</p>
+<p>Methodological amendments were transparently versioned and frozen:</p>
+<ul>
+<li><strong>Initial Hybrid Amendment (<code>v1.0</code>):</strong> Authorized exploring local LLMs (<code>Qwen3-4B-Instruct</code>, <code>Qwen2.5-7B-Instruct</code>) for rewriting human base queries. Both local LLMs failed bounded Punjabi quality trials (<strong>0/6 usable candidates</strong>, exhibiting English translation, Hindi/Devanagari drift, hallucinations, and copying) and were formally rejected (<code>docs/p0_human_authored_fallback_amendment_v1.md</code>).</li>
+<li><strong>Provenance Reconciliation (<code>docs/p0_provenance_reconciliation_amendment_v1.md</code>):</strong> After field-level provenance reconstruction of the completed pilot worksheet (<code>pilot_human_completed_v3.csv</code>), <strong>87 pilot utterances</strong> originating from personal <strong>OpenAI ChatGPT Plus</strong> in-session drafting/editing (subsequently human-reviewed against all 7 criteria) were accurately tagged as AI-assisted/edited rather than human-authored, conditional on verified coursework and non-commercial academic research permissions. All <strong>100 expansion groups (300 utterances)</strong> were independently human-authored (AI suggested <em>topics only</em> for some scenarios).</li>
+</ul>
+<table><thead><tr><th>Provenance Category</th><th>Pilot (<code>50g / 150u</code>)</th><th>Expansion (<code>100g / 300u</code>)</th><th>Final Dataset (<code>150g / 450u</code>)</th><th>Permitted Splits</th></tr></thead><tbody>
+<tr><td>Independently human-authored</td><td>63</td><td>300</td><td><strong>363 (80.7%)</strong></td><td><code>train</code>, <code>val</code>, <code>test_SEALED</code></td></tr>
+<tr><td>AI-assisted / AI-edited (human-reviewed)</td><td>87</td><td>0</td><td><strong>87 (19.3%)</strong></td><td><strong><code>train</code> ONLY</strong></td></tr>
+<tr><td><strong>Total Utterances</strong></td><td><strong>150</strong></td><td><strong>300</strong></td><td><strong>450 (100.0%)</strong></td><td><code>train</code> 315 / <code>val</code> 69 / <code>test</code> 66</td></tr>
+</tbody></table>
+<blockquote><strong>Table 1.</strong> Final corpus authorship and split-isolation policy (<code>data/processed/punjabi_intent_final_150g_v1.csv</code>). Zero AI-assisted utterances appear in <code>val.csv</code> or <code>test_SEALED.csv</code>.</blockquote>
+<p>Every utterance underwent a <strong>7-criterion human review</strong>: meaning preservation, intent consistency, linguistic representation correctness, naturalness, grammatical acceptability, absence of new facts, and absence of PII.</p>
+<hr/>
+<h2>6. Pilot Validation, Intra-Annotator Consistency &amp; Grouped Data Splitting</h2>
+<h3>6.1 Pilot QA, Blind Re-Annotation &amp; Documented Exceptions</h3>
+<p>The 50-group / 150-utterance pilot (<code>pilot_review_candidate_v5.csv</code>) completed a 30-row blind re-annotation (<code>pilot_blind_reannotation_completed_v5.csv</code>) with opaque IDs and a separate sealed key (<code>pilot_blind_key_v5_DO_NOT_OPEN.json</code>). Key outcomes and transparently recorded exceptions:</p>
+<ul>
+<li><strong>Documented Cooling-Off Exception:</strong> One item (<code>BLV5_30</code>) did not satisfy the 24-hour cooling-off target between original review and blind re-annotation; recorded transparently rather than discarded or silently altered.</li>
+<li><strong>Linguistic Edge-Case Limitations Retained:</strong> <code>G029:romanized</code> (pilot) and <code>G138</code> (expansion loanword edge case) were kept unchanged and documented as corpus limitations. <code>G146</code> was retained with <code>PPO</code> formally added to the protected acronym list.</li>
+<li><strong>150-Group Contingency:</strong> Following the revised December 31, 2026 schedule, the project adopted the approved 150-group / 450-utterance contingency (50 pilot + 100 expansion groups) rather than 200–300 groups, prioritizing clean human validation/test splits and full experimental rigor over corpus volume.</li>
+<li><strong>Expansion Re-Review:</strong> <code>G062</code> (domicile quota) and <code>G126</code> (single room request) were revised manually without AI, re-reviewed against all 7 criteria (<code>ACCEPTED</code>, Reviewer <code>001</code>), and merged into <code>punjabi_intent_final_150g_v1.csv</code>.</li>
+</ul>
+<h3>6.2 Zero-Leakage Grouped Split &amp; Sealed-Test Protocol</h3>
+<p>Data partitioning (<code>src/preprocessing/p2_merge_and_split.py</code>) enforced strict isolation by <strong>both <code>group_id</code> and <code>scenario_family_id</code></strong>, stratified by <code>intent</code>, using a <strong>70 / 15 / 15</strong> split ratio:</p>
+<ul>
+<li><strong><code>data/splits/train.csv</code>:</strong> 105 groups / <strong>315 utterances</strong> (72.38% human, 27.62% AI-assisted/edited).</li>
+<li><strong><code>data/splits/val.csv</code>:</strong> 23 groups / <strong>69 utterances</strong> (<strong>100% independently human-authored</strong>).</li>
+<li><strong><code>data/splits/test_SEALED.csv</code>:</strong> 22 groups / <strong>66 utterances</strong> (<strong>100% independently human-authored</strong>, SHA-256: <code>706554b305143d5809663343789a475dc5afbaa6d811d4c3e92ddaaee97779af</code>).</li>
+</ul>
+<p>Zero group-ID or scenario-family overlaps exist across splits (verified by <code>tests/test_p2_splits_and_features.py</code>). <code>test_SEALED.csv</code> remained strictly sealed through <code>P2</code>–<code>P9</code> and was unsealed <strong>exactly once</strong> in <code>P10</code> under frozen protocol <code>configs/p10_frozen_evaluation_protocol.json</code> (<code>test_used_for_tuning = false</code>, <code>train_plus_val_refit = false</code>).</p>
+<hr/>
+<h2>7. Exploratory Data Analysis &amp; Train-Only Preprocessing</h2>
+<p>Exploratory analysis (<code>results/tables/p2_eda_summary.json</code>, computed on <code>train.csv</code> and <code>val.csv</code> without accessing <code>test_SEALED.csv</code>) confirmed <strong>0 missing text values</strong> and balanced intent × representation counts.</p>
+<table><thead><tr><th>Representation</th><th>Mean Char Length</th><th>Min–Max Char Length</th><th>Mean Word Length</th><th>Min–Max Word Length</th><th>Val Word OOV Rate (<code>word_bow</code>)</th></tr></thead><tbody>
+<tr><td><strong>Gurmukhi</strong></td><td>68.40</td><td>40–124</td><td>13.26</td><td>6–26</td><td>17.73%</td></tr>
+<tr><td><strong>Romanized</strong></td><td>76.77</td><td>43–140</td><td>13.13</td><td>6–26</td><td>18.98%</td></tr>
+<tr><td><strong>Code-Mixed</strong></td><td>73.07</td><td>43–124</td><td>12.35</td><td>7–23</td><td>15.36%</td></tr>
+</tbody></table>
+<blockquote><strong>Table 2.</strong> Training-set utterance length statistics and validation word-level OOV rates (<code>results/tables/p2_eda_summary.json</code>).</blockquote>
+<p>Speech-act distribution in <code>train.csv</code>: <code>wh_question</code> (99), <code>yes_no</code> (75), <code>procedural</code> (75), <code>problem_report</code> (66). All vectorizers, vocabularies, and feature selectors were <strong>fit exclusively on training data</strong> (or inside each CV training fold during cross-validation). Normalization (<code>src/preprocessing/p2_features.py</code>) performs Unicode NFC normalization, zero-width character stripping, whitespace collapsing, and lowercase normalization for Latin tokens while preserving Gurmukhi characters and protected academic acronyms.</p>
+<figure><img src="../results/figures/p2_class_representation_distribution.png" alt="Class and representation distribution"/></figure>
+<p><em>Figure 1. Balanced intent × linguistic representation distribution across the frozen dataset splits.</em></p>
+<figure><img src="../results/figures/p2_provenance_composition.png" alt="Provenance composition"/></figure>
+<p><em>Figure 2. Authorship provenance composition showing AI-assisted/edited utterances strictly isolated inside <code>train.csv</code>.</em></p>
+<hr/>
+<h2>8. Feature Extraction, Feature Selection &amp; Dimensionality Reduction</h2>
+<p>In Phase <code>P3</code> (<code>src/preprocessing/p3_feature_experiments.py</code>), <strong>96 valid configurations</strong> were evaluated using group-aware 5-fold CV on <code>train.csv</code> (with <strong>12 Naive Bayes + TruncatedSVD combinations explicitly skipped</strong> because SVD produces negative values incompatible with <code>MultinomialNB</code>). Feature spaces spanned:</p>
+<ul>
+<li><code>word_bow</code> / <code>word_tfidf</code>: unigrams/bigrams (<strong>3,865</strong> full-train terms, density <code>0.0064</code>).</li>
+<li><code>char_bow</code> / <code>char_tfidf</code>: <code>char_wb</code> (3–5) grams with sublinear TF (<strong>11,248</strong> full-train terms, density <code>0.01234</code>).</li>
+<li><strong>Selection / Reduction Regimes:</strong> Full vocabulary, <code>SelectKBest(chi2)</code> (<code>k ∈ {500, 1500, 2000, 3000}</code>), <code>SelectKBest(mutual_info_classif)</code> (via <code>SafeSelectKBest</code> dense-on-fit wrapper), and <code>TruncatedSVD</code> (<code>n ∈ {50, 100, 200}</code>).</li>
+</ul>
+<p><strong>Selected Primary Pipeline:</strong> <code>char_tfidf (char_wb 3–5g, sublinear_tf=True) + Chi²(k=2000)</code> achieved the highest group-CV performance (<code>0.8417</code> top feature-selection configuration) and was frozen as the shared comparable input pipeline for <code>P4</code>–<code>P10</code>. Noticeably, <code>word_tfidf</code> + <code>char_tfidf</code> cross-representation previews already exposed <strong>95.65%–100% all-zero feature vector rates</strong> when trained on Gurmukhi and transformed on Latin scripts (or vice versa).</p>
+<figure><img src="../results/figures/p3_feature_selection_dimred_comparison_v2.png" alt="P3 feature selection and dimensionality reduction heatmap"/></figure>
+<p><em>Figure 3. Corrected P3 heatmap (<code>v2</code>) comparing CV Macro-F1 across vectorizers, feature selection (Chi², MI), and TruncatedSVD regimes.</em></p>
+<hr/>
+<h2>9. Traditional Machine Learning Baselines</h2>
+<p>All six approved traditional ML classifiers (<code>src/models/p4_traditional_ml.py</code>) were tuned via bounded, fold-local group-aware 5-fold CV on <code>train.csv</code> using <code>char_tfidf + Chi²(k=2000)</code> (<code>val.csv</code> used strictly for post-tuning evaluation):</p>
+<table><thead><tr><th>Model</th><th>Selected Hyperparameters</th><th>Score Method</th><th>5-Fold CV Macro-F1 (Mean ± SD)</th><th>Val Accuracy (<code>n=69</code>)</th><th>Val Macro-F1 (<code>n=69</code>)</th><th>Val OvR ROC-AUC</th><th>Val Infer (ms)</th></tr></thead><tbody>
+<tr><td><strong>KNN</strong></td><td><code>k=11, cosine, distance</code></td><td><code>predict_proba</code></td><td>0.8100 ± 0.0820</td><td>0.7391</td><td>0.7411</td><td>0.8844</td><td>6.98</td></tr>
+<tr><td><strong>Decision Tree</strong></td><td><code>gini, max_depth=None</code></td><td><code>predict_proba</code></td><td>0.6974 ± 0.0303</td><td>0.6812</td><td>0.6686</td><td>0.8041</td><td>5.80</td></tr>
+<tr><td><strong>Random Forest</strong></td><td><code>n_estimators=200, gini</code></td><td><code>predict_proba</code></td><td>0.7930 ± 0.0363</td><td>0.6957</td><td>0.6898</td><td>0.8882</td><td>22.33</td></tr>
+<tr><td><strong>Naive Bayes</strong></td><td><code>alpha=0.1</code> (nonnegative)</td><td><code>predict_proba</code></td><td>0.7889 ± 0.0870</td><td><strong>0.7681</strong></td><td><strong>0.7657</strong></td><td><strong>0.9339</strong></td><td>5.68</td></tr>
+<tr><td><strong>Logistic Regression</strong></td><td><code>C=10.0</code></td><td><code>predict_proba</code></td><td>0.8392 ± 0.0364</td><td>0.7246</td><td>0.7168</td><td>0.9314</td><td>6.38</td></tr>
+<tr><td><strong>Linear SVM</strong></td><td><code>C=2.0</code></td><td><code>decision_function</code></td><td><strong>0.8536 ± 0.0243</strong></td><td>0.7391</td><td>0.7296</td><td>0.9157</td><td>6.06</td></tr>
+</tbody></table>
+<blockquote><strong>Table 3.</strong> P4 traditional ML baseline results (<code>results/tables/p4_ml_best_per_model.csv</code>). Notice the CV-to-validation ordering shift: <code>Linear SVM</code> led CV (<code>0.8536</code>), while <code>Naive Bayes</code> led the 100%-human validation set (<code>0.7657</code>).</blockquote>
+<figure><img src="../results/figures/p4_ml_model_comparison.png" alt="P4 ML model comparison"/></figure>
+<p><em>Figure 4. Traditional ML baseline CV vs. validation performance comparison across the six approved classifiers.</em></p>
+<hr/>
+<h2>10. Mathematical Formulation &amp; Scratch NumPy DNN Implementation</h2>
+<p>The mandatory UCS551 Deep Neural Network (<code>src/models/scratch_dnn.py</code>, class <code>ScratchDNN</code>) is implemented <strong>100% from scratch in NumPy</strong> (<code>zero PyTorch / TensorFlow / Keras / autograd / sklearn MLP</code>).</p>
+<h3>10.1 Forward Propagation</h3>
+<p>For an $L$-layer fully connected network with input matrix $\mathbf{X} \in \mathbb{R}^{B \times d_0}$ (mini-batch size $B$), weight matrices $\mathbf{W}^{(l)} \in \mathbb{R}^{d_{l-1} \times d_l}$, and bias vectors $\mathbf{b}^{(l)} \in \mathbb{R}^{1 \times d_l}$:</p>
+<div class="equation"><code>\mathbf{Z}^{(l)} = \mathbf{A}^{(l-1)}\mathbf{W}^{(l)} + \mathbf{b}^{(l)}, \qquad \mathbf{A}^{(l)} = g^{(l)}\!\left(\mathbf{Z}^{(l)}\right), \qquad l = 1, \dots, L-1</code></div>
+<p>with $\mathbf{A}^{(0)} = \mathbf{X}$.</p>
+<h3>10.2 Activation Functions &amp; Derivatives</h3>
+<ul>
+<li><strong>Sigmoid:</strong> $\sigma(z) = \frac{1}{1 + e^{-z}}$, $\quad \sigma&#x27;(z) = \sigma(z)\bigl(1 - \sigma(z)\bigr)$</li>
+<li><strong>Tanh:</strong> $\tanh(z) = \frac{e^{z} - e^{-z}}{e^{z} + e^{-z}}$, $\quad \tanh&#x27;(z) = 1 - \tanh^2(z)$</li>
+<li><strong>ReLU:</strong> $\text{ReLU}(z) = \max(0, z)$, $\quad \text{ReLU}&#x27;(z) = \mathbb{I}(z &gt; 0)$</li>
+<li><strong>Leaky ReLU ($\alpha = 0.01$):</strong> $\text{LReLU}(z) = \max(\alpha z, z)$, $\quad \text{LReLU}&#x27;(z) = \begin{cases} 1 &amp; z &gt; 0 \\ \alpha &amp; z \le 0 \end{cases}$</li>
+</ul>
+<h3>10.3 Numerically Stable Softmax &amp; Categorical Cross-Entropy Loss</h3>
+<p>At output layer $L$ (with $C = 5$ classes), shifting logits by the row-wise maximum prevents overflow:</p>
+<div class="equation"><code>\hat{y}_{ic} = \frac{\exp\!\left(z_{ic}^{(L)} - \max_j z_{ij}^{(L)}\right)}{\sum_{k=1}^{C} \exp\!\left(z_{ik}^{(L)} - \max_j z_{ij}^{(L)}\right)}, \qquad \mathcal{L}_{\text{CE}} = -\frac{1}{B} \sum_{i=1}^{B} \sum_{c=1}^{C} y_{ic} \log\!\left(\operatorname{clip}(\hat{y}_{ic}, \epsilon, 1)\right)</code></div>
+<p>with $\epsilon = 10^{-12}$.</p>
+<h3>10.4 Analytical Backpropagation Derivations</h3>
+<p>Combining Softmax and Categorical Cross-Entropy yields the clean output gradient:</p>
+<div class="equation"><code>\mathbf{dZ}^{(L)} = \frac{1}{B}\left(\hat{\mathbf{Y}} - \mathbf{Y}\right)</code></div>
+<p>For every layer $l = L, L-1, \dots, 1$:</p>
+<div class="equation"><code>\nabla_{\mathbf{W}^{(l)}} \mathcal{L} = \left(\mathbf{A}^{(l-1)}\right)^{\!\top} \mathbf{dZ}^{(l)}, \qquad \nabla_{\mathbf{b}^{(l)}} \mathcal{L} = \sum_{i=1}^{B} \mathbf{dZ}_{i}^{(l)}</code></div>
+<p>and for hidden layers $l &gt; 1$:</p>
+<div class="equation"><code>\mathbf{dA}^{(l-1)} = \mathbf{dZ}^{(l)} \left(\mathbf{W}^{(l)}\right)^{\!\top}, \qquad \mathbf{dZ}^{(l-1)} = \mathbf{dA}^{(l-1)} \odot g^{(l-1)\prime}\!\left(\mathbf{Z}^{(l-1)}\right)</code></div>
+<h3>10.5 Numerical Verification &amp; P5 Baseline Diagnostics</h3>
+<ul>
+<li><strong>Central Finite-Difference Gradient Check</strong> (<code>src/models/p5_verify_and_baseline.py</code>, <code>results/tables/p5_gradient_check.json</code>): <strong>12/12 + 2/2 passed</strong> (<code>eps = 1e-6</code>, target relative error <code>&lt; 1e-5</code>), with IEEE-754 float64 cancellation on tiny <code>std=0.01</code> random-init biases verified cleanly (<code>abs_err &lt;= 5.36e-11</code>).</li>
+<li><strong>Tiny-Dataset Overfitting Sanity Check</strong> (<code>results/tables/p5_tiny_overfit_sanity.json</code>): 15 samples (3 per intent), <code>[1614→32→16→5]</code> (52,293 params), 250 epochs reached <strong>loss = 0.000384, training accuracy = 1.0000</strong> in <code>0.57 s</code>.</li>
+<li><strong>Reproducibility Check:</strong> Identical seeds produced exact zero weight/bias differences (<code>max_abs_weight_diff = 0.0</code>, <code>max_abs_bias_diff = 0.0</code>).</li>
+<li><strong>P5 Baseline (<code>[2000→64→32→5]</code>, 130,309 params, ReLU, He init, MBGD <code>lr=0.5</code>, <code>bs=32</code>, 150 ep):</strong> Achieved <strong>5-fold CV Macro-F1 = 0.8298 ± 0.0455</strong>, but suffered a sharp late-training overshoot past epoch 105 (exploratory peak val F1 <code>0.7734</code> at epoch 71 vs. final epoch-150 val F1 <code>0.1266</code>). This instability motivated the controlled optimizer study in <code>P6</code>.</li>
+</ul>
+<hr/>
+<h2>11. Optimization Algorithms from Scratch (<code>P6</code>)</h2>
+<p>Six pure NumPy optimization algorithms were implemented in <code>src/optimization/optimizers.py</code> with independent per-tensor state and reset hooks:</p>
+<ol>
+<li>1. <strong>Batch GD</strong> (<code>batch_size = N</code>): $\theta \leftarrow \theta - \eta \nabla_\theta \mathcal{L}$ (1 update/epoch).</li>
+<li>2. <strong>SGD</strong> (<code>batch_size = 1</code>): sample-wise update (315 updates/epoch).</li>
+<li>3. <strong>Mini-Batch GD</strong> (<code>batch_size = 32</code>): 10 updates/epoch.</li>
+<li>4. <strong>Momentum</strong> ($\beta = 0.9$): $\mathbf{v}_t = \beta \mathbf{v}_{t-1} + \nabla_\theta \mathcal{L}, \quad \theta_t = \theta_{t-1} - \eta \mathbf{v}_t$.</li>
+<li>5. <strong>RMSProp</strong> ($\rho = 0.9, \epsilon = 10^{-8}$): $\mathbf{s}_t = \rho \mathbf{s}_{t-1} + (1-\rho)(\nabla_\theta \mathcal{L})^2, \quad \theta_t = \theta_{t-1} - \frac{\eta}{\sqrt{\mathbf{s}_t} + \epsilon} \nabla_\theta \mathcal{L}$.</li>
+<li>6. <strong>Adam</strong> ($\beta_1 = 0.9, \beta_2 = 0.999, \epsilon = 10^{-8}$):</li>
+</ol>
+<div class="equation"><code>\mathbf{m}_t = \beta_1 \mathbf{m}_{t-1} + (1-\beta_1)g_t, \quad \mathbf{v}_t = \beta_2 \mathbf{v}_{t-1} + (1-\beta_2)g_t^2, \quad \hat{\mathbf{m}}_t = \frac{\mathbf{m}_t}{1-\beta_1^t}, \quad \hat{\mathbf{v}}_t = \frac{\mathbf{v}_t}{1-\beta_2^t}, \quad \theta_t = \theta_{t-1} - \frac{\eta \hat{\mathbf{m}}_t}{\sqrt{\hat{\mathbf{v}}_t} + \epsilon}</code></div>
+<table><thead><tr><th>Optimizer</th><th>Batch</th><th>Total Updates (150 ep)</th><th>5-Fold CV Macro-F1</th><th>Val Macro-F1 (Final ep 150)</th><th>Exploratory Peak Val F1</th><th>Loss Spikes</th><th>Mean Train Time (s)</th></tr></thead><tbody>
+<tr><td><strong>Batch GD (<code>lr=0.5</code>)</strong></td><td>315</td><td>150</td><td>0.6138 ± 0.0828</td><td>0.5314 ± 0.0904</td><td>0.7510</td><td>2.6</td><td>5.64</td></tr>
+<tr><td><strong>SGD (<code>lr=0.01</code>)</strong></td><td>1</td><td>47,250</td><td>0.8108 ± 0.0535</td><td>0.7289 ± 0.0132</td><td>0.7640</td><td>0.0</td><td>61.10</td></tr>
+<tr><td><strong>MBGD P5 Ref (<code>lr=0.5</code>)</strong></td><td>32</td><td>1,500</td><td><strong>0.8298 ± 0.0455</strong></td><td>0.5333 ± 0.2518</td><td>0.7758</td><td><strong>13.6</strong></td><td>22.02</td></tr>
+<tr><td><strong>MBGD Stable (<code>lr=0.1</code>)</strong></td><td>32</td><td>1,500</td><td>0.8271 ± 0.0358</td><td>0.7270 ± 0.0129</td><td>0.7606</td><td>0.0</td><td>12.32</td></tr>
+<tr><td><strong>Momentum (<code>lr=0.05, β=0.9</code>)</strong></td><td>32</td><td>1,500</td><td>0.8023 ± 0.0596</td><td>0.7322 ± 0.0102</td><td>0.7566</td><td>0.0</td><td>42.59</td></tr>
+<tr><td><strong>RMSProp (<code>lr=0.001, ρ=0.9</code>)</strong></td><td>32</td><td>1,500</td><td>0.7728 ± 0.0660</td><td>0.7239 ± 0.0000</td><td><strong>0.7833</strong></td><td>0.0</td><td>45.92</td></tr>
+<tr><td><strong>Adam (<code>lr=0.001</code>)</strong></td><td>32</td><td>1,500</td><td>0.7981 ± 0.0431</td><td><strong>0.7379 ± 0.0000</strong></td><td>0.7813</td><td>0.0</td><td>49.87</td></tr>
+</tbody></table>
+<blockquote><strong>Table 4.</strong> P6 controlled optimizer comparison (5 matched seeds <code>42–46</code>, <code>2000→64→32→5</code>, ReLU, He init, fixed 150 epochs, zero regularization; <code>results/tables/p6_optimizer_summary.csv</code>). Reducing MBGD <code>lr</code> from <code>0.5</code> to <code>0.1</code> completely eliminated the P5 overshoot (<code>13.6 → 0.0</code> loss spikes; val SD <code>0.2518 → 0.0129</code>).</blockquote>
+<figure><img src="../results/figures/p6_optimizer_convergence_v2.png" alt="P6 optimizer convergence v2"/></figure>
+<p><em>Figure 5. Corrected P6 convergence curves (<code>v2</code>) showing full validation-loss trajectories including RMSProp.</em></p>
+<figure><img src="../results/figures/p6_optimizer_efficiency_v2.png" alt="P6 optimizer efficiency v2"/></figure>
+<p><em>Figure 6. Corrected P6 training-efficiency plot (<code>v2</code>) using individual seed measurements and median/IQR summaries.</em></p>
+<hr/>
+<h2>12. Weight Initialization &amp; Hyperparameter Tuning (<code>P7</code>)</h2>
+<h3>12.1 Weight Initialization Equations</h3>
+<ul>
+<li><strong>Random (small Gaussian):</strong> $W_{ij} \sim \mathcal{N}(0, 0.01^2)$</li>
+<li><strong>Xavier / Glorot Uniform/Normal:</strong> $\operatorname{Var}(W) = \frac{1}{d_{\text{in}}}$ (or $\frac{2}{d_{\text{in}} + d_{\text{out}}}$)</li>
+<li><strong>He Normal (Kaiming):</strong> $\operatorname{Var}(W) = \frac{2}{d_{\text{in}}}$</li>
+</ul>
+<h3>12.2 Four-Stage Leakage-Free CV Search</h3>
+<p>Using <strong>group-CV Macro-F1 on <code>train.csv</code> ONLY</strong> (<code>val.csv</code> untouched during Stages 1–4), <code>P7</code> (<code>src/optimization/p7_hyperparameter_tuning.py</code>) evaluated:</p>
+<ul>
+<li><strong>Stage 1 (Activation × Init):</strong> <code>Sigmoid</code>, <code>Tanh</code>, <code>ReLU</code>, <code>Leaky ReLU</code> × <code>Random</code>, <code>Xavier</code>, <code>He</code>. <strong>Key Negative Result:</strong> <em>Every <code>Random</code> initialization and <code>Sigmoid</code> configuration collapsed to ~<code>0.064</code> Macro-F1</em> due to vanishing gradients/symmetry; <strong><code>Tanh + He</code></strong> won CV (<strong>0.8340</strong>).</li>
+<li><strong>Stage 2 (Optimizer-Specific LR):</strong> <code>MBGD lr=0.1</code> led CV (<code>0.8340</code>), while <code>Adam lr=1e-4</code> provided much smoother generalization on lower learning rates.</li>
+<li><strong>Stage 3 (Architecture):</strong> Compared compact <code>[32, 16]</code> (64,645 params), baseline <code>[64, 32]</code> (130,309 params), and larger <code>[128, 64]</code> (264,773 params).</li>
+<li><strong>Stage 4 (Batch Size / Epochs):</strong> <code>batch_size = 32</code> at <code>150</code> epochs remained the best balance.</li>
+</ul>
+<table><thead><tr><th>Finalist ID</th><th>Architecture</th><th>Act / Init</th><th>Optimizer</th><th>Params</th><th>CV Macro-F1</th><th>Val Acc (<code>n=69</code>)</th><th>Val Macro-F1 (<code>n=69</code>)</th><th>Val ROC-AUC</th></tr></thead><tbody>
+<tr><td><code>p7_best_cv</code></td><td><code>[64, 32]</code></td><td><code>tanh / he</code></td><td><code>MBGD (lr=0.1)</code></td><td>130,309</td><td><strong>0.8340 ± 0.0495</strong></td><td>0.7304</td><td>0.7264 ± 0.0054</td><td>0.9388</td></tr>
+<tr><td><code>p7_compact_tradeoff</code></td><td><code>[32, 16]</code></td><td><code>tanh / he</code></td><td><code>MBGD (lr=0.1)</code></td><td><strong>64,645</strong></td><td>0.8292 ± 0.0544</td><td>0.7333</td><td>0.7303 ± 0.0071</td><td>0.9369</td></tr>
+<tr><td><code>p7_alt_optimizer</code></td><td><code>[64, 32]</code></td><td><code>tanh / he</code></td><td><code>Adam (lr=1e-4)</code></td><td>130,309</td><td>0.7950 ± 0.0510</td><td><strong>0.7768</strong></td><td><strong>0.7699 ± 0.0103</strong></td><td>0.9372</td></tr>
+<tr><td><code>p6_ref_adam</code></td><td><code>[64, 32]</code></td><td><code>relu / he</code></td><td><code>Adam (lr=1e-3)</code></td><td>130,309</td><td>0.7981 ± 0.0431</td><td>0.7391</td><td>0.7379 ± 0.0000</td><td><strong>0.9395</strong></td></tr>
+</tbody></table>
+<blockquote><strong>Table 5.</strong> P7 shortlisted finalists evaluated across 5 matched seeds <code>42–46</code> (<code>results/tables/p7_finalists_summary.csv</code>).</blockquote>
+<figure><img src="../results/figures/p7_activation_init_heatmap.png" alt="P7 activation and init heatmap"/></figure>
+<p><em>Figure 7. Stage 1 Activation × Initialization CV Macro-F1 heatmap showing complete collapse of <code>random</code> init and <code>sigmoid</code>.</em></p>
+<hr/>
+<h2>13. Regularization &amp; Generalization (<code>P8</code>)</h2>
+<p>All four regularization mechanisms were implemented from scratch in pure NumPy (<code>src/optimization/regularization.py</code>) and verified by numerical gradient checks (<strong>4/4 passed</strong>, max relative error <code>&lt;= 2.49e-10</code>):</p>
+<ul>
+<li><strong>L1 Weight Penalty (biases unregularized):</strong> $\mathcal{L}_{\text{tot}} = \mathcal{L}_{\text{CE}} + \lambda_1 \sum_l \|\mathbf{W}^{(l)}\|_1, \quad \Delta \nabla_{\mathbf{W}^{(l)}} = \lambda_1 \operatorname{sign}(\mathbf{W}^{(l)})$.</li>
+<li><strong>L2 Weight Penalty (biases unregularized):</strong> $\mathcal{L}_{\text{tot}} = \mathcal{L}_{\text{CE}} + \frac{\lambda_2}{2} \sum_l \|\mathbf{W}^{(l)}\|_F^2, \quad \Delta \nabla_{\mathbf{W}^{(l)}} = \lambda_2 \mathbf{W}^{(l)}$.</li>
+<li><strong>Inverted Dropout (training only, disabled at eval):</strong> $\mathbf{m}^{(l)} \sim \operatorname{Bernoulli}(1-p), \quad \tilde{\mathbf{A}}^{(l)} = \frac{\mathbf{A}^{(l)} \odot \mathbf{m}^{(l)}}{1-p}$, backpropagating through the identical cached mask.</li>
+<li><strong>Leakage-Free Early Stopping:</strong> <code>patience = 15</code>, restoring best-checkpoint weights using an <em>internal group-disjoint monitoring split inside each training fold</em> (<code>val.csv</code> never used for stopping decisions).</li>
+</ul>
+<p><strong>Key P8 Findings (<code>results/tables/p8_shortlist_val_summary.csv</code>):</strong></p>
+<ul>
+<li>On <code>p7_alt_optimizer</code> (<code>Adam 1e-4</code>), <strong><code>L2 = 1e-2</code></strong> lifted 5-fold CV Macro-F1 by <strong>+3.35 pts</strong> (<code>0.7950 → 0.8285</code>) and halved the Frobenius weight norm (<code>||W||_F: 21.924 → 10.973</code>), though final validation Macro-F1 moved slightly lower (<code>0.7699 → 0.7451</code>).</li>
+<li>On <code>p7_compact_tradeoff</code> (<code>[32, 16]</code> MBGD), early stopping selected a CV-derived refit budget of <strong>86 epochs</strong> (<code>860</code> updates, <code>0.679 s</code> median), improving validation Macro-F1 (<code>0.7303 → 0.7353</code>) and lowering validation cross-entropy loss (<code>0.9407 → 0.8064</code>).</li>
+<li>On low-resource folds, holding out an internal monitoring split noticeably reduced CV sample count (<code>CV 0.8292 → 0.7396</code>), demonstrating the small-N cost of internal early-stopping monitors.</li>
+<li><code>L1 = 1e-5</code> increased weight sparsity (<code>0.0021 → 0.0152</code>) without changing dense matrix storage size.</li>
+</ul>
+<figure><img src="../results/figures/p8_overfitting_learning_curves.png" alt="P8 overfitting learning curves"/></figure>
+<p><em>Figure 8. P8 training vs. validation cross-entropy learning curves illustrating overfitting control under L2 and early stopping.</em></p>
+<hr/>
+<h2>14. Cross-Representation Transfer Generalization (<code>RQ1</code> &amp; <code>RQ2</code>)</h2>
+<p>The 3×3 source→target transfer protocol fits vectorizers and selectors <strong>exclusively on the source representation</strong> (<code>105</code> training utterances in one script) and evaluates on all three target representations. Both validation (<code>P4</code>, <code>P9</code>) and sealed-test (<code>P10</code>) evaluations confirm <strong>RQ1</strong> and <strong>RQ2</strong>:</p>
+<table><thead><tr><th>Vectorizer</th><th>Model</th><th>In-Rep Test F1</th><th>Same-Script Cross F1 (Rom ↔ CM)</th><th>Cross-Script F1 (Gur ↔ Latin)</th><th>Cross-Script 0-Vec Rate</th></tr></thead><tbody>
+<tr><td><code>char_tfidf</code></td><td><code>ml_naive_bayes</code></td><td>0.5831</td><td>0.2801</td><td>0.0741</td><td><strong>97.72%</strong></td></tr>
+<tr><td><code>char_tfidf</code></td><td><code>ml_linear_svm</code></td><td>0.5831</td><td>0.3247</td><td>0.0709</td><td><strong>97.72%</strong></td></tr>
+<tr><td><code>char_tfidf</code></td><td><code>ml_logistic_regression</code></td><td>0.5844</td><td>0.3402</td><td>0.0709</td><td><strong>97.72%</strong></td></tr>
+<tr><td><code>char_tfidf</code></td><td><code>dnn_adam_unreg</code></td><td>0.5651</td><td>0.2960</td><td>0.0703</td><td><strong>97.72%</strong></td></tr>
+<tr><td><code>char_tfidf</code></td><td><code>dnn_adam_l2</code></td><td>0.5817</td><td>0.2954</td><td>0.0684</td><td><strong>97.72%</strong></td></tr>
+<tr><td><code>char_tfidf</code></td><td><code>dnn_compact_mbgd_es</code></td><td><strong>0.5943</strong></td><td><strong>0.3893</strong></td><td>0.0697</td><td><strong>97.72%</strong></td></tr>
+<tr><td><code>word_tfidf</code></td><td><code>ml_logistic_regression</code></td><td>0.4949</td><td>0.3713</td><td>0.0615</td><td><strong>97.72%</strong></td></tr>
+<tr><td><code>word_tfidf</code></td><td><code>dnn_compact_mbgd_es</code></td><td>0.4736</td><td>0.3687</td><td>0.0875</td><td><strong>97.72%</strong></td></tr>
+</tbody></table>
+<blockquote><strong>Table 6.</strong> Sealed-test 3×3 cross-representation transfer summary (<code>results/tables/p10_test_transfer_summary.csv</code>). Across every model family, <code>char_tfidf</code> substantially outperforms <code>word_tfidf</code> in-representation (<code>+0.09</code> to <code>+0.15</code> F1), validating <strong>H2</strong>, while Gurmukhi ↔ Latin collapses to <code>~0.06–0.09</code> F1 with <strong>97.72%</strong> all-zero target vectors, validating <strong>H1</strong>.</blockquote>
+<hr/>
+<h2>15. Equal-Budget Mixed-Representation Training &amp; Scenario Diversity (<code>RQ3</code>)</h2>
+<p>Holding training budget constant at <strong>105 utterances</strong>, we compare: (a) <code>single_rep_105u</code>, (b) <code>mixed_105_35groups</code> (parallel triplets, 35 groups × 3 reps), (c) <code>mixed_105_1per_group</code> (diverse, 105 distinct groups × 1 rep), and (d) <code>mixed_315_all</code> (full training set).</p>
+<table><thead><tr><th>Model</th><th><code>single_rep_105u</code></th><th><code>mixed_105_35groups</code> (Parallel)</th><th><code>mixed_105_1per_group</code> (Diverse)</th><th><code>mixed_315_all</code> (Full)</th></tr></thead><tbody>
+<tr><td><code>ml_naive_bayes</code></td><td>0.3454</td><td>0.4918 ± 0.0358</td><td>0.5536 ± 0.0233</td><td>0.5672</td></tr>
+<tr><td><code>ml_linear_svm</code></td><td>0.3540</td><td>0.5216 ± 0.0394</td><td><strong>0.5735 ± 0.0190</strong></td><td>0.6062</td></tr>
+<tr><td><code>ml_logistic_regression</code></td><td>0.3556</td><td><strong>0.5245 ± 0.0441</strong></td><td><strong>0.5735 ± 0.0309</strong></td><td><strong>0.6179</strong></td></tr>
+<tr><td><code>dnn_adam_unreg</code></td><td>0.3401</td><td>0.4931 ± 0.0440</td><td>0.5572 ± 0.0348</td><td>0.5906 ± 0.0115</td></tr>
+<tr><td><code>dnn_adam_l2</code></td><td>0.3503</td><td>0.5147 ± 0.0435</td><td>0.5503 ± 0.0369</td><td>0.6121 ± 0.0217</td></tr>
+<tr><td><code>dnn_compact_mbgd_es</code></td><td><strong>0.3656</strong></td><td>0.4969 ± 0.0520</td><td>0.5577 ± 0.0335</td><td>0.6173 ± 0.0181</td></tr>
+</tbody></table>
+<blockquote><strong>Table 7.</strong> Sealed-test Macro-F1 across equal-budget training regimes (<code>results/tables/p10_test_equal_budget_summary.csv</code>). Human provenance percentages are closely matched (<code>71.05%–72.95%</code>). Exact monotonic ordering <strong><code>Single-Rep &lt; Parallel (35g) &lt; Diverse (105g) &lt; Full (315u)</code></strong> replicates across <strong>6/6 principal models</strong>, strongly confirming <strong>RQ3 / H3</strong>.</blockquote>
+<figure><img src="../results/figures/p10_test_transfer_and_equal_budget.png" alt="P10 transfer and equal-budget replication"/></figure>
+<p><em>Figure 9. Sealed-test replication of cross-script collapse (RQ1) and equal-budget scenario-diversity gains (RQ3).</em></p>
+<hr/>
+<h2>16. Semantic Prediction Consistency Across Representations (<code>RQ4</code>)</h2>
+<p>Using the <strong>22 aligned, 100%-human test triplets</strong> (<code>results/tables/p10_semantic_consistency_test.csv</code>):</p>
+<table><thead><tr><th>Model</th><th>Overall Consistency</th><th>All-3 Correct</th><th>Consistent Incorrect</th><th>Partial (2-of-3)</th><th>All Disagree</th><th>Agree Gur–Rom</th><th>Agree Gur–CM</th><th>Agree Rom–CM</th></tr></thead><tbody>
+<tr><td><code>ml_naive_bayes</code></td><td>0.6818</td><td>0.4545</td><td>0.2273</td><td>0.2273</td><td>0.0909</td><td>0.7727</td><td>0.6818</td><td>0.8182</td></tr>
+<tr><td><code>ml_linear_svm</code></td><td>0.7727</td><td>0.5455</td><td>0.2273</td><td>0.1818</td><td>0.0455</td><td>0.8182</td><td>0.8182</td><td>0.8636</td></tr>
+<tr><td><code>ml_logistic_regression</code></td><td><strong>0.8182</strong></td><td><strong>0.5909</strong></td><td>0.2273</td><td>0.0909</td><td>0.0909</td><td>0.8636</td><td><strong>0.8182</strong></td><td>0.8636</td></tr>
+<tr><td><code>dnn_adam_unreg</code></td><td>0.7364</td><td>0.5455</td><td><strong>0.1909</strong></td><td>0.2000</td><td>0.0637</td><td>0.8273</td><td>0.7364</td><td>0.8454</td></tr>
+<tr><td><code>dnn_adam_l2</code></td><td>0.7909</td><td>0.5637</td><td>0.2273</td><td>0.1636</td><td>0.0455</td><td>0.8545</td><td>0.7909</td><td><strong>0.8909</strong></td></tr>
+<tr><td><code>dnn_compact_mbgd_es</code></td><td>0.7909</td><td>0.5818</td><td>0.2091</td><td>0.1818</td><td><strong>0.0273</strong></td><td><strong>0.8727</strong></td><td>0.8091</td><td>0.8727</td></tr>
+</tbody></table>
+<blockquote><strong>Table 8.</strong> Semantic triplet consistency on the 22 sealed-test groups (<code>n = 22</code> triplets; 5-seed means for DNNs). Notice that roughly <strong>19%–23%</strong> of triplets are <em>consistently incorrect</em> across all three scripts—meaning agreement alone must never be conflated with correctness.</blockquote>
+<figure><img src="../results/figures/p10_test_per_rep_and_consistency.png" alt="P10 per-representation and semantic consistency"/></figure>
+<p><em>Figure 10. Per-representation sealed-test Macro-F1 and stacked triplet semantic consistency outcomes (<code>n = 22</code> groups).</em></p>
+<hr/>
+<h2>17. Official Sealed-Test Evaluation (<code>P10</code> — UCS551 Task 9)</h2>
+<p>All <strong>13 frozen models</strong> were evaluated exactly once against <code>data/splits/test_SEALED.csv</code> (<code>2026-12-27T19:34:07.481895+05:30</code>; SHA-256 unchanged <code>706554b3…</code>).</p>
+<table><thead><tr><th>Model ID</th><th>Family</th><th>Principal</th><th>Val F1 (<code>n=69</code>)</th><th>Test Acc (<code>n=66</code>)</th><th>Test Macro-P</th><th>Test Macro-R</th><th>Test Macro-F1 (± SD)</th><th>Weighted F1</th><th>OvR ROC-AUC</th><th>Δ (Test−Val F1)</th></tr></thead><tbody>
+<tr><td><strong><code>ml_random_forest</code></strong></td><td>ML</td><td>—</td><td>0.6898</td><td><strong>0.6818</strong></td><td><strong>0.7646</strong></td><td><strong>0.6633</strong></td><td><strong>0.6710</strong></td><td><strong>0.6731</strong></td><td>0.8560</td><td>−0.0188</td></tr>
+<tr><td><code>ml_decision_tree</code></td><td>ML</td><td>—</td><td>0.6686</td><td>0.6667</td><td>0.6843</td><td>0.6533</td><td>0.6544</td><td>0.6596</td><td>0.7845</td><td><strong>−0.0142</strong></td></tr>
+<tr><td><strong><code>ml_logistic_regression</code></strong></td><td>ML</td><td>✓</td><td>0.7168</td><td>0.6515</td><td>0.7357</td><td>0.6267</td><td><strong>0.6179</strong></td><td>0.6248</td><td>0.8971</td><td>−0.0989</td></tr>
+<tr><td><strong><code>dnn_compact_mbgd_es</code></strong></td><td>DNN</td><td>✓</td><td>0.7353</td><td>0.6485</td><td>0.7509</td><td>0.6247</td><td><strong>0.6173 ± 0.0181</strong></td><td>0.6263</td><td>0.8963</td><td>−0.1180</td></tr>
+<tr><td><code>dnn_p6_momentum</code></td><td>DNN</td><td>—</td><td>0.7322</td><td>0.6485</td><td>0.7106</td><td>0.6233</td><td>0.6135 ± 0.0283</td><td>0.6227</td><td>0.8937</td><td>−0.1187</td></tr>
+<tr><td><code>dnn_adam_l2</code></td><td>DNN</td><td>✓</td><td>0.7451</td><td>0.6424</td><td>0.6887</td><td>0.6193</td><td>0.6121 ± 0.0217</td><td>0.6198</td><td>0.8883</td><td>−0.1330</td></tr>
+<tr><td><code>ml_linear_svm</code></td><td>ML</td><td>✓</td><td>0.7296</td><td>0.6364</td><td>0.7210</td><td>0.6133</td><td>0.6062</td><td>0.6152</td><td>0.8837</td><td>−0.1234</td></tr>
+<tr><td><code>dnn_p6_adam</code></td><td>DNN</td><td>—</td><td>0.7379</td><td>0.6364</td><td>0.6716</td><td>0.6120</td><td>0.5997 ± 0.0109</td><td>0.6085</td><td><strong>0.8983</strong></td><td>−0.1382</td></tr>
+<tr><td><code>ml_knn</code></td><td>ML</td><td>—</td><td>0.7411</td><td>0.6212</td><td>0.6420</td><td>0.6000</td><td>0.5984</td><td>0.6085</td><td>0.8391</td><td>−0.1427</td></tr>
+<tr><td><code>dnn_p6_mbgd_stable</code></td><td>DNN</td><td>—</td><td>0.7270</td><td>0.6364</td><td>0.7317</td><td>0.6113</td><td>0.5981 ± 0.0201</td><td>0.6072</td><td>0.8964</td><td>−0.1289</td></tr>
+<tr><td><code>dnn_adam_unreg</code></td><td>DNN</td><td>✓</td><td><strong>0.7699</strong></td><td>0.6242</td><td>0.6482</td><td>0.6007</td><td>0.5906 ± 0.0115</td><td>0.6002</td><td>0.8850</td><td>−0.1793</td></tr>
+<tr><td><code>dnn_p6_rmsprop</code></td><td>DNN</td><td>—</td><td>0.7239</td><td>0.6273</td><td>0.6907</td><td>0.6020</td><td>0.5829 ± 0.0151</td><td>0.5927</td><td>0.8436</td><td>−0.1410</td></tr>
+<tr><td><code>ml_naive_bayes</code></td><td>ML</td><td>✓</td><td>0.7657</td><td>0.5909</td><td>0.6107</td><td>0.5700</td><td>0.5672</td><td>0.5776</td><td>0.8551</td><td>−0.1985</td></tr>
+</tbody></table>
+<blockquote><strong>Table 9.</strong> Complete validation vs. official sealed-test performance across all 13 frozen models (<code>results/tables/p10_final_test_metrics.csv</code>, <code>p10_val_vs_test_comparison.csv</code>). Tree models showed the smallest validation-to-test drop (<code>−0.014</code> to <code>−0.019</code>), whereas <code>ml_naive_bayes</code> (<code>−0.199</code>) and <code>dnn_adam_unreg</code> (<code>−0.179</code>) experienced the largest drops.</blockquote>
+<p><strong>Headline Verified Rankings:</strong></p>
+<ul>
+<li><strong>Highest overall observed test performer:</strong> <code>ml_random_forest</code> (<code>0.6710</code>).</li>
+<li><strong>Highest observed principal candidate:</strong> <code>ml_logistic_regression</code> (<code>0.6179</code>).</li>
+<li><strong>Highest observed scratch NumPy DNN:</strong> <code>dnn_compact_mbgd_es</code> (<code>0.6173 ± 0.0181</code>).</li>
+</ul>
+<figure><img src="../results/figures/p10_ml_vs_dnn_test_comparison.png" alt="P10 ML vs DNN comparison"/></figure>
+<p><em>Figure 11. Validation vs. sealed-test Macro-F1 across all 13 frozen models (6 traditional ML baselines + 7 pure NumPy DNNs).</em></p>
+<figure><img src="../results/figures/p10_test_confusion_matrices_v2.png" alt="P10 confusion matrices v2"/></figure>
+<p><em>Figure 12. Corrected <code>v2</code> sealed-test confusion matrices (seed-42 counts with matched seed-42 Accuracy/Macro-F1 titles; 5-seed means reported separately for DNNs).</em></p>
+<figure><img src="../results/figures/p10_test_roc_curves_v2.png" alt="P10 ROC curves v2"/></figure>
+<p><em>Figure 13. Corrected <code>v2</code> macro-average OvR ROC curves (<code>seed=42</code> 200-pt trajectories; legend reconciles exact <code>roc_auc_score</code> for both <code>seed=42</code> and 5-seed mean).</em></p>
+<hr/>
+<h2>18. Statistical Uncertainty, Error Analysis &amp; Computational Efficiency</h2>
+<h3>18.1 Paired 22-Group Bootstrap Confidence Intervals</h3>
+<p>Resampling <strong>scenario groups</strong> (<code>B = 2,000</code>, <code>n = 22</code> groups) avoids falsely treating aligned triplets as independent. <strong>All five paired deltas cross zero</strong>, meaning no principal candidate is statistically distinguishable from another on this 22-group test set:</p>
+<table><thead><tr><th>Comparison (<code>A − B</code>, seed 42)</th><th>Point Δ Macro-F1</th><th>95% Group-Bootstrap CI</th><th>Crosses Zero?</th></tr></thead><tbody>
+<tr><td><code>dnn_adam_unreg − ml_naive_bayes</code></td><td>+0.0159</td><td>[−0.0747, +0.0784]</td><td><strong>Yes</strong></td></tr>
+<tr><td><code>dnn_adam_unreg − ml_linear_svm</code></td><td>−0.0231</td><td>[−0.0685, +0.0232]</td><td><strong>Yes</strong></td></tr>
+<tr><td><code>dnn_adam_l2 − ml_linear_svm</code></td><td>−0.0248</td><td>[−0.0669, +0.0064]</td><td><strong>Yes</strong></td></tr>
+<tr><td><code>dnn_compact_mbgd_es − ml_naive_bayes</code></td><td>+0.0600</td><td>[−0.0574, +0.1624]</td><td><strong>Yes</strong></td></tr>
+<tr><td><code>dnn_adam_unreg − dnn_compact_mbgd_es</code></td><td>−0.0441</td><td>[−0.1078, +0.0128]</td><td><strong>Yes</strong></td></tr>
+</tbody></table>
+<blockquote><strong>Table 10.</strong> Paired 22-group bootstrap comparisons on <code>test_SEALED.csv</code> (<code>results/tables/p10_paired_bootstrap_test.json</code>). Dataset-sampling uncertainty (CI widths <code>~0.28–0.41</code>) dwarfs random-seed initialization SD (<code>0.000–0.028</code>).</blockquote>
+<h3>18.2 Reconciled Error Analysis Denominators</h3>
+<p>Across the 6 principal candidates at <code>seed = 42</code> (<code>6 models × 66 utterances = 396 model-utterance slots</code>, <code>147</code> total wrong predictions; <code>results/tables/p11_p10_reconciliation_audit.json</code>):</p>
+<ul>
+<li><strong>28 / 66 utterances (42.42%)</strong> were misclassified by at least one principal candidate (<code>10</code> code-mixed, <code>9</code> Gurmukhi, <code>9</code> Romanized).</li>
+<li><strong>25 / 66 utterances (37.88%; 89.29% of misclassified utterances)</strong> were <strong>consensus-hard</strong> (<code>&gt;= 4/6</code> principal models wrong), pointing to genuine lexical/topical overlap rather than random model noise.</li>
+<li><strong>By True Intent:</strong> <code>Fees</code> (<code>10</code>), <code>Examination</code> (<code>9</code>), <code>Admission</code> (<code>4</code>), <code>Placement</code> (<code>3</code>), <code>Hostel</code> (<code>2</code>).</li>
+<li><strong>Top Confusion Pairs (summed across all 396 slots):</strong> <code>Examination → Hostel</code> (<strong>38 / 396 = 9.60%</strong>; <code>25.85%</code> of the 147 errors) and <code>Fees → Hostel</code> (<strong>37 / 396 = 9.34%</strong>; <code>25.17%</code> of errors).</li>
+</ul>
+<h3>18.3 Computational Efficiency (Unified Timing &amp; Footprint)</h3>
+<p>From <code>results/tables/p10_final_test_metrics.csv</code>:</p>
+<ul>
+<li><strong>Fastest E2E Train / Smallest Pipeline:</strong> <code>ml_linear_svm</code> (<code>42.18 ms</code>, <code>482.78 KB</code> full pipeline) &amp; <code>ml_naive_bayes</code> (<code>42.96 ms</code>, <code>560.92 KB</code>).</li>
+<li><strong>Best Principal Trade-Off:</strong> <code>ml_logistic_regression</code> (<code>311.29 ms</code>, <code>482.90 KB</code>, Test F1 <code>0.6179</code>, AUC <code>0.8971</code>).</li>
+<li><strong>Best Compact Scratch DNN:</strong> <code>dnn_compact_mbgd_es</code> (<code>781.24 ms</code>, <code>909.41 KB</code>, <code>64,645</code> params, <code>6.57 ms</code> E2E infer, Test F1 <code>0.6173 ± 0.0181</code>).</li>
+<li><strong>Heaviest ML / DNN:</strong> <code>ml_random_forest</code> (<code>405.09 ms</code>, <code>7,298.33 KB</code>), <code>dnn_adam_l2</code> (<code>7,899.19 ms</code>, <code>1,422.41 KB</code>, <code>130,309</code> params).</li>
+</ul>
+<figure><img src="../results/figures/p10_test_bootstrap_and_efficiency_v2.png" alt="P10 bootstrap and efficiency v2"/></figure>
+<p><em>Figure 14. Corrected <code>v2</code> sealed-test sampling uncertainty (<code>xlim=[0.28, 0.88]</code>, zero clipped CIs) and unified training-time vs. serialized-pipeline-size trade-off.</em></p>
+<hr/>
+<h2>19. Negative Results, Limitations, Future Work, Conclusion &amp; References</h2>
+<h3>19.1 Documented Negative Results</h3>
+<ol>
+<li>1. <strong>Local LLM Rewrite Trials (<code>P1-B</code>):</strong> Both <code>Qwen3-4B-Instruct Q4_K_M</code> and <code>Qwen2.5-7B-Instruct Q4_K_M</code> produced <strong>0/6 usable Punjabi linguistic rewrites</strong> (English translation, Hindi/Devanagari drift, hallucinations, copying).</li>
+<li>2. <strong><code>Random</code> Initialization &amp; <code>Sigmoid</code> Collapse (<code>P7</code>):</strong> Every <code>Random</code> init and <code>Sigmoid</code> activation collapsed to <code>~0.064</code> Macro-F1 across optimizers.</li>
+<li>3. <strong>P5 High Learning-Rate Overshoot (<code>P5</code>/<code>P6</code>):</strong> <code>MBGD lr=0.5</code> experienced <code>13.6</code> mean loss spikes and collapsed post-epoch 105 (<code>val F1 0.1266</code>); fixed by <code>lr=0.1</code>.</li>
+<li>4. <strong>Cross-Script Zero-Overlap Collapse (<code>P4</code>/<code>P9</code>/<code>P10</code>):</strong> Gurmukhi ↔ Latin zero-shot transfer collapsed to <code>~0.06–0.09</code> F1 with <strong>97.72%</strong> all-zero target vectors.</li>
+<li>5. <strong>Internal Early-Stopping Sample Cost (<code>P8</code>):</strong> Carving an internal monitoring split inside low-resource CV folds lowered CV F1 by <code>~7–9</code> pts compared with full-fold training.</li>
+<li>6. <strong>Non-Significant Paired Bootstrap Deltas (<code>P10</code>):</strong> All five principal-model paired 95% CIs cross zero on the 22-group test set.</li>
+</ol>
+<h3>19.2 Methodological Limitations</h3>
+<ul>
+<li><strong>Small Corpus Size:</strong> 150 groups (450 utterances; 22 test groups) creates wide sampling CIs (<code>~0.28–0.41</code>).</li>
+<li><strong>Single-Author / Elicited Data:</strong> All human utterances come from one researcher in a university domain; blind re-annotation reflects <em>intra-annotator</em> consistency (with <code>BLV5_30</code> cooling-off exception).</li>
+<li><strong>AI-Assisted Training Provenance:</strong> 87 pilot utterances in <code>train.csv</code> were ChatGPT Plus drafted/edited (strictly excluded from <code>val</code>/<code>test</code>).</li>
+<li><strong>Lexical Boundary Ambiguity:</strong> <code>Examination</code>/<code>Fees</code>/<code>Hostel</code> overlap drove 51% of all seed-42 errors.</li>
+</ul>
+<h3>19.3 Future Work</h3>
+<ol>
+<li>1. Multi-annotator corpus expansion (<code>&gt;= 300</code> groups) with inter-annotator Fleiss&#x27;/Cohen&#x27;s kappa and naturally harvested student queries.</li>
+<li>2. Lightweight <strong>script transliteration</strong> (Gurmukhi ↔ Romanized) or shared <strong>Indic subword embeddings</strong> (e.g., MuRIL) to eliminate the 97.72% cross-script zero-vector barrier.</li>
+<li>3. Probability calibration, focal/class-cost tuning, and multi-label intent support for queries spanning <code>Fees</code> + <code>Hostel</code> or <code>Examination</code> + <code>Hostel</code>.</li>
+</ol>
+<h3>19.4 Conclusion</h3>
+<p>This work delivers a rigorous, fully reproducible, leakage-free evaluation of lightweight Punjabi intent classifiers across Gurmukhi, Romanized, and code-mixed registers, fulfilling every mandatory UCS551 requirement—including a gradient-verified, pure NumPy DNN with six custom optimizers and four regularization mechanisms. While <strong><code>ml_random_forest</code></strong> led overall test Macro-F1 (<strong>0.6710</strong>), <strong><code>ml_logistic_regression</code></strong> (<strong>0.6179</strong>) and our compact scratch NumPy DNN <strong><code>dnn_compact_mbgd_es</code></strong> (<strong>0.6173 ± 0.0181</strong>, 64,645 params) achieved virtually identical principal performance with high triplet consistency (<code>0.8182</code> and <code>0.7909</code>). Beyond headline accuracy, the study empirically establishes that cross-script deployment without transliteration fails catastrophically and that <strong>scenario diversity beats parallel duplication</strong> at fixed annotation budgets.</p>
+<h3>19.5 Verified References</h3>
+<ol>
+<li>1. Cohen, J. (1960). A coefficient of agreement for nominal scales. <em>Educational and Psychological Measurement</em>, 20(1), 37–46.</li>
+<li>2. Conneau, A., et al. (2020). Unsupervised cross-lingual representation learning at scale (<em>XLM-RoBERTa</em>). <em>Proceedings of ACL 2020</em>.</li>
+<li>3. FitzGerald, J., et al. (2023). MASSIVE: A 1M-example multilingual natural language understanding dataset with 51 typologically-diverse languages. <em>Proceedings of ACL 2023</em>.</li>
+<li>4. Glorot, X., &amp; Bengio, Y. (2010). Understanding the difficulty of training deep feedforward neural networks. <em>Proceedings of AISTATS 2010</em>.</li>
+<li>5. Harris, C. R., et al. (2020). Array programming with NumPy. <em>Nature</em>, 585, 357–362.</li>
+<li>6. He, K., Zhang, X., Ren, S., &amp; Sun, J. (2015). Delving deep into rectifiers: Surpassing human-level performance on ImageNet classification. <em>Proceedings of ICCV 2015</em>.</li>
+<li>7. Khanuja, S., et al. (2021). MuRIL: Multilingual Representations for Indian Languages. <em>arXiv:2103.10730</em>.</li>
+<li>8. Kingma, D. P., &amp; Ba, J. (2015). Adam: A method for stochastic optimization. <em>Proceedings of ICLR 2015</em>.</li>
+<li>9. Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. <em>Journal of Machine Learning Research</em>, 12, 2825–2830.</li>
+<li>10. <em>PunjabiSafetyBench</em>: Same Intent, Different Script: Cross-Script Safety Degradation in LLMs Across Punjabi Sociolinguistic Variants. <em>EMNLP / ACL Anthology</em> (cited per <code>docs/literature_verification_addendum.md</code>).</li>
+<li>11. Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I., &amp; Salakhutdinov, R. (2014). Dropout: A simple way to prevent neural networks from overfitting. <em>JMLR</em>, 15(56), 1929–1958.</li>
+</ol>
+</body>
+</html>

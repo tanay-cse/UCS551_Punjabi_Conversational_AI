@@ -1,0 +1,146 @@
+{
+  "source_artifacts": [
+    "results/tables/p10_test_predictions_raw.json",
+    "results/tables/p10_final_test_metrics.csv",
+    "results/tables/p10_paired_bootstrap_test.json",
+    "results/tables/p10_error_analysis_test.json",
+    "results/tables/p10_error_analysis_test.csv"
+  ],
+  "test_sealed_csv_opened": false,
+  "models_retrained": false,
+  "principal_model_reconciliation": {
+    "ml_naive_bayes": {
+      "n_seeds": 1,
+      "is_deterministic_ml": true,
+      "seed42_accuracy": 0.5909090909090909,
+      "seed42_macro_f1": 0.5672408366545876,
+      "seed42_roc_auc_exact": 0.8550653594771243,
+      "seed42_roc_auc_interp200": 0.8544891122278057,
+      "auc_interp_minus_exact": -0.0005762472493185955,
+      "five_seed_accuracy_mean": 0.5909,
+      "five_seed_accuracy_sd": 0.0,
+      "five_seed_macro_f1_mean": 0.5672,
+      "five_seed_macro_f1_sd": 0.0,
+      "five_seed_roc_auc_ovr_mean": 0.8551,
+      "seed42_n_wrong": 27
+    },
+    "ml_linear_svm": {
+      "n_seeds": 1,
+      "is_deterministic_ml": true,
+      "seed42_accuracy": 0.6363636363636364,
+      "seed42_macro_f1": 0.6061957554640482,
+      "seed42_roc_auc_exact": 0.8836564996368917,
+      "seed42_roc_auc_interp200": 0.882931323283082,
+      "auc_interp_minus_exact": -0.0007251763538097533,
+      "five_seed_accuracy_mean": 0.6364,
+      "five_seed_accuracy_sd": 0.0,
+      "five_seed_macro_f1_mean": 0.6062,
+      "five_seed_macro_f1_sd": 0.0,
+      "five_seed_roc_auc_ovr_mean": 0.8837,
+      "seed42_n_wrong": 24
+    },
+    "ml_logistic_regression": {
+      "n_seeds": 1,
+      "is_deterministic_ml": true,
+      "seed42_accuracy": 0.6515151515151515,
+      "seed42_macro_f1": 0.6179146395400266,
+      "seed42_roc_auc_exact": 0.8970769789397239,
+      "seed42_roc_auc_interp200": 0.8963149078726967,
+      "auc_interp_minus_exact": -0.0007620710670271924,
+      "five_seed_accuracy_mean": 0.6515,
+      "five_seed_accuracy_sd": 0.0,
+      "five_seed_macro_f1_mean": 0.6179,
+      "five_seed_macro_f1_sd": 0.0,
+      "five_seed_roc_auc_ovr_mean": 0.8971,
+      "seed42_n_wrong": 23
+    },
+    "dnn_adam_unreg": {
+      "n_seeds": 5,
+      "is_deterministic_ml": false,
+      "seed42_accuracy": 0.6212121212121212,
+      "seed42_macro_f1": 0.5831279178338002,
+      "seed42_roc_auc_exact": 0.8756318082788672,
+      "seed42_roc_auc_interp200": 0.874824120603015,
+      "auc_interp_minus_exact": -0.0008076876758522644,
+      "five_seed_accuracy_mean": 0.6242,
+      "five_seed_accuracy_sd": 0.0113,
+      "five_seed_macro_f1_mean": 0.5906,
+      "five_seed_macro_f1_sd": 0.0115,
+      "five_seed_roc_auc_ovr_mean": 0.885,
+      "seed42_n_wrong": 25
+    },
+    "dnn_adam_l2": {
+      "n_seeds": 5,
+      "is_deterministic_ml": false,
+      "seed42_accuracy": 0.6060606060606061,
+      "seed42_macro_f1": 0.5814285714285714,
+      "seed42_roc_auc_exact": 0.8737109658678287,
+      "seed42_roc_auc_interp200": 0.8727303182579564,
+      "auc_interp_minus_exact": -0.000980647609872265,
+      "five_seed_accuracy_mean": 0.6424,
+      "five_seed_accuracy_sd": 0.0246,
+      "five_seed_macro_f1_mean": 0.6121,
+      "five_seed_macro_f1_sd": 0.0217,
+      "five_seed_roc_auc_ovr_mean": 0.8883,
+      "seed42_n_wrong": 26
+    },
+    "dnn_compact_mbgd_es": {
+      "n_seeds": 5,
+      "is_deterministic_ml": false,
+      "seed42_accuracy": 0.6666666666666666,
+      "seed42_macro_f1": 0.6272268907563026,
+      "seed42_roc_auc_exact": 0.8917864923747276,
+      "seed42_roc_auc_interp200": 0.8909547738693467,
+      "auc_interp_minus_exact": -0.0008317185053808851,
+      "five_seed_accuracy_mean": 0.6485,
+      "five_seed_accuracy_sd": 0.0177,
+      "five_seed_macro_f1_mean": 0.6173,
+      "five_seed_macro_f1_sd": 0.0181,
+      "five_seed_roc_auc_ovr_mean": 0.8963,
+      "seed42_n_wrong": 22
+    }
+  },
+  "headline_rankings_verified": {
+    "highest_overall_test_model": "ml_random_forest",
+    "highest_overall_test_macro_f1": 0.671,
+    "highest_principal_candidate": "ml_logistic_regression",
+    "highest_principal_macro_f1": 0.6179,
+    "highest_scratch_dnn": "dnn_compact_mbgd_es",
+    "highest_scratch_dnn_macro_f1": 0.6173,
+    "highest_scratch_dnn_macro_f1_sd": 0.0181,
+    "all_paired_bootstrap_95ci_cross_zero": true,
+    "n_paired_bootstrap_comparisons": 5
+  },
+  "error_analysis_denominator_reconciliation": {
+    "n_principal_models": 6,
+    "n_test_utterances": 66,
+    "total_model_utterance_slots": 396,
+    "total_wrong_predictions_seed42": 147,
+    "n_utterances_misclassified_by_any_principal": 28,
+    "pct_utterances_misclassified_by_any": 42.42,
+    "n_consensus_hard_ge4_wrong": 25,
+    "pct_all_utterances_consensus_hard": 37.88,
+    "pct_misclassified_that_are_consensus_hard": 89.29,
+    "sum_top10_confusion_pair_counts": 147,
+    "top_two_confusion_pairs": [
+      {
+        "pair": "Examination -> Hostel",
+        "count": 38,
+        "pct_of_396_slots": 9.6,
+        "pct_of_total_wrong_seed42": 25.85
+      },
+      {
+        "pair": "Fees -> Hostel",
+        "count": 37,
+        "pct_of_396_slots": 9.34,
+        "pct_of_total_wrong_seed42": 25.17
+      }
+    ],
+    "n_rows_error_csv": 28
+  },
+  "corrections_applied_in_v2_figures": [
+    "p10_test_confusion_matrices_v2.png: primary titles now display exact seed-42 Accuracy/Macro-F1 matching the matrix counts; 5-seed mean shown separately on subtitle line for DNNs.",
+    "p10_test_roc_curves_v2.png: legend reconciles exact sklearn roc_auc_score(average='macro') for both seed=42 and 5-seed mean; footnote documents 200-pt linear interpolation vs exact AUC.",
+    "p10_test_bootstrap_and_efficiency_v2.png: widened left-panel x-axis from [0.45, 0.98] to [0.28, 0.88] so no lower 95% CI (min=0.3328 for dnn_adam_l2) or upper 95% CI (max=0.7909 for dnn_compact_mbgd_es) is clipped."
+  ]
+}
