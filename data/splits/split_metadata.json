@@ -1,0 +1,75 @@
+{
+  "final_dataset": "C:\\UCS551_Punjabi_Conversational_AI\\data\\processed\\punjabi_intent_final_150g_v1.csv",
+  "final_dataset_sha256": "e27938693529385326169f1451a34a2c19cf8d54f2da3af5eef72d3a203ced84",
+  "split_seed": 42,
+  "status": "FROZEN \u2014 test_SEALED.csv SEALED UNTIL P10",
+  "splits": {
+    "train": {
+      "groups": 105,
+      "utterances": 315,
+      "by_intent_utterances": {
+        "Admission": 63,
+        "Fees": 63,
+        "Examination": 63,
+        "Hostel": 63,
+        "Placement": 63
+      },
+      "by_rep_utterances": {
+        "gurmukhi": 105,
+        "romanized": 105,
+        "code_mixed": 105
+      },
+      "human_independent": 228,
+      "ai_assisted_or_edited": 87,
+      "path": "C:\\UCS551_Punjabi_Conversational_AI\\data\\splits\\train.csv",
+      "sha256": "da3ac8b971ab3dd27e1907c1f063ed5d5d78273e86c7a03bb385ffc46f39b0dc"
+    },
+    "val": {
+      "groups": 23,
+      "utterances": 69,
+      "by_intent_utterances": {
+        "Examination": 15,
+        "Hostel": 12,
+        "Placement": 15,
+        "Admission": 12,
+        "Fees": 15
+      },
+      "by_rep_utterances": {
+        "gurmukhi": 23,
+        "romanized": 23,
+        "code_mixed": 23
+      },
+      "human_independent": 69,
+      "ai_assisted_or_edited": 0,
+      "path": "C:\\UCS551_Punjabi_Conversational_AI\\data\\splits\\val.csv",
+      "sha256": "b57887696d46a16ae68f694adcbbfbe5d42f4d69c9bf3f32c14eb2d46588617d"
+    },
+    "test_SEALED": {
+      "groups": 22,
+      "utterances": 66,
+      "by_intent_utterances": {
+        "Admission": 15,
+        "Fees": 12,
+        "Examination": 12,
+        "Hostel": 15,
+        "Placement": 12
+      },
+      "by_rep_utterances": {
+        "gurmukhi": 22,
+        "romanized": 22,
+        "code_mixed": 22
+      },
+      "human_independent": 66,
+      "ai_assisted_or_edited": 0,
+      "path": "C:\\UCS551_Punjabi_Conversational_AI\\data\\splits\\test_SEALED.csv",
+      "sha256": "706554b305143d5809663343789a475dc5afbaa6d811d4c3e92ddaaee97779af"
+    }
+  },
+  "leakage_checks": {
+    "group_id_overlap": 0,
+    "scenario_family_id_overlap": 0,
+    "val_ai_assisted_rows": 0,
+    "test_ai_assisted_rows": 0,
+    "all_groups_have_3_reps": true
+  }
+}

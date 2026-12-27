@@ -1,0 +1,106 @@
+{
+  "word_bow": {
+    "vocab_size": 3865,
+    "train_shape": [
+      315,
+      3865
+    ],
+    "val_shape": [
+      69,
+      3865
+    ],
+    "train_nnz_density": 0.0064,
+    "val_diagnostics_by_rep": {
+      "gurmukhi": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": 0.1773
+      },
+      "romanized": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": 0.1898
+      },
+      "code_mixed": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": 0.1536
+      }
+    }
+  },
+  "word_tfidf": {
+    "vocab_size": 3865,
+    "train_shape": [
+      315,
+      3865
+    ],
+    "val_shape": [
+      69,
+      3865
+    ],
+    "train_nnz_density": 0.0064,
+    "val_diagnostics_by_rep": {
+      "gurmukhi": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": 0.1773
+      },
+      "romanized": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": 0.1898
+      },
+      "code_mixed": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": 0.1536
+      }
+    }
+  },
+  "char_bow": {
+    "vocab_size": 11248,
+    "train_shape": [
+      315,
+      11248
+    ],
+    "val_shape": [
+      69,
+      11248
+    ],
+    "train_nnz_density": 0.01234,
+    "val_diagnostics_by_rep": {
+      "gurmukhi": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": null
+      },
+      "romanized": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": null
+      },
+      "code_mixed": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": null
+      }
+    }
+  },
+  "char_tfidf": {
+    "vocab_size": 11248,
+    "train_shape": [
+      315,
+      11248
+    ],
+    "val_shape": [
+      69,
+      11248
+    ],
+    "train_nnz_density": 0.01234,
+    "val_diagnostics_by_rep": {
+      "gurmukhi": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": null
+      },
+      "romanized": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": null
+      },
+      "code_mixed": {
+        "all_zero_rate": 0.0,
+        "word_oov_rate": null
+      }
+    }
+  }
+}

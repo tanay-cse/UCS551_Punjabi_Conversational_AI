@@ -1,0 +1,248 @@
+{
+  "train_rows": 315,
+  "val_rows": 69,
+  "sealed_test_touched": false,
+  "train_missing_text": 0,
+  "train_length_by_rep": {
+    "char_len_mean": {
+      "code_mixed": 73.07,
+      "gurmukhi": 68.4,
+      "romanized": 76.77
+    },
+    "char_len_min": {
+      "code_mixed": 43.0,
+      "gurmukhi": 40.0,
+      "romanized": 43.0
+    },
+    "char_len_max": {
+      "code_mixed": 124.0,
+      "gurmukhi": 124.0,
+      "romanized": 140.0
+    },
+    "word_len_mean": {
+      "code_mixed": 12.35,
+      "gurmukhi": 13.26,
+      "romanized": 13.13
+    },
+    "word_len_min": {
+      "code_mixed": 7.0,
+      "gurmukhi": 6.0,
+      "romanized": 6.0
+    },
+    "word_len_max": {
+      "code_mixed": 23.0,
+      "gurmukhi": 26.0,
+      "romanized": 26.0
+    }
+  },
+  "train_speech_act_dist": {
+    "wh_question": 99,
+    "yes_no": 75,
+    "procedural": 75,
+    "problem_report": 66
+  },
+  "features_fit_on_train_only": {
+    "word_bow": {
+      "vocab_size": 3865,
+      "train_shape": [
+        315,
+        3865
+      ],
+      "val_shape": [
+        69,
+        3865
+      ],
+      "train_nnz_density": 0.0064,
+      "val_diagnostics_by_rep": {
+        "gurmukhi": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1773
+        },
+        "romanized": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1898
+        },
+        "code_mixed": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1536
+        }
+      }
+    },
+    "word_tfidf": {
+      "vocab_size": 3865,
+      "train_shape": [
+        315,
+        3865
+      ],
+      "val_shape": [
+        69,
+        3865
+      ],
+      "train_nnz_density": 0.0064,
+      "val_diagnostics_by_rep": {
+        "gurmukhi": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1773
+        },
+        "romanized": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1898
+        },
+        "code_mixed": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1536
+        }
+      }
+    },
+    "char_bow": {
+      "vocab_size": 11248,
+      "train_shape": [
+        315,
+        11248
+      ],
+      "val_shape": [
+        69,
+        11248
+      ],
+      "train_nnz_density": 0.01234,
+      "val_diagnostics_by_rep": {
+        "gurmukhi": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        },
+        "romanized": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        },
+        "code_mixed": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        }
+      }
+    },
+    "char_tfidf": {
+      "vocab_size": 11248,
+      "train_shape": [
+        315,
+        11248
+      ],
+      "val_shape": [
+        69,
+        11248
+      ],
+      "train_nnz_density": 0.01234,
+      "val_diagnostics_by_rep": {
+        "gurmukhi": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        },
+        "romanized": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        },
+        "code_mixed": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        }
+      }
+    }
+  },
+  "cross_rep_val_oov_zero_preview": {
+    "gurmukhi": {
+      "gurmukhi": {
+        "word_1g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1773
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        }
+      },
+      "romanized": {
+        "word_1g": {
+          "all_zero_rate": 0.9565,
+          "word_oov_rate": 0.9964
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.9565,
+          "word_oov_rate": null
+        }
+      },
+      "code_mixed": {
+        "word_1g": {
+          "all_zero_rate": 0.9565,
+          "word_oov_rate": 0.9963
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.9565,
+          "word_oov_rate": null
+        }
+      }
+    },
+    "romanized": {
+      "gurmukhi": {
+        "word_1g": {
+          "all_zero_rate": 1.0,
+          "word_oov_rate": 1.0
+        },
+        "char_3_5g": {
+          "all_zero_rate": 1.0,
+          "word_oov_rate": null
+        }
+      },
+      "romanized": {
+        "word_1g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.1934
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        }
+      },
+      "code_mixed": {
+        "word_1g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.2959
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        }
+      }
+    },
+    "code_mixed": {
+      "gurmukhi": {
+        "word_1g": {
+          "all_zero_rate": 1.0,
+          "word_oov_rate": 1.0
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.9565,
+          "word_oov_rate": null
+        }
+      },
+      "romanized": {
+        "word_1g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.4124
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        }
+      },
+      "code_mixed": {
+        "word_1g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": 0.176
+        },
+        "char_3_5g": {
+          "all_zero_rate": 0.0,
+          "word_oov_rate": null
+        }
+      }
+    }
+  }
+}
