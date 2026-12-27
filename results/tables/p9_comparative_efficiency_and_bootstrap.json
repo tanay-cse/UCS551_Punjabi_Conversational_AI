@@ -1,0 +1,151 @@
+{
+  "sealed_test_touched": false,
+  "efficiency": [
+    {
+      "model_id": "ml_naive_bayes",
+      "family": "Traditional ML",
+      "parameter_count": 10005,
+      "serialized_model_kb": 156.92,
+      "serialized_full_kb": 560.92,
+      "e2e_train_time_ms_median": 32.91,
+      "model_train_time_ms_median": 3.11,
+      "e2e_infer_ms_median": 5.199,
+      "model_infer_ms_median": 0.392,
+      "val_f1_seed_mean": 0.7657,
+      "val_f1_seed_sd": 0.0
+    },
+    {
+      "model_id": "ml_linear_svm",
+      "family": "Traditional ML",
+      "parameter_count": 10005,
+      "serialized_model_kb": 78.78,
+      "serialized_full_kb": 482.78,
+      "e2e_train_time_ms_median": 34.53,
+      "model_train_time_ms_median": 6.21,
+      "e2e_infer_ms_median": 5.374,
+      "model_infer_ms_median": 0.509,
+      "val_f1_seed_mean": 0.7296,
+      "val_f1_seed_sd": 0.0
+    },
+    {
+      "model_id": "ml_logistic_regression",
+      "family": "Traditional ML",
+      "parameter_count": 10005,
+      "serialized_model_kb": 78.9,
+      "serialized_full_kb": 482.9,
+      "e2e_train_time_ms_median": 180.84,
+      "model_train_time_ms_median": 149.6,
+      "e2e_infer_ms_median": 5.318,
+      "model_infer_ms_median": 0.398,
+      "val_f1_seed_mean": 0.7168,
+      "val_f1_seed_sd": 0.0
+    },
+    {
+      "model_id": "dnn_adam_unreg",
+      "family": "Scratch NumPy DNN",
+      "parameter_count": 130309,
+      "serialized_model_kb": 1018.38,
+      "serialized_full_kb": 1422.41,
+      "e2e_train_time_ms_median": 4027.14,
+      "model_train_time_ms_median": 3998.08,
+      "e2e_infer_ms_median": 5.79,
+      "model_infer_ms_median": 0.684,
+      "val_f1_seed_mean": 0.7699,
+      "val_f1_seed_sd": 0.0103
+    },
+    {
+      "model_id": "dnn_adam_l2",
+      "family": "Scratch NumPy DNN",
+      "parameter_count": 130309,
+      "serialized_model_kb": 1018.38,
+      "serialized_full_kb": 1422.41,
+      "e2e_train_time_ms_median": 4945.71,
+      "model_train_time_ms_median": 4915.26,
+      "e2e_infer_ms_median": 5.776,
+      "model_infer_ms_median": 0.779,
+      "val_f1_seed_mean": 0.7451,
+      "val_f1_seed_sd": 0.0066
+    },
+    {
+      "model_id": "dnn_compact_mbgd_es",
+      "family": "Scratch NumPy DNN",
+      "parameter_count": 64645,
+      "serialized_model_kb": 505.37,
+      "serialized_full_kb": 909.41,
+      "e2e_train_time_ms_median": 522.68,
+      "model_train_time_ms_median": 492.88,
+      "e2e_infer_ms_median": 5.93,
+      "model_infer_ms_median": 0.446,
+      "val_f1_seed_mean": 0.7353,
+      "val_f1_seed_sd": 0.0078
+    }
+  ],
+  "group_bootstrap": {
+    "n_boot": 2000,
+    "n_groups": 23,
+    "single_model_ci": {
+      "ml_naive_bayes": {
+        "point_macro_f1": 0.7657,
+        "ci_low_95": 0.5597,
+        "ci_high_95": 0.888
+      },
+      "ml_linear_svm": {
+        "point_macro_f1": 0.7296,
+        "ci_low_95": 0.512,
+        "ci_high_95": 0.8782
+      },
+      "ml_logistic_regression": {
+        "point_macro_f1": 0.7168,
+        "ci_low_95": 0.4889,
+        "ci_high_95": 0.873
+      },
+      "dnn_adam_unreg": {
+        "point_macro_f1": 0.7764,
+        "ci_low_95": 0.5714,
+        "ci_high_95": 0.9092
+      },
+      "dnn_adam_l2": {
+        "point_macro_f1": 0.7497,
+        "ci_low_95": 0.5233,
+        "ci_high_95": 0.8936
+      },
+      "dnn_compact_mbgd_es": {
+        "point_macro_f1": 0.7319,
+        "ci_low_95": 0.4981,
+        "ci_high_95": 0.8862
+      }
+    },
+    "paired_deltas": {
+      "dnn_adam_unreg__minus__ml_naive_bayes": {
+        "point_delta": 0.0107,
+        "ci_low_95": -0.1087,
+        "ci_high_95": 0.1349,
+        "crosses_zero": true
+      },
+      "dnn_adam_unreg__minus__ml_linear_svm": {
+        "point_delta": 0.0468,
+        "ci_low_95": 0.0,
+        "ci_high_95": 0.1103,
+        "crosses_zero": true
+      },
+      "dnn_adam_l2__minus__ml_linear_svm": {
+        "point_delta": 0.0201,
+        "ci_low_95": -0.0345,
+        "ci_high_95": 0.0747,
+        "crosses_zero": true
+      },
+      "dnn_compact_mbgd_es__minus__ml_naive_bayes": {
+        "point_delta": -0.0338,
+        "ci_low_95": -0.1606,
+        "ci_high_95": 0.0954,
+        "crosses_zero": true
+      },
+      "dnn_adam_unreg__minus__dnn_compact_mbgd_es": {
+        "point_delta": 0.0445,
+        "ci_low_95": 0.0,
+        "ci_high_95": 0.1239,
+        "crosses_zero": true
+      }
+    }
+  }
+}

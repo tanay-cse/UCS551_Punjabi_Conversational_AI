@@ -1,0 +1,14 @@
+{
+  "vectorizer": "char_tfidf",
+  "regime": "mixed_105_1per_group",
+  "model_id": "dnn_adam_l2",
+  "n_utterances": 105,
+  "n_unique_groups": 105,
+  "effective_feature_dim_mean": 2000.0,
+  "parameter_count_mean": 130309,
+  "human_pct_mean": 71.05,
+  "provenance_delta_vs_full_pct": -1.33,
+  "val_accuracy_mean": 0.6348,
+  "val_macro_f1_mean": 0.6372,
+  "val_macro_f1_std": 0.0286
+}

@@ -1,0 +1,173 @@
+{
+  "protocol_version": "1.0.0",
+  "sealed_test_opened_in_p9": false,
+  "test_set_path": "data/splits/test_SEALED.csv",
+  "expected_test_sha256": "706554b305143d5809663343789a475dc5afbaa6d811d4c3e92ddaaee97779af",
+  "selection_criteria": [
+    "Balanced 5-fold StratifiedGroupKFold CV Macro-F1 and held-out human val Macro-F1 (no test peeking)",
+    "Cross-representation transfer robustness & group-triplet semantic consistency",
+    "Generalization gap, training stability, parameter count, serialized size & latency"
+  ],
+  "seed_policy": "Fixed multi-seed evaluation [42, 43, 44, 45, 46] for all DNNs; zero seed selection on test.",
+  "primary_feature_pipeline": "char_wb (3,5) TF-IDF (sublinear_tf=True) + Chi2(k=2000), fit strictly on train.csv",
+  "principal_candidates": [
+    {
+      "model_id": "ml_naive_bayes",
+      "label": "Naive Bayes (alpha=0.1)",
+      "p4_name": "Naive Bayes"
+    },
+    {
+      "model_id": "ml_linear_svm",
+      "label": "Linear SVM (C=2.0)",
+      "p4_name": "Linear SVM"
+    },
+    {
+      "model_id": "ml_logistic_regression",
+      "label": "Logistic Regression (C=10.0)",
+      "p4_name": "Logistic Regression"
+    },
+    {
+      "model_id": "dnn_adam_unreg",
+      "label": "DNN Adam (Unreg, 64-32)",
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "activation": "tanh",
+      "init": "he",
+      "opt_type": "adam",
+      "opt_kwargs": {
+        "lr": 0.0001,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "eps": 1e-08
+      },
+      "batch_size": 32,
+      "epochs": 150,
+      "l1_lambda": 0.0,
+      "l2_lambda": 0.0,
+      "dropout_rate": 0.0
+    },
+    {
+      "model_id": "dnn_adam_l2",
+      "label": "DNN Adam (L2=1e-2, 64-32)",
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "activation": "tanh",
+      "init": "he",
+      "opt_type": "adam",
+      "opt_kwargs": {
+        "lr": 0.0001,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "eps": 1e-08
+      },
+      "batch_size": 32,
+      "epochs": 150,
+      "l1_lambda": 0.0,
+      "l2_lambda": 0.01,
+      "dropout_rate": 0.0
+    },
+    {
+      "model_id": "dnn_compact_mbgd_es",
+      "label": "DNN Compact MBGD (ES-Refit 86ep, 32-16)",
+      "hidden_dims": [
+        32,
+        16
+      ],
+      "activation": "tanh",
+      "init": "he",
+      "opt_type": "minibatch_gd",
+      "opt_kwargs": {
+        "lr": 0.1
+      },
+      "batch_size": 32,
+      "epochs": 86,
+      "l1_lambda": 0.0,
+      "l2_lambda": 0.0,
+      "dropout_rate": 0.0
+    }
+  ],
+  "additional_task9_comparison_models": [
+    {
+      "model_id": "ml_knn",
+      "params": {
+        "metric": "cosine",
+        "n_neighbors": 11,
+        "weights": "distance"
+      }
+    },
+    {
+      "model_id": "ml_decision_tree",
+      "params": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_split": 2
+      }
+    },
+    {
+      "model_id": "ml_random_forest",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_split": 2
+      }
+    },
+    {
+      "model_id": "dnn_p6_mbgd_stable",
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "activation": "relu",
+      "init": "he",
+      "opt": "minibatch_gd(lr=0.1)",
+      "epochs": 150
+    },
+    {
+      "model_id": "dnn_p6_momentum",
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "activation": "relu",
+      "init": "he",
+      "opt": "momentum(lr=0.05, beta=0.9)",
+      "epochs": 150
+    },
+    {
+      "model_id": "dnn_p6_rmsprop",
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "activation": "relu",
+      "init": "he",
+      "opt": "rmsprop(lr=0.001, rho=0.9)",
+      "epochs": 150
+    },
+    {
+      "model_id": "dnn_p6_adam",
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "activation": "relu",
+      "init": "he",
+      "opt": "adam(lr=0.001)",
+      "epochs": 150
+    }
+  ],
+  "required_p10_outputs": [
+    "Accuracy, Macro/Weighted Precision, Recall, F1, OvR ROC-AUC",
+    "Confusion matrices for all principal candidates",
+    "Per-representation (gurmukhi, romanized, code_mixed) metrics",
+    "Group-id triplet semantic prediction consistency (all-3 correct vs consistent incorrect)",
+    "3x3 cross-representation transfer verification & equal-budget check",
+    "Paired group-level bootstrap 95% CIs (B=2000) & separate seed SD",
+    "Unified end-to-end & model-only timing + serialized size",
+    "Qualitative error analysis of misclassified test utterances"
+  ]
+}

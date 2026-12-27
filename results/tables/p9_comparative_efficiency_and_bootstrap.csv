@@ -1,0 +1,7 @@
+model_id,family,parameter_count,serialized_model_kb,serialized_full_kb,e2e_train_time_ms_median,model_train_time_ms_median,e2e_infer_ms_median,model_infer_ms_median,val_f1_seed_mean,val_f1_seed_sd
+ml_naive_bayes,Traditional ML,10005,156.92,560.92,32.91,3.11,5.199,0.392,0.7657,0.0
+ml_linear_svm,Traditional ML,10005,78.78,482.78,34.53,6.21,5.374,0.509,0.7296,0.0
+ml_logistic_regression,Traditional ML,10005,78.9,482.9,180.84,149.6,5.318,0.398,0.7168,0.0
+dnn_adam_unreg,Scratch NumPy DNN,130309,1018.38,1422.41,4027.14,3998.08,5.79,0.684,0.7699,0.0103
+dnn_adam_l2,Scratch NumPy DNN,130309,1018.38,1422.41,4945.71,4915.26,5.776,0.779,0.7451,0.0066
+dnn_compact_mbgd_es,Scratch NumPy DNN,64645,505.37,909.41,522.68,492.88,5.93,0.446,0.7353,0.0078

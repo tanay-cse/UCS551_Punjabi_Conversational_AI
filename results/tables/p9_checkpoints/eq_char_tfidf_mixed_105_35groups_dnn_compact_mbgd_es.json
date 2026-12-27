@@ -1,0 +1,14 @@
+{
+  "vectorizer": "char_tfidf",
+  "regime": "mixed_105_35groups",
+  "model_id": "dnn_compact_mbgd_es",
+  "n_utterances": 105,
+  "n_unique_groups": 35,
+  "effective_feature_dim_mean": 2000.0,
+  "parameter_count_mean": 64645,
+  "human_pct_mean": 72.95,
+  "provenance_delta_vs_full_pct": 0.57,
+  "val_accuracy_mean": 0.5884,
+  "val_macro_f1_mean": 0.5812,
+  "val_macro_f1_std": 0.035
+}

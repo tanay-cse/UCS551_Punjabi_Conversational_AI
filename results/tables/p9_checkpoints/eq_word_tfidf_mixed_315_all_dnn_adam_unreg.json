@@ -1,0 +1,14 @@
+{
+  "vectorizer": "word_tfidf",
+  "regime": "mixed_315_all",
+  "model_id": "dnn_adam_unreg",
+  "n_utterances": 315,
+  "n_unique_groups": 105,
+  "effective_feature_dim_mean": 2000.0,
+  "parameter_count_mean": 130309,
+  "human_pct_mean": 72.38,
+  "provenance_delta_vs_full_pct": 0.0,
+  "val_accuracy_mean": 0.6464,
+  "val_macro_f1_mean": 0.636,
+  "val_macro_f1_std": 0.016
+}

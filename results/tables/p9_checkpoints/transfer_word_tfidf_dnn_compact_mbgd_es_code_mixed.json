@@ -1,0 +1,47 @@
+[
+  {
+    "vectorizer": "word_tfidf",
+    "model_id": "dnn_compact_mbgd_es",
+    "source_rep": "code_mixed",
+    "target_rep": "gurmukhi",
+    "source_vocab_raw": 1419,
+    "effective_feature_dim": 1419,
+    "parameter_count": 46053,
+    "word_oov_rate": 1.0,
+    "all_zero_vector_rate": 1.0,
+    "val_accuracy_mean": 0.2,
+    "val_macro_f1_mean": 0.0666,
+    "val_macro_f1_std": 0.006,
+    "source_overall_val_f1_mean": 0.4678
+  },
+  {
+    "vectorizer": "word_tfidf",
+    "model_id": "dnn_compact_mbgd_es",
+    "source_rep": "code_mixed",
+    "target_rep": "romanized",
+    "source_vocab_raw": 1419,
+    "effective_feature_dim": 1419,
+    "parameter_count": 46053,
+    "word_oov_rate": 0.4124,
+    "all_zero_vector_rate": 0.0,
+    "val_accuracy_mean": 0.4957,
+    "val_macro_f1_mean": 0.469,
+    "val_macro_f1_std": 0.0624,
+    "source_overall_val_f1_mean": 0.4678
+  },
+  {
+    "vectorizer": "word_tfidf",
+    "model_id": "dnn_compact_mbgd_es",
+    "source_rep": "code_mixed",
+    "target_rep": "code_mixed",
+    "source_vocab_raw": 1419,
+    "effective_feature_dim": 1419,
+    "parameter_count": 46053,
+    "word_oov_rate": 0.176,
+    "all_zero_vector_rate": 0.0,
+    "val_accuracy_mean": 0.7217,
+    "val_macro_f1_mean": 0.72,
+    "val_macro_f1_std": 0.0421,
+    "source_overall_val_f1_mean": 0.4678
+  }
+]
