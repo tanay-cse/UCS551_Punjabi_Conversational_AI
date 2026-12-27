@@ -1,0 +1,528 @@
+{
+  "file": "C:\\UCS551_Punjabi_Conversational_AI\\data\\raw\\expansion_100_human_completed_v1.csv",
+  "bytes": 46688,
+  "sha256": "c047f081bbcdd28a2d78ad9b4941b2e0ebee464354f247261e69ccb0d9ad52c6",
+  "total_groups": 100,
+  "unique_groups": 100,
+  "unique_families": 100,
+  "filled_utterances": 300,
+  "blank_fields": [],
+  "missing_columns": [],
+  "intent_distribution": {
+    "Admission": 20,
+    "Fees": 20,
+    "Examination": 20,
+    "Hostel": 20,
+    "Placement": 20
+  },
+  "pool_distribution": {
+    "val_or_test_reserved": 35,
+    "train_pool": 65
+  },
+  "intent_and_pool": {
+    "Admission": {
+      "val_or_test_reserved": 7,
+      "train_pool": 13
+    },
+    "Fees": {
+      "val_or_test_reserved": 7,
+      "train_pool": 13
+    },
+    "Examination": {
+      "val_or_test_reserved": 7,
+      "train_pool": 13
+    },
+    "Hostel": {
+      "val_or_test_reserved": 7,
+      "train_pool": 13
+    },
+    "Placement": {
+      "val_or_test_reserved": 7,
+      "train_pool": 13
+    }
+  },
+  "speech_act_distribution": {
+    "": 100
+  },
+  "schema_errors": [
+    "Row 2 (G051): empty 'scenario_topic'",
+    "Row 2 (G051): empty 'speech_act'",
+    "Row 3 (G052): empty 'scenario_topic'",
+    "Row 3 (G052): empty 'speech_act'",
+    "Row 4 (G053): empty 'scenario_topic'",
+    "Row 4 (G053): empty 'speech_act'",
+    "Row 5 (G054): empty 'scenario_topic'",
+    "Row 5 (G054): empty 'speech_act'",
+    "Row 6 (G055): empty 'scenario_topic'",
+    "Row 6 (G055): empty 'speech_act'",
+    "Row 7 (G056): empty 'scenario_topic'",
+    "Row 7 (G056): empty 'speech_act'",
+    "Row 8 (G057): empty 'scenario_topic'",
+    "Row 8 (G057): empty 'speech_act'",
+    "Row 9 (G058): empty 'scenario_topic'",
+    "Row 9 (G058): empty 'speech_act'",
+    "Row 10 (G059): empty 'scenario_topic'",
+    "Row 10 (G059): empty 'speech_act'",
+    "Row 11 (G060): empty 'scenario_topic'",
+    "Row 11 (G060): empty 'speech_act'",
+    "Row 12 (G061): empty 'scenario_topic'",
+    "Row 12 (G061): empty 'speech_act'",
+    "Row 13 (G062): empty 'scenario_topic'",
+    "Row 13 (G062): empty 'speech_act'",
+    "Row 14 (G063): empty 'scenario_topic'",
+    "Row 14 (G063): empty 'speech_act'",
+    "Row 15 (G064): empty 'scenario_topic'",
+    "Row 15 (G064): empty 'speech_act'",
+    "Row 16 (G065): empty 'scenario_topic'",
+    "Row 16 (G065): empty 'speech_act'",
+    "Row 17 (G066): empty 'scenario_topic'",
+    "Row 17 (G066): empty 'speech_act'",
+    "Row 18 (G067): empty 'scenario_topic'",
+    "Row 18 (G067): empty 'speech_act'",
+    "Row 19 (G068): empty 'scenario_topic'",
+    "Row 19 (G068): empty 'speech_act'",
+    "Row 20 (G069): empty 'scenario_topic'",
+    "Row 20 (G069): empty 'speech_act'",
+    "Row 21 (G070): empty 'scenario_topic'",
+    "Row 21 (G070): empty 'speech_act'",
+    "Row 22 (G071): empty 'scenario_topic'",
+    "Row 22 (G071): empty 'speech_act'",
+    "Row 23 (G072): empty 'scenario_topic'",
+    "Row 23 (G072): empty 'speech_act'",
+    "Row 24 (G073): empty 'scenario_topic'",
+    "Row 24 (G073): empty 'speech_act'",
+    "Row 25 (G074): empty 'scenario_topic'",
+    "Row 25 (G074): empty 'speech_act'",
+    "Row 26 (G075): empty 'scenario_topic'",
+    "Row 26 (G075): empty 'speech_act'",
+    "Row 27 (G076): empty 'scenario_topic'",
+    "Row 27 (G076): empty 'speech_act'",
+    "Row 28 (G077): empty 'scenario_topic'",
+    "Row 28 (G077): empty 'speech_act'",
+    "Row 29 (G078): empty 'scenario_topic'",
+    "Row 29 (G078): empty 'speech_act'",
+    "Row 30 (G079): empty 'scenario_topic'",
+    "Row 30 (G079): empty 'speech_act'",
+    "Row 31 (G080): empty 'scenario_topic'",
+    "Row 31 (G080): empty 'speech_act'",
+    "Row 32 (G081): empty 'scenario_topic'",
+    "Row 32 (G081): empty 'speech_act'",
+    "Row 33 (G082): empty 'scenario_topic'",
+    "Row 33 (G082): empty 'speech_act'",
+    "Row 34 (G083): empty 'scenario_topic'",
+    "Row 34 (G083): empty 'speech_act'",
+    "Row 35 (G084): empty 'scenario_topic'",
+    "Row 35 (G084): empty 'speech_act'",
+    "Row 36 (G085): empty 'scenario_topic'",
+    "Row 36 (G085): empty 'speech_act'",
+    "Row 37 (G086): empty 'scenario_topic'",
+    "Row 37 (G086): empty 'speech_act'",
+    "Row 38 (G087): empty 'scenario_topic'",
+    "Row 38 (G087): empty 'speech_act'",
+    "Row 39 (G088): empty 'scenario_topic'",
+    "Row 39 (G088): empty 'speech_act'",
+    "Row 40 (G089): empty 'scenario_topic'",
+    "Row 40 (G089): empty 'speech_act'",
+    "Row 41 (G090): empty 'scenario_topic'",
+    "Row 41 (G090): empty 'speech_act'",
+    "Row 42 (G091): empty 'scenario_topic'",
+    "Row 42 (G091): empty 'speech_act'",
+    "Row 43 (G092): empty 'scenario_topic'",
+    "Row 43 (G092): empty 'speech_act'",
+    "Row 44 (G093): empty 'scenario_topic'",
+    "Row 44 (G093): empty 'speech_act'",
+    "Row 45 (G094): empty 'scenario_topic'",
+    "Row 45 (G094): empty 'speech_act'",
+    "Row 46 (G095): empty 'scenario_topic'",
+    "Row 46 (G095): empty 'speech_act'",
+    "Row 47 (G096): empty 'scenario_topic'",
+    "Row 47 (G096): empty 'speech_act'",
+    "Row 48 (G097): empty 'scenario_topic'",
+    "Row 48 (G097): empty 'speech_act'",
+    "Row 49 (G098): empty 'scenario_topic'",
+    "Row 49 (G098): empty 'speech_act'",
+    "Row 50 (G099): empty 'scenario_topic'",
+    "Row 50 (G099): empty 'speech_act'",
+    "Row 51 (G100): empty 'scenario_topic'",
+    "Row 51 (G100): empty 'speech_act'",
+    "Row 52 (G101): empty 'scenario_topic'",
+    "Row 52 (G101): empty 'speech_act'",
+    "Row 53 (G102): empty 'scenario_topic'",
+    "Row 53 (G102): empty 'speech_act'",
+    "Row 54 (G103): empty 'scenario_topic'",
+    "Row 54 (G103): empty 'speech_act'",
+    "Row 55 (G104): empty 'scenario_topic'",
+    "Row 55 (G104): empty 'speech_act'",
+    "Row 56 (G105): empty 'scenario_topic'",
+    "Row 56 (G105): empty 'speech_act'",
+    "Row 57 (G106): empty 'scenario_topic'",
+    "Row 57 (G106): empty 'speech_act'",
+    "Row 58 (G107): empty 'scenario_topic'",
+    "Row 58 (G107): empty 'speech_act'",
+    "Row 59 (G108): empty 'scenario_topic'",
+    "Row 59 (G108): empty 'speech_act'",
+    "Row 60 (G109): empty 'scenario_topic'",
+    "Row 60 (G109): empty 'speech_act'",
+    "Row 61 (G110): empty 'scenario_topic'",
+    "Row 61 (G110): empty 'speech_act'",
+    "Row 62 (G111): empty 'scenario_topic'",
+    "Row 62 (G111): empty 'speech_act'",
+    "Row 63 (G112): empty 'scenario_topic'",
+    "Row 63 (G112): empty 'speech_act'",
+    "Row 64 (G113): empty 'scenario_topic'",
+    "Row 64 (G113): empty 'speech_act'",
+    "Row 65 (G114): empty 'scenario_topic'",
+    "Row 65 (G114): empty 'speech_act'",
+    "Row 66 (G115): empty 'scenario_topic'",
+    "Row 66 (G115): empty 'speech_act'",
+    "Row 67 (G116): empty 'scenario_topic'",
+    "Row 67 (G116): empty 'speech_act'",
+    "Row 68 (G117): empty 'scenario_topic'",
+    "Row 68 (G117): empty 'speech_act'",
+    "Row 69 (G118): empty 'scenario_topic'",
+    "Row 69 (G118): empty 'speech_act'",
+    "Row 70 (G119): empty 'scenario_topic'",
+    "Row 70 (G119): empty 'speech_act'",
+    "Row 71 (G120): empty 'scenario_topic'",
+    "Row 71 (G120): empty 'speech_act'",
+    "Row 72 (G121): empty 'scenario_topic'",
+    "Row 72 (G121): empty 'speech_act'",
+    "Row 73 (G122): empty 'scenario_topic'",
+    "Row 73 (G122): empty 'speech_act'",
+    "Row 74 (G123): empty 'scenario_topic'",
+    "Row 74 (G123): empty 'speech_act'",
+    "Row 75 (G124): empty 'scenario_topic'",
+    "Row 75 (G124): empty 'speech_act'",
+    "Row 76 (G125): empty 'scenario_topic'",
+    "Row 76 (G125): empty 'speech_act'",
+    "Row 77 (G126): empty 'scenario_topic'",
+    "Row 77 (G126): empty 'speech_act'",
+    "Row 78 (G127): empty 'scenario_topic'",
+    "Row 78 (G127): empty 'speech_act'",
+    "Row 79 (G128): empty 'scenario_topic'",
+    "Row 79 (G128): empty 'speech_act'",
+    "Row 80 (G129): empty 'scenario_topic'",
+    "Row 80 (G129): empty 'speech_act'",
+    "Row 81 (G130): empty 'scenario_topic'",
+    "Row 81 (G130): empty 'speech_act'",
+    "Row 82 (G131): empty 'scenario_topic'",
+    "Row 82 (G131): empty 'speech_act'",
+    "Row 83 (G132): empty 'scenario_topic'",
+    "Row 83 (G132): empty 'speech_act'",
+    "Row 84 (G133): empty 'scenario_topic'",
+    "Row 84 (G133): empty 'speech_act'",
+    "Row 85 (G134): empty 'scenario_topic'",
+    "Row 85 (G134): empty 'speech_act'",
+    "Row 86 (G135): empty 'scenario_topic'",
+    "Row 86 (G135): empty 'speech_act'",
+    "Row 87 (G136): empty 'scenario_topic'",
+    "Row 87 (G136): empty 'speech_act'",
+    "Row 88 (G137): empty 'scenario_topic'",
+    "Row 88 (G137): empty 'speech_act'",
+    "Row 89 (G138): empty 'scenario_topic'",
+    "Row 89 (G138): empty 'speech_act'",
+    "Row 90 (G139): empty 'scenario_topic'",
+    "Row 90 (G139): empty 'speech_act'",
+    "Row 91 (G140): empty 'scenario_topic'",
+    "Row 91 (G140): empty 'speech_act'",
+    "Row 92 (G141): empty 'scenario_topic'",
+    "Row 92 (G141): empty 'speech_act'",
+    "Row 93 (G142): empty 'scenario_topic'",
+    "Row 93 (G142): empty 'speech_act'",
+    "Row 94 (G143): empty 'scenario_topic'",
+    "Row 94 (G143): empty 'speech_act'",
+    "Row 95 (G144): empty 'scenario_topic'",
+    "Row 95 (G144): empty 'speech_act'",
+    "Row 96 (G145): empty 'scenario_topic'",
+    "Row 96 (G145): empty 'speech_act'",
+    "Row 97 (G146): empty 'scenario_topic'",
+    "Row 97 (G146): empty 'speech_act'",
+    "Row 98 (G147): empty 'scenario_topic'",
+    "Row 98 (G147): empty 'speech_act'",
+    "Row 99 (G148): empty 'scenario_topic'",
+    "Row 99 (G148): empty 'speech_act'",
+    "Row 100 (G149): empty 'scenario_topic'",
+    "Row 100 (G149): empty 'speech_act'",
+    "Row 101 (G150): empty 'scenario_topic'",
+    "Row 101 (G150): empty 'speech_act'"
+  ],
+  "provenance_errors": [],
+  "qa_v3_flags": [
+    {
+      "group_id": "G138",
+      "intent": "Placement",
+      "rep": "romanized",
+      "flags": [
+        "romanized_missing_punjabi_indicators(1)"
+      ],
+      "text": "Company de package ate stipend baare poori jaankaari kitthon milegi?"
+    },
+    {
+      "group_id": "G146",
+      "intent": "Placement",
+      "rep": "gurmukhi",
+      "flags": [
+        "gurmukhi_contains_non_acronym_latin(1)"
+      ],
+      "text": "ਕੀ ਇੰਟਰਨਸ਼ਿਪ ਤੋਂ ਮਿਲਿਆ ਪ੍ਰੀ-ਪਲੇਸਮੈਂਟ ਆਫ਼ਰ (PPO) ਅੱਗੇ ਦੀਆਂ ਡਰਾਈਵਾਂ 'ਤੇ ਅਸਰ ਪਾਉਂਦਾ ਹੈ?"
+    }
+  ],
+  "exact_or_norm_duplicates_within_expansion": [],
+  "within_expansion_near_dups_gt_0.85": [],
+  "pilot_exact_overlap": [],
+  "pilot_near_overlap_gt_0.85": [],
+  "pilot_topic_overlap": [],
+  "intent_mixup_flags": [
+    {
+      "group_id": "G057",
+      "declared_intent": "Admission",
+      "pool": "val_or_test_reserved",
+      "other_intent_keywords": {
+        "Hostel": [
+          "allot"
+        ]
+      },
+      "own_intent_keywords": [],
+      "gurmukhi_text": "ਮਿਲੀ ਹੋਈ ਸੀਟ ਨੂੰ ਪੱਕਾ ਕਰਨ ਜਾਂ ਅਗਲੇ ਦੌਰ ਵਿੱਚ ਉੱਚੀ ਤਰਜੀਹ ਲਈ ਬਦਲਣ ਦੀ ਕੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?",
+      "code_mixed_text": "Allotted seat nu freeze ja next round vich upgrade karan da ki process hai?"
+    },
+    {
+      "group_id": "G062",
+      "declared_intent": "Admission",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Fees": [
+          "fee",
+          "fees",
+          "ਫ਼ੀਸ",
+          "refund",
+          "bhugtaan"
+        ]
+      },
+      "own_intent_keywords": [],
+      "gurmukhi_text": "ਬਿਨੈ-ਪੱਤਰ ਦੀ ਫ਼ੀਸ ਦਾ ਦੋ ਵਾਰ ਭੁਗਤਾਨ ਹੋ ਗਿਆ ਹੈ, ਮੈਂ ਵਾਧੂ ਰਕਮ ਵਾਪਸ ਲੈਣ ਲਈ ਕੀ ਕਰਾਂ?",
+      "code_mixed_text": "Mere application form di fee di duplicate payment ho gayi hai, refund layi main ki karaan?"
+    },
+    {
+      "group_id": "G074",
+      "declared_intent": "Fees",
+      "pool": "val_or_test_reserved",
+      "other_intent_keywords": {
+        "Examination": [
+          "cgpa"
+        ]
+      },
+      "own_intent_keywords": [
+        "scholarship",
+        "ਵਜ਼ੀਫ਼ਾ"
+      ],
+      "gurmukhi_text": "ਵਜ਼ੀਫ਼ਾ ਨਵਿਆਉਣ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨਾ ਸੀ.ਜੀ.ਪੀ.ਏ. ਚਾਹੀਦਾ ਹੈ?",
+      "code_mixed_text": "Scholarship renewal layi minimum kinna CGPA chahida hai?"
+    },
+    {
+      "group_id": "G083",
+      "declared_intent": "Fees",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Hostel": [
+          "hostel",
+          "ਹੋਸਟਲ",
+          "kamra",
+          "ਕਮਰਾ"
+        ]
+      },
+      "own_intent_keywords": [
+        "fee",
+        "fees",
+        "ਫ਼ੀਸ",
+        "refund"
+      ],
+      "gurmukhi_text": "ਕਮਰਾ ਖਾਲੀ ਕਰਨ ਤੋਂ ਬਾਅਦ ਹੋਸਟਲ ਦੀ ਫ਼ੀਸ ਵਾਪਸ ਲੈਣ ਦੀ ਕੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?",
+      "code_mixed_text": "Room vacate karan ton baad hostel fee refund lain da ki process hai?"
+    },
+    {
+      "group_id": "G089",
+      "declared_intent": "Fees",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Hostel": [
+          "ਮੈਸ"
+        ],
+        "Placement": [
+          "internship",
+          "ਇੰਟਰਨਸ਼ਿਪ"
+        ]
+      },
+      "own_intent_keywords": [
+        "fee",
+        "fees",
+        "ਫ਼ੀਸ"
+      ],
+      "gurmukhi_text": "ਕੀ ਇੱਕ ਸਮੈਸਟਰ ਦੀ ਇੰਟਰਨਸ਼ਿਪ ਦੌਰਾਨ ਵੀ ਫ਼ੀਸ ਲਈ ਜਾਂਦੀ ਹੈ?",
+      "code_mixed_text": "Ki semester-long internship dauran vi fees charge kiti jandi hai?"
+    },
+    {
+      "group_id": "G093",
+      "declared_intent": "Examination",
+      "pool": "val_or_test_reserved",
+      "other_intent_keywords": {
+        "Hostel": [
+          "ਮੈਸ"
+        ]
+      },
+      "own_intent_keywords": [],
+      "gurmukhi_text": "ਸਮੈਸਟਰ ਪ੍ਰੀਖਿਆ ਦਾ ਨਤੀਜਾ ਕਦੋਂ ਘੋਸ਼ਿਤ ਕੀਤਾ ਜਾਵੇਗਾ?",
+      "code_mixed_text": "Semester exam da result kadon declare hovega?"
+    },
+    {
+      "group_id": "G098",
+      "declared_intent": "Examination",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Placement": [
+          "tpo"
+        ]
+      },
+      "own_intent_keywords": [
+        "date sheet",
+        "datesheet"
+      ],
+      "gurmukhi_text": "ਡੇਟਸ਼ੀਟ ਵਿੱਚ ਬਦਲਾਅ ਜਾਂ ਪ੍ਰੀਖਿਆ ਮੁਲਤਵੀ ਹੋਣ ਦਾ ਨੋਟਿਸ ਕਿੱਥੋਂ ਮਿਲੇਗਾ?",
+      "code_mixed_text": "Date sheet change jaan postponement notice kitthon collect karna hai?"
+    },
+    {
+      "group_id": "G099",
+      "declared_intent": "Examination",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Hostel": [
+          "ਮੈਸ"
+        ]
+      },
+      "own_intent_keywords": [],
+      "gurmukhi_text": "ਮਿਡ-ਸਮੈਸਟਰ ਟੈਸਟ ਵਿੱਚ ਕਿੰਨਾ ਸਿਲੇਬਸ ਆਵੇਗਾ?",
+      "code_mixed_text": "Mid-semester test vich kinna syllabus cover hovega?"
+    },
+    {
+      "group_id": "G100",
+      "declared_intent": "Examination",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Hostel": [
+          "ਮੈਸ"
+        ]
+      },
+      "own_intent_keywords": [],
+      "gurmukhi_text": "ਅੰਦਰੂਨੀ ਅਤੇ ਸਮੈਸਟਰ ਦੇ ਅੰਤਲੇ ਅੰਕਾਂ ਦਾ ਵੇਟੇਜ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+      "code_mixed_text": "Internal te end-semester marks da weightage kinna hunda hai?"
+    },
+    {
+      "group_id": "G106",
+      "declared_intent": "Examination",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Hostel": [
+          "ਮੈਸ"
+        ]
+      },
+      "own_intent_keywords": [
+        "backlog"
+      ],
+      "gurmukhi_text": "ਕੀ ਮੈਂ ਅਗਲਾ ਸਮੈਸਟਰ ਲਗਾਉਂਦੇ ਹੋਏ ਆਪਣੀ ਪੁਰਾਣੀ ਬੈਕਲਾਗ ਕਲੀਅਰ ਕਰ ਸਕਦਾ ਹਾਂ?",
+      "code_mixed_text": "Ki main next semester attend karde hoye aapni backlog clear kar sakda haan?"
+    },
+    {
+      "group_id": "G116",
+      "declared_intent": "Hostel",
+      "pool": "val_or_test_reserved",
+      "other_intent_keywords": {
+        "Examination": [
+          "ਸਮਾਂ-ਸਾਰਣੀ"
+        ]
+      },
+      "own_intent_keywords": [
+        "hostel",
+        "ਹੋਸਟਲ"
+      ],
+      "gurmukhi_text": "ਹੋਸਟਲ ਦੇ ਕਮਰਿਆਂ ਦੀ ਸਫ਼ਾਈ ਦਾ ਸਮਾਂ-ਸਾਰਣੀ ਕੀ ਹੈ?",
+      "code_mixed_text": "Hostel room cleaning da schedule ki hai?"
+    },
+    {
+      "group_id": "G126",
+      "declared_intent": "Hostel",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Fees": [
+          "fee",
+          "fees",
+          "ਫ਼ੀਸ"
+        ]
+      },
+      "own_intent_keywords": [],
+      "gurmukhi_text": "ਮੈਂ ਸਿੰਗਲ ਕਮਰੇ ਲਈ ਅਰਜ਼ੀ ਕਿਵੇਂ ਦੇ ਸਕਦਾ ਹਾਂ ਅਤੇ ਇਸਦੀ ਫ਼ੀਸ ਕਿੰਨੀ ਹੈ?",
+      "code_mixed_text": "Main single room layi request kiwen kar sakda haan te ihdi fee kinni hai?"
+    },
+    {
+      "group_id": "G135",
+      "declared_intent": "Placement",
+      "pool": "val_or_test_reserved",
+      "other_intent_keywords": {
+        "Examination": [
+          "ਸਮਾਂ-ਸਾਰਣੀ"
+        ]
+      },
+      "own_intent_keywords": [],
+      "gurmukhi_text": "ਐਪਟੀਟਿਊਡ ਟੈਸਟ ਦੀ ਸਮਾਂ-ਸਾਰਣੀ ਕਦੋਂ ਜਾਰੀ ਹੋਵੇਗੀ?",
+      "code_mixed_text": "Aptitude test da schedule kadon jaari hovega?"
+    },
+    {
+      "group_id": "G143",
+      "declared_intent": "Placement",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Examination": [
+          "backlog"
+        ]
+      },
+      "own_intent_keywords": [
+        "placement",
+        "ਪਲੇਸਮੈਂਟ"
+      ],
+      "gurmukhi_text": "ਕੀ ਐਕਟਿਵ ਬੈਕਲਾਗ ਵਾਲੇ ਵਿਦਿਆਰਥੀ ਪਲੇਸਮੈਂਟ ਵਿੱਚ ਬੈਠਣ ਦੇ ਯੋਗ ਹਨ?",
+      "code_mixed_text": "Ki active backlog naal main placement layi eligible haan?"
+    },
+    {
+      "group_id": "G144",
+      "declared_intent": "Placement",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Examination": [
+          "cgpa"
+        ]
+      },
+      "own_intent_keywords": [
+        "placement",
+        "ਪਲੇਸਮੈਂਟ"
+      ],
+      "gurmukhi_text": "ਨਤੀਜਾ ਆਉਣ ਤੋਂ ਬਾਅਦ ਪਲੇਸਮੈਂਟ ਪੋਰਟਲ 'ਤੇ ਸੀਜੀਪੀਏ (CGPA) ਕਿਵੇਂ ਅਪਡੇਟ ਕਰਨਾ ਹੈ?",
+      "code_mixed_text": "Result aaun ton baad placement portal 'te CGPA update kiwen karna hai?"
+    },
+    {
+      "group_id": "G149",
+      "declared_intent": "Placement",
+      "pool": "train_pool",
+      "other_intent_keywords": {
+        "Fees": [
+          "ਜੁਰਮਾਨਾ"
+        ]
+      },
+      "own_intent_keywords": [
+        "placement",
+        "ਪਲੇਸਮੈਂਟ"
+      ],
+      "gurmukhi_text": "ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਰਨ ਤੋਂ ਬਾਅਦ ਪਲੇਸਮੈਂਟ ਡਰਾਈਵ ਛੱਡਣ 'ਤੇ ਕੀ ਜੁਰਮਾਨਾ ਜਾਂ ਕਾਰਵਾਈ ਹੁੰਦੀ ਹੈ?",
+      "code_mixed_text": "Register karan ton baad drive skip karan 'te ki penalty lagdi hai?"
+    }
+  ],
+  "review_worksheet_path": "C:\\UCS551_Punjabi_Conversational_AI\\data\\processed\\expansion_100_human_review_worksheet_v1.csv"
+}

@@ -1,0 +1,26 @@
+{
+  "v2_rows": 100,
+  "v2_sha256": "c80eae681de4bf8fdb6f2323b395040db235a8e24fecaa0dcf74c4b275dc7956",
+  "speech_act_dist": {
+    "procedural": 21,
+    "yes_no": 25,
+    "wh_question": 33,
+    "problem_report": 21
+  },
+  "qa_v4_flag_count": 1,
+  "qa_v4_flags": [
+    {
+      "group_id": "G138",
+      "rep": "romanized",
+      "flags": [
+        "romanized_missing_punjabi_indicators(1)"
+      ],
+      "text": "Company de package ate stipend baare poori jaankaari kitthon milegi?"
+    }
+  ],
+  "exact_dups": [],
+  "near_dups_gt_0.85": [],
+  "pilot_overlap_gt_0.85": [],
+  "g062_g126_in_mixup_flags": [],
+  "total_keyword_hits": 14
+}
