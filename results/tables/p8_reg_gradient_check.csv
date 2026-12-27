@@ -1,0 +1,5 @@
+case,l1_lambda,l2_lambda,dropout_rate,max_W_rel_error,max_b_rel_error,passed
+l2_only,0.0,0.05,0.0,1.496e-10,1.713e-10,True
+l1_only,0.05,0.0,0.0,1.130e-10,1.395e-10,True
+dropout_only,0.0,0.0,0.3,1.238e-10,6.736e-11,True
+combined_l1_l2_dropout,0.02,0.05,0.3,1.073e-10,2.493e-10,True
