@@ -1,0 +1,8 @@
+{
+  "opt_id": "rmsprop",
+  "fold": 0,
+  "diverged": false,
+  "val_acc": 0.793651,
+  "val_macro_f1": 0.790426,
+  "train_time_sec": 3.4493
+}

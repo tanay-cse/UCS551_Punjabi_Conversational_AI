@@ -1,0 +1,8 @@
+{
+  "opt_id": "adam",
+  "fold": 2,
+  "diverged": false,
+  "val_acc": 0.873016,
+  "val_macro_f1": 0.874557,
+  "train_time_sec": 4.3618
+}

@@ -1,0 +1,8 @@
+{
+  "opt_id": "mbgd_stable",
+  "fold": 4,
+  "diverged": false,
+  "val_acc": 0.783333,
+  "val_macro_f1": 0.788526,
+  "train_time_sec": 1.9954
+}

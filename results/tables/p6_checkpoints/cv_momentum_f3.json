@@ -1,0 +1,8 @@
+{
+  "opt_id": "momentum",
+  "fold": 3,
+  "diverged": false,
+  "val_acc": 0.84127,
+  "val_macro_f1": 0.83956,
+  "train_time_sec": 2.3741
+}

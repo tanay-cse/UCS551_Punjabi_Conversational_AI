@@ -1,0 +1,179 @@
+{
+  "p5_protocol_consistency": {
+    "p5_cv_eval_epoch": 150,
+    "p5_heldout_eval_epoch": 150,
+    "early_stopping_used": false,
+    "note": "Both P5 CV and P5 held-out validation were evaluated at fixed epoch 150; the gap (CV 0.8298 vs Val 0.1266) occurred because seed=42 suffered a late mini-batch overshoot at epoch 105 on the full train trajectory."
+  },
+  "p5_ref_seed42_epoch_100_to_108": [
+    {
+      "epoch": 100,
+      "train_loss": 0.074706,
+      "train_acc": 0.974603,
+      "train_macro_f1": 0.974695,
+      "max_batch_grad_norm": 0.485857,
+      "weight_norm": 26.970478,
+      "cumulative_updates": 1000,
+      "cumulative_samples_seen": 31500,
+      "val_loss": 1.432361,
+      "val_acc": 0.652174,
+      "val_macro_f1": 0.677574
+    },
+    {
+      "epoch": 101,
+      "train_loss": 0.028497,
+      "train_acc": 0.993651,
+      "train_macro_f1": 0.993649,
+      "max_batch_grad_norm": 0.918743,
+      "weight_norm": 27.018474,
+      "cumulative_updates": 1010,
+      "cumulative_samples_seen": 31815,
+      "val_loss": 1.092393,
+      "val_acc": 0.73913,
+      "val_macro_f1": 0.736374
+    },
+    {
+      "epoch": 102,
+      "train_loss": 0.051948,
+      "train_acc": 0.987302,
+      "train_macro_f1": 0.987289,
+      "max_batch_grad_norm": 0.641839,
+      "weight_norm": 27.05113,
+      "cumulative_updates": 1020,
+      "cumulative_samples_seen": 32130,
+      "val_loss": 1.193102,
+      "val_acc": 0.710145,
+      "val_macro_f1": 0.722747
+    },
+    {
+      "epoch": 103,
+      "train_loss": 0.045061,
+      "train_acc": 0.980952,
+      "train_macro_f1": 0.980909,
+      "max_batch_grad_norm": 0.441613,
+      "weight_norm": 27.085146,
+      "cumulative_updates": 1030,
+      "cumulative_samples_seen": 32445,
+      "val_loss": 1.263446,
+      "val_acc": 0.73913,
+      "val_macro_f1": 0.742689
+    },
+    {
+      "epoch": 104,
+      "train_loss": 0.035789,
+      "train_acc": 0.990476,
+      "train_macro_f1": 0.990422,
+      "max_batch_grad_norm": 0.532319,
+      "weight_norm": 27.114025,
+      "cumulative_updates": 1040,
+      "cumulative_samples_seen": 32760,
+      "val_loss": 1.131007,
+      "val_acc": 0.753623,
+      "val_macro_f1": 0.750961
+    },
+    {
+      "epoch": 105,
+      "train_loss": 1.875475,
+      "train_acc": 0.130159,
+      "train_macro_f1": 0.046067,
+      "max_batch_grad_norm": 8.4455,
+      "weight_norm": 27.081985,
+      "cumulative_updates": 1050,
+      "cumulative_samples_seen": 33075,
+      "val_loss": 1.979875,
+      "val_acc": 0.15942,
+      "val_macro_f1": 0.055
+    },
+    {
+      "epoch": 106,
+      "train_loss": 1.571852,
+      "train_acc": 0.2,
+      "train_macro_f1": 0.066667,
+      "max_batch_grad_norm": 1.837429,
+      "weight_norm": 27.095966,
+      "cumulative_updates": 1060,
+      "cumulative_samples_seen": 33390,
+      "val_loss": 1.610076,
+      "val_acc": 0.173913,
+      "val_macro_f1": 0.059259
+    },
+    {
+      "epoch": 107,
+      "train_loss": 1.441528,
+      "train_acc": 0.212698,
+      "train_macro_f1": 0.137022,
+      "max_batch_grad_norm": 1.206036,
+      "weight_norm": 27.129768,
+      "cumulative_updates": 1070,
+      "cumulative_samples_seen": 33705,
+      "val_loss": 1.504166,
+      "val_acc": 0.217391,
+      "val_macro_f1": 0.126965
+    },
+    {
+      "epoch": 108,
+      "train_loss": 1.397977,
+      "train_acc": 0.244444,
+      "train_macro_f1": 0.165727,
+      "max_batch_grad_norm": 1.319486,
+      "weight_norm": 27.190984,
+      "cumulative_updates": 1080,
+      "cumulative_samples_seen": 34020,
+      "val_loss": 1.480144,
+      "val_acc": 0.26087,
+      "val_macro_f1": 0.167143
+    }
+  ],
+  "root_cause_summary": "At epoch 104, train loss was 0.0358 (acc 0.9905) with max batch grad norm 0.5323. At epoch 105, a single large-step update (lr=0.5) triggered a 15.9x gradient-norm spike (8.4455) and loss jump (+1.8397 to 1.8755), knocking the network into a flat oscillating basin through epoch 150.",
+  "optimizer_stability_comparison": {
+    "batch_gd": {
+      "seeds_with_spikes": 5,
+      "mean_loss_spikes": 2.6,
+      "max_loss_jump_across_seeds": 1.0998,
+      "max_grad_norm_across_seeds": 3.7635,
+      "n_diverged_runs": 0
+    },
+    "sgd": {
+      "seeds_with_spikes": 0,
+      "mean_loss_spikes": 0.0,
+      "max_loss_jump_across_seeds": 0.0473,
+      "max_grad_norm_across_seeds": 21.7755,
+      "n_diverged_runs": 0
+    },
+    "mbgd_p5_ref": {
+      "seeds_with_spikes": 5,
+      "mean_loss_spikes": 13.6,
+      "max_loss_jump_across_seeds": 10.5228,
+      "max_grad_norm_across_seeds": 9.9207,
+      "n_diverged_runs": 0
+    },
+    "mbgd_stable": {
+      "seeds_with_spikes": 0,
+      "mean_loss_spikes": 0.0,
+      "max_loss_jump_across_seeds": 0.0719,
+      "max_grad_norm_across_seeds": 4.7051,
+      "n_diverged_runs": 0
+    },
+    "momentum": {
+      "seeds_with_spikes": 0,
+      "mean_loss_spikes": 0.0,
+      "max_loss_jump_across_seeds": 0.1524,
+      "max_grad_norm_across_seeds": 2.914,
+      "n_diverged_runs": 0
+    },
+    "rmsprop": {
+      "seeds_with_spikes": 0,
+      "mean_loss_spikes": 0.0,
+      "max_loss_jump_across_seeds": 0.0,
+      "max_grad_norm_across_seeds": 0.8971,
+      "n_diverged_runs": 0
+    },
+    "adam": {
+      "seeds_with_spikes": 0,
+      "mean_loss_spikes": 0.0,
+      "max_loss_jump_across_seeds": 0.0,
+      "max_grad_norm_across_seeds": 0.833,
+      "n_diverged_runs": 0
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "opt_id": "mbgd_p5_ref",
+  "fold": 1,
+  "diverged": false,
+  "val_acc": 0.787879,
+  "val_macro_f1": 0.79316,
+  "train_time_sec": 1.8717
+}

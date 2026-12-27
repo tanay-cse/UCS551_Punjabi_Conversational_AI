@@ -1,0 +1,8 @@
+{
+  "opt_id": "batch_gd",
+  "fold": 3,
+  "diverged": false,
+  "val_acc": 0.587302,
+  "val_macro_f1": 0.528148,
+  "train_time_sec": 17.0598
+}

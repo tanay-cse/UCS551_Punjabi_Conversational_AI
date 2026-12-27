@@ -1,0 +1,8 @@
+{
+  "opt_id": "sgd",
+  "fold": 1,
+  "diverged": false,
+  "val_acc": 0.787879,
+  "val_macro_f1": 0.777379,
+  "train_time_sec": 25.0022
+}
