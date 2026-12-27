@@ -1,0 +1,636 @@
+{
+  "method": "central_finite_differences",
+  "eps": 1e-05,
+  "tolerance": 1e-05,
+  "tiny_norm_rule": "If ||g_ana||_2 < 1e-4, require abs_error < 1e-9 and rel_error < 1e-4 (float64 cancellation guard).",
+  "synthetic_shape": {
+    "N": 12,
+    "D": 8,
+    "hidden_dims": [
+      6,
+      5
+    ],
+    "K": 5
+  },
+  "total_configs": 12,
+  "passed_configs": 12,
+  "supplemental_1layer_total": 2,
+  "supplemental_1layer_passed": 2,
+  "all_passed": true,
+  "results": [
+    {
+      "activation": "sigmoid",
+      "init": "random",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.000193,
+      "min_grad_norm": 2.2493875365704544e-06,
+      "max_W_rel_error": 3.5332132458088783e-06,
+      "max_b_rel_error": 4.742732963602617e-06,
+      "max_W_abs_error": 8.718808846268384e-11,
+      "max_b_abs_error": 2.95557437979224e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 1.2338358783614544e-05,
+          "b_norm": 2.2493875365704544e-06,
+          "W_rel_error": 3.5332132458088783e-06,
+          "b_rel_error": 4.742732963602617e-06,
+          "W_abs_error": 8.718808846268384e-11,
+          "b_abs_error": 2.1336455466927355e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.0005691205895754536,
+          "b_norm": 0.00046592188475928954,
+          "W_rel_error": 5.477770637278343e-08,
+          "b_rel_error": 3.171748891228787e-08,
+          "W_abs_error": 6.23502423763733e-11,
+          "b_abs_error": 2.95557437979224e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.10123168281112103,
+          "b_norm": 0.09050242367840962,
+          "W_rel_error": 3.689708047458707e-10,
+          "b_rel_error": 1.1353190134406845e-10,
+          "W_abs_error": 7.470307093216153e-11,
+          "b_abs_error": 2.0549824471080475e-11
+        }
+      ]
+    },
+    {
+      "activation": "sigmoid",
+      "init": "xavier",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.007302,
+      "min_grad_norm": 0.00678613674633183,
+      "max_W_rel_error": 2.026165555782119e-09,
+      "max_b_rel_error": 2.4073196120700096e-09,
+      "max_W_abs_error": 8.305844710490083e-11,
+      "max_b_abs_error": 4.5904976840442716e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.020496461127678917,
+          "b_norm": 0.00678613674633183,
+          "W_rel_error": 2.026165555782119e-09,
+          "b_rel_error": 2.4073196120700096e-09,
+          "W_abs_error": 8.305844710490083e-11,
+          "b_abs_error": 3.267280015331796e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.0395615518128405,
+          "b_norm": 0.028418450219624608,
+          "W_rel_error": 9.150559467926633e-10,
+          "b_rel_error": 6.747156150889556e-10,
+          "W_abs_error": 7.240206648025092e-11,
+          "b_abs_error": 3.8348744234183576e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.15342583230501908,
+          "b_norm": 0.13017045225558552,
+          "W_rel_error": 2.3974783701951995e-10,
+          "b_rel_error": 1.763264091269581e-10,
+          "W_abs_error": 7.356702287442286e-11,
+          "b_abs_error": 4.5904976840442716e-11
+        }
+      ]
+    },
+    {
+      "activation": "sigmoid",
+      "init": "he",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.00966,
+      "min_grad_norm": 0.014936190989064223,
+      "max_W_rel_error": 1.1339449742699919e-09,
+      "max_b_rel_error": 9.791035194891184e-10,
+      "max_W_abs_error": 8.1595844251254e-11,
+      "max_b_abs_error": 3.7745165606461146e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.035978749463181976,
+          "b_norm": 0.014936190989064223,
+          "W_rel_error": 1.1339449742699919e-09,
+          "b_rel_error": 9.791035194891184e-10,
+          "W_abs_error": 8.1595844251254e-11,
+          "b_abs_error": 2.924815431865933e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.06953304252123611,
+          "b_norm": 0.04974254456682837,
+          "W_rel_error": 4.166389682666469e-10,
+          "b_rel_error": 3.794052548940499e-10,
+          "W_abs_error": 5.7940350191620994e-11,
+          "b_abs_error": 3.7745165606461146e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.20423459574627792,
+          "b_norm": 0.17073559272914865,
+          "W_rel_error": 1.8856135640909561e-10,
+          "b_rel_error": 7.335419647744263e-11,
+          "W_abs_error": 7.702150479996453e-11,
+          "b_abs_error": 2.504834442982014e-11
+        }
+      ]
+    },
+    {
+      "activation": "tanh",
+      "init": "random",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 2.6e-05,
+      "min_grad_norm": 3.609050980493327e-05,
+      "max_W_rel_error": 2.653637507581164e-07,
+      "max_b_rel_error": 2.8313600087771627e-07,
+      "max_W_abs_error": 1.0466267558180315e-10,
+      "max_b_abs_error": 3.079129229301381e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.00019720605857953864,
+          "b_norm": 3.609050980493327e-05,
+          "W_rel_error": 2.653637507581164e-07,
+          "b_rel_error": 2.8313600087771627e-07,
+          "W_abs_error": 1.0466267558180315e-10,
+          "b_abs_error": 2.043704539086458e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.0002586067664419471,
+          "b_norm": 0.0018859066597357772,
+          "W_rel_error": 1.2883093058942612e-07,
+          "b_rel_error": 8.163525030374369e-09,
+          "W_abs_error": 6.66331020093046e-11,
+          "b_abs_error": 3.079129229301381e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.00021133451779826808,
+          "b_norm": 0.09128673973962301,
+          "W_rel_error": 1.5650068765478724e-07,
+          "b_rel_error": 1.4247882447055568e-10,
+          "W_abs_error": 6.614799600178957e-11,
+          "b_abs_error": 2.6012854737505244e-11
+        }
+      ]
+    },
+    {
+      "activation": "tanh",
+      "init": "xavier",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.007302,
+      "min_grad_norm": 0.03713131240359962,
+      "max_W_rel_error": 2.0441171813023873e-10,
+      "max_b_rel_error": 4.385312029780907e-10,
+      "max_W_abs_error": 9.131207362562223e-11,
+      "max_b_abs_error": 3.256647818870367e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.2233533245119433,
+          "b_norm": 0.03713131240359962,
+          "W_rel_error": 2.0441171813023873e-10,
+          "b_rel_error": 4.385312029780907e-10,
+          "W_abs_error": 9.131207362562223e-11,
+          "b_abs_error": 3.256647818870367e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.2753754222570563,
+          "b_norm": 0.06417337490706512,
+          "W_rel_error": 8.811630464074153e-11,
+          "b_rel_error": 1.7979461405511183e-10,
+          "W_abs_error": 4.853012919709007e-11,
+          "b_abs_error": 2.3076054345187658e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.21471416039074562,
+          "b_norm": 0.08644129961928573,
+          "W_rel_error": 1.348808267834209e-10,
+          "b_rel_error": 1.5022787599446905e-10,
+          "W_abs_error": 5.792164695104812e-11,
+          "b_abs_error": 2.5971785680703694e-11
+        }
+      ]
+    },
+    {
+      "activation": "tanh",
+      "init": "he",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.00966,
+      "min_grad_norm": 0.05806255305489129,
+      "max_W_rel_error": 1.3194272518007438e-10,
+      "max_b_rel_error": 2.7242332840768655e-10,
+      "max_W_abs_error": 9.07404778970798e-11,
+      "max_b_abs_error": 4.1467353827875564e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.34386313369569665,
+          "b_norm": 0.05806255305489129,
+          "W_rel_error": 1.3194272518007438e-10,
+          "b_rel_error": 2.7242332840768655e-10,
+          "W_abs_error": 9.07404778970798e-11,
+          "b_abs_error": 3.163518791979409e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.4142483834632032,
+          "b_norm": 0.0860913307138524,
+          "W_rel_error": 7.970607680052459e-11,
+          "b_rel_error": 2.4083350484397594e-10,
+          "W_abs_error": 6.603622693251191e-11,
+          "b_abs_error": 4.1467353827875564e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.29727820735725313,
+          "b_norm": 0.09205014036716443,
+          "W_rel_error": 1.1917707102223507e-10,
+          "b_rel_error": 1.2794913841515643e-10,
+          "W_abs_error": 7.085749206122427e-11,
+          "b_abs_error": 2.3555472300000486e-11
+        }
+      ]
+    },
+    {
+      "activation": "relu",
+      "init": "random",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.012534,
+      "min_grad_norm": 7.883991903728601e-08,
+      "max_W_rel_error": 5.117782020077672e-07,
+      "max_b_rel_error": 8.797241582728251e-05,
+      "max_W_abs_error": 4.368006111928683e-11,
+      "max_b_abs_error": 3.429750440353221e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "L1 bias tiny-norm (7.88e-08): float64 cancellation; abs_err=1.39e-11 < 1e-9.",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 3.832987975533582e-05,
+          "b_norm": 7.883991903728601e-08,
+          "W_rel_error": 5.052207135335518e-07,
+          "b_rel_error": 8.797241582728251e-05,
+          "W_abs_error": 3.873009824590945e-11,
+          "b_abs_error": 1.3870687617033672e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 1.6462502904469563e-05,
+          "b_norm": 4.126107975020249e-06,
+          "W_rel_error": 5.117782020077672e-07,
+          "b_rel_error": 3.1377118698589336e-07,
+          "W_abs_error": 1.6850301724722853e-11,
+          "b_abs_error": 2.589308406358501e-12
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.0055145251030457865,
+          "b_norm": 0.10730347958000133,
+          "W_rel_error": 3.960455367754656e-09,
+          "b_rel_error": 1.598154343876456e-10,
+          "W_abs_error": 4.368006111928683e-11,
+          "b_abs_error": 3.429750440353221e-11
+        }
+      ]
+    },
+    {
+      "activation": "relu",
+      "init": "xavier",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.007302,
+      "min_grad_norm": 0.0776278240449198,
+      "max_W_rel_error": 3.265056738150867e-10,
+      "max_b_rel_error": 1.1391730909448235e-10,
+      "max_W_abs_error": 8.461698727932356e-11,
+      "max_b_abs_error": 2.4580501715487935e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.22194050532447734,
+          "b_norm": 0.0776278240449198,
+          "W_rel_error": 1.9062988786388578e-10,
+          "b_rel_error": 1.1391730909448235e-10,
+          "W_abs_error": 8.461698727932356e-11,
+          "b_abs_error": 1.7686305653338828e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.12794275419681075,
+          "b_norm": 0.1303327140318263,
+          "W_rel_error": 2.1289801112342854e-10,
+          "b_rel_error": 8.333539429652543e-11,
+          "W_abs_error": 5.4477515809949053e-11,
+          "b_abs_error": 2.1722656226811116e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.11374039311346372,
+          "b_norm": 0.15774863820117044,
+          "W_rel_error": 3.265056738150867e-10,
+          "b_rel_error": 7.791034520902172e-11,
+          "W_abs_error": 7.427376739531844e-11,
+          "b_abs_error": 2.4580501715487935e-11
+        }
+      ]
+    },
+    {
+      "activation": "relu",
+      "init": "he",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.00966,
+      "min_grad_norm": 0.2735845149078522,
+      "max_W_rel_error": 8.511516860167859e-11,
+      "max_b_rel_error": 5.036830088481749e-11,
+      "max_W_abs_error": 7.557011023466944e-11,
+      "max_b_abs_error": 2.75599743282951e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.5594829796196347,
+          "b_norm": 0.2735845149078522,
+          "W_rel_error": 6.7535665058666e-11,
+          "b_rel_error": 5.036830088481749e-11,
+          "W_abs_error": 7.557011023466944e-11,
+          "b_abs_error": 2.75599743282951e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.43955624600113696,
+          "b_norm": 0.333638600346694,
+          "W_rel_error": 5.194769250725856e-11,
+          "b_rel_error": 3.5695881688507334e-11,
+          "W_abs_error": 4.5667865413442084e-11,
+          "b_abs_error": 2.3819048008881078e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.3482513931842857,
+          "b_norm": 0.2785649902441414,
+          "W_rel_error": 8.511516860167859e-11,
+          "b_rel_error": 4.324665116726159e-11,
+          "W_abs_error": 5.928295209358211e-11,
+          "b_abs_error": 2.409400592024125e-11
+        }
+      ]
+    },
+    {
+      "activation": "leaky_relu",
+      "init": "random",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.012534,
+      "min_grad_norm": 4.3123338564475664e-07,
+      "max_W_rel_error": 2.3990804325063688e-06,
+      "max_b_rel_error": 6.215276233118936e-05,
+      "max_W_abs_error": 1.1100847983085971e-10,
+      "max_b_abs_error": 5.360529918147543e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "L1 bias tiny-norm (4.31e-07): float64 cancellation; abs_err=5.36e-11 < 1e-9.",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 3.823462527051257e-05,
+          "b_norm": 4.3123338564475664e-07,
+          "W_rel_error": 1.451674810950077e-06,
+          "b_rel_error": 6.215276233118936e-05,
+          "W_abs_error": 1.1100847983085971e-10,
+          "b_abs_error": 5.360529918147543e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 1.6601207804998994e-05,
+          "b_norm": 2.41971196251626e-05,
+          "W_rel_error": 2.3990804325063688e-06,
+          "b_rel_error": 8.541221565852394e-07,
+          "W_abs_error": 7.965527102121746e-11,
+          "b_abs_error": 4.1334582279946667e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.00551634741995067,
+          "b_norm": 0.10730464763050558,
+          "W_rel_error": 7.914720780706286e-09,
+          "b_rel_error": 1.1967491804377788e-10,
+          "W_abs_error": 8.732069887923146e-11,
+          "b_abs_error": 2.568334982124344e-11
+        }
+      ]
+    },
+    {
+      "activation": "leaky_relu",
+      "init": "xavier",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.007302,
+      "min_grad_norm": 0.07754799388019396,
+      "max_W_rel_error": 3.5706797475672826e-10,
+      "max_b_rel_error": 2.505720927651967e-10,
+      "max_W_abs_error": 9.567591145355773e-11,
+      "max_b_abs_error": 3.886272623116253e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.22169046905496845,
+          "b_norm": 0.07754799388019396,
+          "W_rel_error": 2.157871555389561e-10,
+          "b_rel_error": 2.505720927651967e-10,
+          "W_abs_error": 9.567591145355773e-11,
+          "b_abs_error": 3.886272623116253e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.1269608426623047,
+          "b_norm": 0.12916847634654718,
+          "W_rel_error": 3.159798834990606e-10,
+          "b_rel_error": 9.172654696604092e-11,
+          "W_abs_error": 8.023414454671656e-11,
+          "b_abs_error": 2.369635662581254e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.11361391401400837,
+          "b_norm": 0.1569397471193152,
+          "W_rel_error": 3.5706797475672826e-10,
+          "b_rel_error": 9.060167036165847e-11,
+          "W_abs_error": 8.11357803553884e-11,
+          "b_abs_error": 2.8438006469226507e-11
+        }
+      ]
+    },
+    {
+      "activation": "leaky_relu",
+      "init": "he",
+      "hidden_dims": "[6, 5]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.00966,
+      "min_grad_norm": 0.27400133175187924,
+      "max_W_rel_error": 1.0676445520674682e-10,
+      "max_b_rel_error": 7.268075701406845e-11,
+      "max_W_abs_error": 8.364117462429784e-11,
+      "max_b_abs_error": 4.0152012010621803e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.5581325296082674,
+          "b_norm": 0.27400133175187924,
+          "W_rel_error": 7.492949271681547e-11,
+          "b_rel_error": 4.8451406112042114e-11,
+          "W_abs_error": 8.364117462429784e-11,
+          "b_abs_error": 2.655149960068924e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.43490000237639204,
+          "b_norm": 0.3302524470976731,
+          "W_rel_error": 8.355576560823308e-11,
+          "b_rel_error": 3.9881812014118966e-11,
+          "W_abs_error": 7.267680532367855e-11,
+          "b_abs_error": 2.6342132024441823e-11
+        },
+        {
+          "layer": 3,
+          "W_norm": 0.3446373052065944,
+          "b_norm": 0.2762217515299369,
+          "W_rel_error": 1.0676445520674682e-10,
+          "b_rel_error": 7.268075701406845e-11,
+          "W_abs_error": 7.359002826782369e-11,
+          "b_abs_error": 4.0152012010621803e-11
+        }
+      ]
+    }
+  ],
+  "supplemental_1layer_random": [
+    {
+      "activation": "relu",
+      "init": "random",
+      "hidden_dims": "[6]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.012534,
+      "min_grad_norm": 0.001983784082375843,
+      "max_W_rel_error": 3.289230904574091e-09,
+      "max_b_rel_error": 6.437637971843019e-09,
+      "max_W_abs_error": 5.972291835840697e-11,
+      "max_b_abs_error": 2.554176749236172e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.009078553624428562,
+          "b_norm": 0.001983784082375843,
+          "W_rel_error": 3.289230904574091e-09,
+          "b_rel_error": 6.437637971843019e-09,
+          "W_abs_error": 5.972291835840697e-11,
+          "b_abs_error": 2.554176749236172e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.010110162210584967,
+          "b_norm": 0.08091296626861477,
+          "W_rel_error": 2.3368587594924573e-09,
+          "b_rel_error": 9.480834657666703e-11,
+          "W_abs_error": 4.7252042232232477e-11,
+          "b_abs_error": 1.5342449097135894e-11
+        }
+      ]
+    },
+    {
+      "activation": "leaky_relu",
+      "init": "random",
+      "hidden_dims": "[6]",
+      "synth_seed": 42,
+      "min_abs_hidden_preact": 0.012534,
+      "min_grad_norm": 0.001983829397187561,
+      "max_W_rel_error": 5.115794280817158e-09,
+      "max_b_rel_error": 8.402065037668265e-09,
+      "max_W_abs_error": 9.289135309852666e-11,
+      "max_b_abs_error": 3.37619069491731e-11,
+      "tolerance": 1e-05,
+      "eps": 1e-05,
+      "passed": true,
+      "numerical_note": "All tensors well-conditioned (< 1e-5).",
+      "layer_errors": [
+        {
+          "layer": 1,
+          "W_norm": 0.009078878863176607,
+          "b_norm": 0.001983829397187561,
+          "W_rel_error": 5.115794280817158e-09,
+          "b_rel_error": 8.402065037668265e-09,
+          "W_abs_error": 9.289135309852666e-11,
+          "b_abs_error": 3.333652727512384e-11
+        },
+        {
+          "layer": 2,
+          "W_norm": 0.010110754371213232,
+          "b_norm": 0.08091268938497982,
+          "W_rel_error": 3.6266566474652578e-09,
+          "b_rel_error": 2.086317189806524e-10,
+          "W_abs_error": 7.333646904678333e-11,
+          "b_abs_error": 3.37619069491731e-11
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+activation,init,hidden_dims,min_grad_norm,max_W_rel_error,max_b_rel_error,max_b_abs_error,passed,numerical_note
+sigmoid,random,"[6, 5]",2.25e-06,3.533e-06,4.743e-06,2.956e-11,True,All tensors well-conditioned (< 1e-5).
+sigmoid,xavier,"[6, 5]",6.79e-03,2.026e-09,2.407e-09,4.590e-11,True,All tensors well-conditioned (< 1e-5).
+sigmoid,he,"[6, 5]",1.49e-02,1.134e-09,9.791e-10,3.775e-11,True,All tensors well-conditioned (< 1e-5).
+tanh,random,"[6, 5]",3.61e-05,2.654e-07,2.831e-07,3.079e-11,True,All tensors well-conditioned (< 1e-5).
+tanh,xavier,"[6, 5]",3.71e-02,2.044e-10,4.385e-10,3.257e-11,True,All tensors well-conditioned (< 1e-5).
+tanh,he,"[6, 5]",5.81e-02,1.319e-10,2.724e-10,4.147e-11,True,All tensors well-conditioned (< 1e-5).
+relu,random,"[6, 5]",7.88e-08,5.118e-07,8.797e-05,3.430e-11,True,L1 bias tiny-norm (7.88e-08): float64 cancellation; abs_err=1.39e-11 < 1e-9.
+relu,xavier,"[6, 5]",7.76e-02,3.265e-10,1.139e-10,2.458e-11,True,All tensors well-conditioned (< 1e-5).
+relu,he,"[6, 5]",2.74e-01,8.512e-11,5.037e-11,2.756e-11,True,All tensors well-conditioned (< 1e-5).
+leaky_relu,random,"[6, 5]",4.31e-07,2.399e-06,6.215e-05,5.361e-11,True,L1 bias tiny-norm (4.31e-07): float64 cancellation; abs_err=5.36e-11 < 1e-9.
+leaky_relu,xavier,"[6, 5]",7.75e-02,3.571e-10,2.506e-10,3.886e-11,True,All tensors well-conditioned (< 1e-5).
+leaky_relu,he,"[6, 5]",2.74e-01,1.068e-10,7.268e-11,4.015e-11,True,All tensors well-conditioned (< 1e-5).
+relu,random,[6],1.98e-03,3.289e-09,6.438e-09,2.554e-11,True,All tensors well-conditioned (< 1e-5).
+leaky_relu,random,[6],1.98e-03,5.116e-09,8.402e-09,3.376e-11,True,All tensors well-conditioned (< 1e-5).

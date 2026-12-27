@@ -1,0 +1,17 @@
+{
+  "n_samples": 15,
+  "per_intent": 3,
+  "input_dim": 1614,
+  "hidden_dims": [
+    32,
+    16
+  ],
+  "param_count": 52293,
+  "lr": 0.5,
+  "batch_size": 5,
+  "epochs": 250,
+  "final_train_loss": 0.000384,
+  "final_train_acc": 1.0,
+  "train_time_sec": 0.5701,
+  "passed": true
+}

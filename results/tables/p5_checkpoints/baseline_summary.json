@@ -1,0 +1,59 @@
+{
+  "phase": "P5",
+  "sealed_test_touched": false,
+  "framework": "Pure NumPy only (zero DL/autograd/sklearn NN libraries)",
+  "features": "char_wb (3,5) TF-IDF sublinear_tf=True + Chi2(k=2000), fit on train only",
+  "layer_dims": [
+    2000,
+    64,
+    32,
+    5
+  ],
+  "activation": "relu",
+  "init": "he",
+  "optimizer": "vanilla_minibatch_gd",
+  "lr": 0.5,
+  "batch_size": 32,
+  "epochs": 150,
+  "seed": 42,
+  "parameter_count": 130309,
+  "cumulative_updates": 1500,
+  "train_time_sec": 5.6157,
+  "val_infer_time_ms": 2.16,
+  "val_infer_ms_per_sample": 0.0313,
+  "final_train_loss": 1.507614,
+  "final_train_acc": 0.250794,
+  "final_val_loss": 1.781698,
+  "val_accuracy": 0.2319,
+  "val_macro_f1": 0.1266,
+  "val_weighted_f1": 0.1213,
+  "val_macro_precision": 0.0962,
+  "val_macro_recall": 0.2533,
+  "val_roc_auc_ovr": 0.6383,
+  "per_rep_val": {
+    "gurmukhi": {
+      "accuracy": 0.3043,
+      "macro_f1": 0.18
+    },
+    "romanized": {
+      "accuracy": 0.1739,
+      "macro_f1": 0.0696
+    },
+    "code_mixed": {
+      "accuracy": 0.2174,
+      "macro_f1": 0.1126
+    }
+  },
+  "cv_5fold_group_macro_f1_mean": 0.8298,
+  "cv_5fold_group_macro_f1_std": 0.0455,
+  "cv_5fold_group_acc_mean": 0.8284,
+  "reproducibility_check": {
+    "passed": true,
+    "max_abs_weight_diff": 0.0,
+    "max_abs_bias_diff": 0.0
+  },
+  "best_val_epoch": 71,
+  "best_val_macro_f1_observed": 0.773406,
+  "min_val_loss_epoch": 62,
+  "min_val_loss_observed": 0.824483
+}
