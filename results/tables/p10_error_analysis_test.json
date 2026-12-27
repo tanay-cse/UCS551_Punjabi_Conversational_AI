@@ -1,0 +1,59 @@
+{
+  "n_total_test_utterances": 66,
+  "n_misclassified_by_any_principal": 28,
+  "n_consensus_hard_ge4_wrong": 25,
+  "errors_by_rep": {
+    "code_mixed": 10,
+    "gurmukhi": 9,
+    "romanized": 9
+  },
+  "errors_by_intent": {
+    "Fees": 10,
+    "Examination": 9,
+    "Admission": 4,
+    "Placement": 3,
+    "Hostel": 2
+  },
+  "top_confusion_pairs": [
+    {
+      "pair": "Examination -> Hostel",
+      "count": 38
+    },
+    {
+      "pair": "Fees -> Hostel",
+      "count": 37
+    },
+    {
+      "pair": "Fees -> Admission",
+      "count": 17
+    },
+    {
+      "pair": "Examination -> Admission",
+      "count": 12
+    },
+    {
+      "pair": "Admission -> Examination",
+      "count": 12
+    },
+    {
+      "pair": "Placement -> Examination",
+      "count": 10
+    },
+    {
+      "pair": "Placement -> Admission",
+      "count": 8
+    },
+    {
+      "pair": "Hostel -> Fees",
+      "count": 6
+    },
+    {
+      "pair": "Admission -> Fees",
+      "count": 4
+    },
+    {
+      "pair": "Hostel -> Admission",
+      "count": 3
+    }
+  ]
+}

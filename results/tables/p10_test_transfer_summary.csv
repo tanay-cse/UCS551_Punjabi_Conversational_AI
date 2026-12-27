@@ -1,0 +1,13 @@
+vectorizer,model_id,in_rep_f1,same_script_cross_f1,cross_script_f1,cross_script_zero_vec
+char_tfidf,dnn_adam_l2,0.5817,0.2954,0.0684,0.9772
+char_tfidf,dnn_adam_unreg,0.5651,0.296,0.0703,0.9772
+char_tfidf,dnn_compact_mbgd_es,0.5943,0.3893,0.0697,0.9772
+char_tfidf,ml_linear_svm,0.5831,0.3247,0.0709,0.9772
+char_tfidf,ml_logistic_regression,0.5844,0.3402,0.0709,0.9772
+char_tfidf,ml_naive_bayes,0.5831,0.2801,0.0741,0.9772
+word_tfidf,dnn_adam_l2,0.4364,0.3367,0.0698,0.9772
+word_tfidf,dnn_adam_unreg,0.4378,0.3446,0.0786,0.9772
+word_tfidf,dnn_compact_mbgd_es,0.4736,0.3687,0.0875,0.9772
+word_tfidf,ml_linear_svm,0.4968,0.3494,0.0615,0.9772
+word_tfidf,ml_logistic_regression,0.4949,0.3713,0.0615,0.9772
+word_tfidf,ml_naive_bayes,0.4297,0.3401,0.1155,0.9772

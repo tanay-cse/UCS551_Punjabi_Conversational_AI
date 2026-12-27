@@ -1,0 +1,14 @@
+model_id,family,val_macro_f1,test_macro_f1,delta_test_minus_val_f1,val_acc,test_acc
+ml_naive_bayes,Traditional ML,0.7657,0.5672,-0.1985,0.7681,0.5909
+ml_linear_svm,Traditional ML,0.7296,0.6062,-0.1234,0.7391,0.6364
+ml_logistic_regression,Traditional ML,0.7168,0.6179,-0.0989,0.7246,0.6515
+ml_knn,Traditional ML,0.7411,0.5984,-0.1427,0.7391,0.6212
+ml_decision_tree,Traditional ML,0.6686,0.6544,-0.0142,0.6812,0.6667
+ml_random_forest,Traditional ML,0.6898,0.671,-0.0188,0.6957,0.6818
+dnn_adam_unreg,Scratch NumPy DNN,0.7699,0.5906,-0.1793,0.7768,0.6242
+dnn_adam_l2,Scratch NumPy DNN,0.7451,0.6121,-0.133,0.7507,0.6424
+dnn_compact_mbgd_es,Scratch NumPy DNN,0.7353,0.6173,-0.118,0.7362,0.6485
+dnn_p6_mbgd_stable,Scratch NumPy DNN,0.727,0.5981,-0.1289,0.7304,0.6364
+dnn_p6_momentum,Scratch NumPy DNN,0.7322,0.6135,-0.1187,0.7362,0.6485
+dnn_p6_rmsprop,Scratch NumPy DNN,0.7239,0.5829,-0.141,0.7246,0.6273
+dnn_p6_adam,Scratch NumPy DNN,0.7379,0.5997,-0.1382,0.7391,0.6364

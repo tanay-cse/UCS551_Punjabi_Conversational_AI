@@ -1,0 +1,22 @@
+{
+  "phase": "P10",
+  "protocol_version": "1.0.0",
+  "unseal_timestamp": "2026-12-27T19:34:07.481895+05:30",
+  "completion_timestamp": "2026-12-27T19:42:28.711612+05:30",
+  "test_set_path": "data/splits/test_SEALED.csv",
+  "test_sha256_verified": "706554b305143d5809663343789a475dc5afbaa6d811d4c3e92ddaaee97779af",
+  "train_sha256": "da3ac8b971ab3dd27e1907c1f063ed5d5d78273e86c7a03bb385ffc46f39b0dc",
+  "val_sha256": "b57887696d46a16ae68f694adcbbfbe5d42f4d69c9bf3f32c14eb2d46588617d",
+  "n_test_utterances": 66,
+  "n_test_groups": 22,
+  "test_ai_assisted_rows": 0,
+  "train_only_fit_verified": true,
+  "zero_group_overlap_verified": true,
+  "test_used_for_tuning": false,
+  "train_plus_val_refit": false,
+  "raw_vocab_full_train": 11248,
+  "effective_feature_dim": 2000,
+  "n_models_evaluated": 13,
+  "raw_preds_sha256": "bf31664235bcc2de02436010d80111521028b3adb4462d80e07a8c52da9ba059",
+  "status": "OFFICIALLY_EVALUATED"
+}

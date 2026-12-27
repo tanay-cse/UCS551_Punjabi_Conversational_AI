@@ -1,0 +1,29 @@
+sample_id,group_id,representation,true_intent,n_principal_wrong,wrong_models,text
+S0058,G020,gurmukhi,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"ਮੈਂ ਹੋਸਟਲ ਜਾਂ ਮੈੱਸ ਦੀ ਅਣਵਰਤੀ ਫ਼ੀਸ ਵਾਪਸ ਲੈਣ ਲਈ ਅਰਜ਼ੀ ਦਿੱਤੀ ਸੀ, ਪਰ ਅਜੇ ਤੱਕ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਆਇਆ। ਇਸ ਬਾਰੇ ਮੈਂ ਕੀ ਕਰਾਂ?"
+S0059,G020,romanized,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"Main hostel ja mess di anvarti fees wapas lain layi arzi ditti si, par aje takk koi jawab nahi aaya. Is baare main ki karaan?"
+S0060,G020,code_mixed,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"Mere unused hostel te mess fee refund vich issue aa reha hai, main ki karaan?"
+S0088,G030,gurmukhi,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"ਮੇਰੇ ਡੀ.ਐਮ.ਸੀ. ਜਾਂ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਉੱਤੇ ਗ਼ਲਤੀ ਹੈ, ਇਸਨੂੰ ਠੀਕ ਕਰਵਾਉਣ ਲਈ ਕੀ ਕਰੀਏ?"
+S0089,G030,romanized,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"Mere DMC ja transcript utte galti hai, ihnu theek karwaun layi ki kariye?"
+S0226,G076,gurmukhi,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"ਪੋਰਟਲ 'ਤੇ ਗ਼ਲਤ ਰਕਮ ਦਿਖਾਈ ਦੇ ਰਹੀ ਹੈ, ਇਸਨੂੰ ਠੀਕ ਕਰਵਾਉਣ ਲਈ ਮੈਂ ਕੀ ਕਰਾਂ?"
+S0227,G076,romanized,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"Portal 'te galat rakam dikhayi de rahi hai, isnu theek karwaun layi main ki karaan?"
+S0228,G076,code_mixed,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"Portal 'te wrong amount show ho riha hai, isnu correct karwaun layi main ki karaan?"
+S0229,G077,gurmukhi,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,ਕੀ ਮੈਂ ਆਖ਼ਰੀ ਤਾਰੀਖ਼ ਵਧਾਉਣ ਲਈ ਬੇਨਤੀ ਕਰ ਸਕਦਾ ਹਾਂ ਅਤੇ ਇਸਦੇ ਲਈ ਮੈਨੂੰ ਕਿਸ ਨਾਲ ਸੰਪਰਕ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?
+S0230,G077,romanized,Fees,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,Ki main aakhri taareekh wadhaun layi benti kar sakda haan ate isde layi mainu kis naal sampark karna chahida hai?
+S0274,G092,gurmukhi,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,ਯੂਨੀਵਰਸਿਟੀ ਵਿੱਚ ਗ੍ਰੇਸ ਅੰਕ ਮਿਲਣ ਦੇ ਕੀ ਨਿਯਮ ਹਨ?
+S0275,G092,romanized,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,University vich grace ank milan de ki niyam han?
+S0276,G092,code_mixed,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,University vich grace marks milan de ki rules han?
+S0283,G095,gurmukhi,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"ਮੇਰੇ ਅੰਦਰੂਨੀ ਅੰਕਾਂ ਵਿੱਚ ਗ਼ਲਤੀ ਹੈ, ਮੈਂ ਇਸ ਬਾਰੇ ਸ਼ਿਕਾਇਤ ਕਿੱਥੇ ਕਰਾਂ?"
+S0284,G095,romanized,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"Mere androoni ankaan vich galti hai, main is baare shikaayat kitthe karaan?"
+S0285,G095,code_mixed,Examination,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,"Mere internal marks vich dispute hai, main ihdi complaint kitthe karaan?"
+S0403,G135,gurmukhi,Placement,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,ਐਪਟੀਟਿਊਡ ਟੈਸਟ ਦੀ ਸਮਾਂ-ਸਾਰਣੀ ਕਦੋਂ ਜਾਰੀ ਹੋਵੇਗੀ?
+S0404,G135,romanized,Placement,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,Aptitude test di samaan-saarni kadon jaari hovegi?
+S0405,G135,code_mixed,Placement,6,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,Aptitude test da schedule kadon jaari hovega?
+S0154,G052,gurmukhi,Admission,5,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_l2;dnn_compact_mbgd_es,ਕੀ ਮੈਂ ਆਪਣਾ ਪ੍ਰਵਾਸ ਪ੍ਰਮਾਣ-ਪੱਤਰ ਦੇਰੀ ਨਾਲ ਜਮ੍ਹਾਂ ਕਰਵਾ ਸਕਦਾ ਹਾਂ ਅਤੇ ਇਸ ਲਈ ਕੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?
+S0171,G057,code_mixed,Admission,5,ml_naive_bayes;ml_linear_svm;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,Allotted seat nu freeze ja next round vich upgrade karan da ki process hai?
+S0231,G077,code_mixed,Fees,5,ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2;dnn_compact_mbgd_es,Ki main deadline extend karan layi request kar sakda haan te ihde layi mainu kihnu contact karna chahida hai?
+S0332,G111,romanized,Hostel,5,ml_naive_bayes;ml_linear_svm;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2,Raat nu sehat vigdan 'te daaktari sahayata kitthon ate kiwen mil sakdi hai?
+S0170,G057,romanized,Admission,4,ml_naive_bayes;ml_linear_svm;dnn_adam_unreg;dnn_adam_l2,Mili hoyi seat nu pakka karan jaan agle daur vich ucchi tarjeeh layi badlan di ki prakriya hai?
+S0333,G111,code_mixed,Hostel,4,ml_naive_bayes;ml_logistic_regression;dnn_adam_unreg;dnn_adam_l2,Raat nu medical help kitthon te kiwen mil sakdi hai?
+S0169,G057,gurmukhi,Admission,2,ml_naive_bayes;dnn_adam_l2,ਮਿਲੀ ਹੋਈ ਸੀਟ ਨੂੰ ਪੱਕਾ ਕਰਨ ਜਾਂ ਅਗਲੇ ਦੌਰ ਵਿੱਚ ਉੱਚੀ ਤਰਜੀਹ ਲਈ ਬਦਲਣ ਦੀ ਕੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?
+S0291,G097,code_mixed,Examination,2,ml_naive_bayes;dnn_adam_unreg,Mera exam centre kitthe hai te main ihdi location kiwen pata kar sakda haan?
+S0057,G019,code_mixed,Fees,1,ml_naive_bayes,Je fee pay karan ton baad admission withdraw kar laiye taan refund de ki rules han?

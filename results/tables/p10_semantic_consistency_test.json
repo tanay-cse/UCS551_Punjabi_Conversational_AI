@@ -1,0 +1,74 @@
+[
+  {
+    "model_id": "ml_naive_bayes",
+    "n_groups": 22,
+    "overall_consistency_rate": 0.6818,
+    "all_three_correct_rate": 0.4545,
+    "consistent_incorrect_rate": 0.2273,
+    "partial_agreement_rate": 0.2273,
+    "all_disagree_rate": 0.0909,
+    "agree_gur_rom": 0.7727,
+    "agree_gur_cm": 0.6818,
+    "agree_rom_cm": 0.8182
+  },
+  {
+    "model_id": "ml_linear_svm",
+    "n_groups": 22,
+    "overall_consistency_rate": 0.7727,
+    "all_three_correct_rate": 0.5455,
+    "consistent_incorrect_rate": 0.2273,
+    "partial_agreement_rate": 0.1818,
+    "all_disagree_rate": 0.0455,
+    "agree_gur_rom": 0.8182,
+    "agree_gur_cm": 0.8182,
+    "agree_rom_cm": 0.8636
+  },
+  {
+    "model_id": "ml_logistic_regression",
+    "n_groups": 22,
+    "overall_consistency_rate": 0.8182,
+    "all_three_correct_rate": 0.5909,
+    "consistent_incorrect_rate": 0.2273,
+    "partial_agreement_rate": 0.0909,
+    "all_disagree_rate": 0.0909,
+    "agree_gur_rom": 0.8636,
+    "agree_gur_cm": 0.8182,
+    "agree_rom_cm": 0.8636
+  },
+  {
+    "model_id": "dnn_adam_unreg",
+    "n_groups": 22,
+    "overall_consistency_rate": 0.7364,
+    "all_three_correct_rate": 0.5455,
+    "consistent_incorrect_rate": 0.1909,
+    "partial_agreement_rate": 0.2,
+    "all_disagree_rate": 0.0637,
+    "agree_gur_rom": 0.8273,
+    "agree_gur_cm": 0.7364,
+    "agree_rom_cm": 0.8454
+  },
+  {
+    "model_id": "dnn_adam_l2",
+    "n_groups": 22,
+    "overall_consistency_rate": 0.7909,
+    "all_three_correct_rate": 0.5637,
+    "consistent_incorrect_rate": 0.2273,
+    "partial_agreement_rate": 0.1636,
+    "all_disagree_rate": 0.0455,
+    "agree_gur_rom": 0.8545,
+    "agree_gur_cm": 0.7909,
+    "agree_rom_cm": 0.8909
+  },
+  {
+    "model_id": "dnn_compact_mbgd_es",
+    "n_groups": 22,
+    "overall_consistency_rate": 0.7909,
+    "all_three_correct_rate": 0.5818,
+    "consistent_incorrect_rate": 0.2091,
+    "partial_agreement_rate": 0.1818,
+    "all_disagree_rate": 0.0273,
+    "agree_gur_rom": 0.8727,
+    "agree_gur_cm": 0.8091,
+    "agree_rom_cm": 0.8727
+  }
+]
