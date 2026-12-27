@@ -1,0 +1,32 @@
+{
+  "total_utterances": 150,
+  "proposed_provenance_counts": {
+    "independently_human_authored": 67,
+    "unresolved_provenance": 2,
+    "ai_generated_draft": 78,
+    "human_authored_with_ai_editing": 3
+  },
+  "resolution_status_counts": {
+    "VERIFIED_ORIGINAL_70_EXACT": 67,
+    "TRIAL_SIMILARITY_UNRESOLVED": 2,
+    "EXACT_MATCH_V3_AI_DRAFT": 54,
+    "EXACT_MATCH_V4_AI_REVISED_DRAFT": 24,
+    "ORIGINAL_MODIFIED_BY_V4_AI_REVISION": 3
+  },
+  "complete_3rep_human_only_groups": [
+    "G009",
+    "G010",
+    "G019",
+    "G020",
+    "G029",
+    "G030",
+    "G039",
+    "G040",
+    "G049",
+    "G050"
+  ],
+  "complete_3rep_human_only_group_count": 10,
+  "eligible_for_training_now": 0,
+  "quarantined_pending_approval_and_tos": 83,
+  "human_confirmation_required_count": 83
+}

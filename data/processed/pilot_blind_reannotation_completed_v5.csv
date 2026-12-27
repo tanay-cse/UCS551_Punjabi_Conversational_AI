@@ -1,0 +1,31 @@
+﻿blind_id,text,reannotated_intent,reannotated_representation
+BLV5_01,Saal de ant vich hostel da kamra khali karan wele clearance di ki prakriya hai?,Hostel,romanized
+BLV5_02,Late fine ton bina semester fee pay karan di deadline ki hai?,Fees,code_mixed
+BLV5_03,Bina jurmane ton samaister di fees bharan di aakhri tareekh kehri hai?,Fees,romanized
+BLV5_04,Aun valian kaimpas bhartian kadon tai kitian gayian han?,Placement,romanized
+BLV5_05,Raat nu hostal ton bahar rehan di ijazat jaan us layi paas kiven laiye?,Hostel,romanized
+BLV5_06,Admission ton baad hostel room layi online application submit kiven karni hai?,Admission,code_mixed
+BLV5_07,Campus placement layi companies ghatt ton ghatt kinni CGPA mangdiyan han?,Placement,romanized
+BLV5_08,ਇਸ ਯੂਨੀਵਰਸਿਟੀ ਡਿਗਰੀ ਲਈ ਅਪਲਾਈ ਕਰਨ ਵਾਸਤੇ ਘੱਟੋ-ਘੱਟ ਵਿਦਿਅਕ ਯੋਗਤਾ ਅਤੇ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਨੰਬਰ ਲੋੜੀਂਦੇ ਹਨ?,Admission,gurmukhi
+BLV5_09,"ਮੇਰੇ ਡੀ.ਐਮ.ਸੀ. ਜਾਂ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟ ਉੱਤੇ ਗ਼ਲਤੀ ਹੈ, ਇਸਨੂੰ ਠੀਕ ਕਰਵਾਉਣ ਲਈ ਕੀ ਕਰੀਏ?",Examination,gurmukhi
+BLV5_10,ਆਉਣ ਵਾਲੀਆਂ ਕੈਂਪਸ ਪਲੇਸਮੈਂਟ ਡਰਾਈਵਾਂ ਕਦੋਂ ਤੈਅ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ?,Placement,gurmukhi
+BLV5_11,"ਮੇਰੇ ਹੋਸਟਲ ਦੇ ਕਮਰੇ ਵਿੱਚ ਬਿਜਲੀ, ਪਾਣੀ ਜਾਂ ਫਰਨੀਚਰ ਦੀ ਕੋਈ ਦਿੱਕਤ ਹੈ, ਵਾਰਡਨ ਨੂੰ ਸ਼ਿਕਾਇਤ ਕਿਵੇਂ ਕਰੀਏ?",Hostel,gurmukhi
+BLV5_12,Ki mera entrance exam score admission layi sufficient hai?,Admission,code_mixed
+BLV5_13,"Online bhugtaan taan ho gaya par fees di raseed nahi bani, hun ki kariye?",Fees,romanized
+BLV5_14,"Mere unused hostel te mess fee refund vich issue aa reha hai, main ki karaan?",Fees,code_mixed
+BLV5_15,"Hostel mess vich breakfast, lunch te dinner di timings te rules ki han?",Hostel,code_mixed
+BLV5_16,ਸਿਖਲਾਈ ਅਤੇ ਨੌਕਰੀ ਦਿਵਾਉਣ ਵਾਲੇ ਦਫ਼ਤਰ (TPO) ਵਿੱਚ ਨਾਮ ਕਿਵੇਂ ਦਰਜ ਕਰਵਾਈਏ?,Placement,gurmukhi
+BLV5_17,Paas hon ton baad provisional degree certificate layi apply kiwen karna hai?,Examination,code_mixed
+BLV5_18,Uttar pattar de mur mulankan jaan mur jaanch layi arzi kiven deyiye?,Admission,romanized
+BLV5_19,"Mera company placement offer letter delay ho reha hai, ki TPO is vich help kar sakda hai?",Placement,code_mixed
+BLV5_20,ਸ਼ਾਮ ਨੂੰ ਹੋਸਟਲ ਦਾ ਦਰਵਾਜ਼ਾ ਬੰਦ ਹੋਣ ਜਾਂ ਕਰਫਿਊ ਦਾ ਕੀ ਸਮਾਂ ਹੈ?,Hostel,gurmukhi
+BLV5_21,Nave vidyarthi vajon dakhle di arzi jama karaun di aakhri tareekh ki hai?,Admission,romanized
+BLV5_22,Ki pravesh pariksha vich mere eh ank daakhle layi yog hon vaaste kafi han?,Admission,romanized
+BLV5_23,"Mere Detailed Marks Card (DMC) ya transcript vich mistake hai, eh correct kiwen hove?",Examination,code_mixed
+BLV5_24,"ਮੈਂ ਹੋਸਟਲ ਜਾਂ ਮੈੱਸ ਦੀ ਅਣਵਰਤੀ ਫ਼ੀਸ ਵਾਪਸ ਲੈਣ ਲਈ ਅਰਜ਼ੀ ਦਿੱਤੀ ਸੀ, ਪਰ ਅਜੇ ਤੱਕ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਆਇਆ। ਇਸ ਬਾਰੇ ਮੈਂ ਕੀ ਕਰਾਂ?",Fees,gurmukhi
+BLV5_25,ਯੋਗ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਕਿਹੜੇ ਵਜ਼ੀਫ਼ੇ ਜਾਂ ਫ਼ੀਸ ਵਿੱਚ ਛੋਟਾਂ ਮਿਲਦੀਆਂ ਹਨ?,Admission,gurmukhi
+BLV5_26,Counselling ton baad seat allotment status kiven check kariye?,Admission,code_mixed
+BLV5_27,Campus placement layi companies di minimum CGPA requirement ki hundi hai?,Placement,code_mixed
+BLV5_28,ਕੀ ਫੇਲ੍ਹ ਹੋਏ ਵਿਸ਼ੇ ਲਈ ਸਪਲੀਮੈਂਟਰੀ ਪੇਪਰ ਦਿੱਤਾ ਜਾ ਸਕਦਾ ਹੈ?,Examination,gurmukhi
+BLV5_29,Final semester de exams di date sheet kadon release hovegi?,Examination,romanized
+BLV5_30,ਆਨਲਾਈਨ ਪੋਰਟਲ 'ਤੇ ਰਜਿਸਟਰ ਕਰਕੇ ਦਾਖ਼ਲਾ ਫਾਰਮ ਕਿਵੇਂ ਭਰਨਾ ਹੈ?,Admission,gurmukhi

@@ -1,0 +1,126 @@
+{
+  "rows": 50,
+  "groups": 50,
+  "intent_groups": {
+    "Admission": 10,
+    "Fees": 10,
+    "Examination": 10,
+    "Hostel": 10,
+    "Placement": 10
+  },
+  "populated": {
+    "gurmukhi_text": 50,
+    "romanized_text": 50,
+    "code_mixed_text": 50
+  },
+  "bad_family_ids": [],
+  "original70_preserved_exact": 67,
+  "original70_changed": [
+    {
+      "group_id": "G005",
+      "representation": "romanized",
+      "original": "Admission verification layi kehde original documents naal le ke aune painde han?",
+      "revised": "Dakhle di padtaal layi kehde asli dastavez naal lai ke aune painde han?"
+    },
+    {
+      "group_id": "G007",
+      "representation": "gurmukhi",
+      "original": "ਐਡਮਿਸ਼ਨ ਕਾਊਂਸਲਿੰਗ ਦਾ ਅਗਲਾ ਰਾਊਂਡ ਕਦੋਂ ਹੋਵੇਗਾ?",
+      "revised": "ਦਾਖ਼ਲੇ ਦੀ ਕਾਊਂਸਲਿੰਗ ਦੀ ਅਗਲੀ ਵਾਰੀ ਕਦੋਂ ਹੋਵੇਗੀ?"
+    },
+    {
+      "group_id": "G008",
+      "representation": "romanized",
+      "original": "Counseling ton baad ih kiwen check kariye ki seat allot ho gayi hai ya nahi?",
+      "revised": "Kaunsling ton baad kiven pata laggega ki seet mil gayi hai jaan nahi?"
+    }
+  ],
+  "new_fields": 80,
+  "new_fields_similar_to_ai_trials_gte_0.5": [
+    {
+      "group_id": "G001",
+      "rep": "romanized",
+      "text": "Is university degree layi apply karan vaaste ghatt-o-ghatt vidiyak yogyata ate kinne pratishat number lodinde han?",
+      "trial_file": "p1b_rewrite_trial_v1.csv",
+      "trial_id": "CAND_T01",
+      "trial_text": "Is vishavvidyala di degree layi arzi den vaaste ghatto-ghat vidyak yogta ate kinne pratishat number chahide han?",
+      "cosine": 0.605
+    },
+    {
+      "group_id": "G001",
+      "rep": "code_mixed",
+      "text": "Is university degree layi apply karan vaaste minimum educational qualification te kinne percentage marks chahide han?",
+      "trial_file": "p1b_rewrite_trial_v1.csv",
+      "trial_id": "CAND_T02",
+      "trial_text": "Is university degree layi apply karan vaaste minimum qualification ate kinne percentage marks chahide han?",
+      "cosine": 0.9
+    },
+    {
+      "group_id": "G002",
+      "rep": "gurmukhi",
+      "text": "ਕੀ ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਮੇਰੇ ਇਹ ਅੰਕ ਦਾਖ਼ਲੇ ਲਈ ਕਾਫ਼ੀ ਹਨ?",
+      "trial_file": "p1b_rewrite_trial_v1.csv",
+      "trial_id": "CAND_T03",
+      "trial_text": "ਕੀ ਦਾਖਲਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਮੇਰੇ ਇਹ ਅੰਕ ਦਾਖਲੇ ਲਈ ਯੋਗ ਹੋਣ ਵਾਸਤੇ ਕਾਫੀ ਹਨ?",
+      "cosine": 0.63
+    },
+    {
+      "group_id": "G002",
+      "rep": "code_mixed",
+      "text": "Ki mera entrance exam score admission layi sufficient hai?",
+      "trial_file": "p1b_rewrite_trial_v1.csv",
+      "trial_id": "CAND_T04",
+      "trial_text": "Mera entrance exam score admission eligibility qualify karan layi kafi hai ki nahi?",
+      "cosine": 0.571
+    },
+    {
+      "group_id": "G003",
+      "rep": "gurmukhi",
+      "text": "ਨਵੇਂ ਵਿਦਿਆਰਥੀ ਵਜੋਂ ਦਾਖ਼ਲੇ ਦੀ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਕਰਾਉਣ ਦੀ ਆਖਰੀ ਤਾਰੀਖ ਕੀ ਹੈ?",
+      "trial_file": "p1b_rewrite_trial_v1.csv",
+      "trial_id": "CAND_T05",
+      "trial_text": "ਨਵੇਂ ਵਿਦਿਆਰਥੀ ਦੇ ਦਾਖਲੇ ਦੀ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਆਖਰੀ ਤਾਰੀਖ ਕੀ ਹੈ?",
+      "cosine": 0.773
+    },
+    {
+      "group_id": "G003",
+      "rep": "romanized",
+      "text": "Nave vidyarthi vajon dakhle di arzi jama karaun di aakhri tareekh ki hai?",
+      "trial_file": "p1b_rewrite_trial_v1.csv",
+      "trial_id": "CAND_T06",
+      "trial_text": "Nave vidyarthi de daakhle di arzi jama karan di aakhri tareekh ki hai?",
+      "cosine": 0.835
+    }
+  ],
+  "trial_groups_covered": [
+    "G001",
+    "G002",
+    "G003"
+  ],
+  "qa_v2_flags": [
+    {
+      "group_id": "G020",
+      "rep": "gurmukhi",
+      "text": "ਮੈਂ ਹੋਸਟਲ ਜਾਂ ਮੈੱਸ ਦੀ ਅਣਵਰਤੀ ਫ਼ੀਸ ਵਾਪਸ ਲੈਣ ਲਈ ਅਰਜ਼ੀ ਦਿੱਤੀ ਸੀ, ਪਰ ਅਜੇ ਤੱਕ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਆਇਆ। ਇਸ ਬਾਰੇ ਮੈਂ ਕੀ ਕਰਾਂ?",
+      "flags": [
+        "devanagari_contamination(1)"
+      ],
+      "origin": "original70"
+    }
+  ],
+  "exact_or_normalized_duplicates": [
+    [
+      [
+        "G021",
+        "romanized"
+      ],
+      [
+        "G021",
+        "code_mixed"
+      ]
+    ]
+  ],
+  "near_duplicates_gt_0.85_cross_group_same_rep": [],
+  "frequent_openings_ge_5": {},
+  "triplet_length_outliers": []
+}

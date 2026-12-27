@@ -1,0 +1,249 @@
+{
+  "assessment_type": "intra_annotator_consistency",
+  "source_candidate": "pilot_review_candidate_v4.csv",
+  "sampling_seed": 42,
+  "cooling_off_target_hours": 24,
+  "status": "PREPARED_AWAITING_24H_COOLING_OFF_AND_HUMAN_REANNOTATION",
+  "items": {
+    "BLIND_01": {
+      "sample_id": "S0010",
+      "group_id": "G004",
+      "orig_intent": "Admission",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_02": {
+      "sample_id": "S0098",
+      "group_id": "G033",
+      "orig_intent": "Hostel",
+      "orig_representation": "romanized",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_human_edited"
+    },
+    "BLIND_03": {
+      "sample_id": "S0071",
+      "group_id": "G024",
+      "orig_intent": "Examination",
+      "orig_representation": "romanized",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_04": {
+      "sample_id": "S0103",
+      "group_id": "G035",
+      "orig_intent": "Hostel",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_unedited"
+    },
+    "BLIND_05": {
+      "sample_id": "S0082",
+      "group_id": "G028",
+      "orig_intent": "Examination",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_human_edited"
+    },
+    "BLIND_06": {
+      "sample_id": "S0063",
+      "group_id": "G021",
+      "orig_intent": "Examination",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_human_edited"
+    },
+    "BLIND_07": {
+      "sample_id": "S0057",
+      "group_id": "G019",
+      "orig_intent": "Fees",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_08": {
+      "sample_id": "S0055",
+      "group_id": "G019",
+      "orig_intent": "Fees",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_09": {
+      "sample_id": "S0120",
+      "group_id": "G040",
+      "orig_intent": "Hostel",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_10": {
+      "sample_id": "S0118",
+      "group_id": "G040",
+      "orig_intent": "Hostel",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_11": {
+      "sample_id": "S0122",
+      "group_id": "G041",
+      "orig_intent": "Placement",
+      "orig_representation": "romanized",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_human_edited"
+    },
+    "BLIND_12": {
+      "sample_id": "S0132",
+      "group_id": "G044",
+      "orig_intent": "Placement",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_13": {
+      "sample_id": "S0130",
+      "group_id": "G044",
+      "orig_intent": "Placement",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_unedited"
+    },
+    "BLIND_14": {
+      "sample_id": "S0011",
+      "group_id": "G004",
+      "orig_intent": "Admission",
+      "orig_representation": "romanized",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_human_edited"
+    },
+    "BLIND_15": {
+      "sample_id": "S0076",
+      "group_id": "G026",
+      "orig_intent": "Examination",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_16": {
+      "sample_id": "S0033",
+      "group_id": "G011",
+      "orig_intent": "Fees",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_17": {
+      "sample_id": "S0024",
+      "group_id": "G008",
+      "orig_intent": "Admission",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_unedited"
+    },
+    "BLIND_18": {
+      "sample_id": "S0052",
+      "group_id": "G018",
+      "orig_intent": "Fees",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_19": {
+      "sample_id": "S0095",
+      "group_id": "G032",
+      "orig_intent": "Hostel",
+      "orig_representation": "romanized",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_20": {
+      "sample_id": "S0050",
+      "group_id": "G017",
+      "orig_intent": "Fees",
+      "orig_representation": "romanized",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_unedited"
+    },
+    "BLIND_21": {
+      "sample_id": "S0017",
+      "group_id": "G006",
+      "orig_intent": "Admission",
+      "orig_representation": "romanized",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_unedited"
+    },
+    "BLIND_22": {
+      "sample_id": "S0133",
+      "group_id": "G045",
+      "orig_intent": "Placement",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_23": {
+      "sample_id": "S0144",
+      "group_id": "G048",
+      "orig_intent": "Placement",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_24": {
+      "sample_id": "S0081",
+      "group_id": "G027",
+      "orig_intent": "Examination",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_unedited"
+    },
+    "BLIND_25": {
+      "sample_id": "S0059",
+      "group_id": "G020",
+      "orig_intent": "Fees",
+      "orig_representation": "romanized",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_26": {
+      "sample_id": "S0146",
+      "group_id": "G049",
+      "orig_intent": "Placement",
+      "orig_representation": "romanized",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    },
+    "BLIND_27": {
+      "sample_id": "S0093",
+      "group_id": "G031",
+      "orig_intent": "Hostel",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_human_edited"
+    },
+    "BLIND_28": {
+      "sample_id": "S0022",
+      "group_id": "G008",
+      "orig_intent": "Admission",
+      "orig_representation": "gurmukhi",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_unedited"
+    },
+    "BLIND_29": {
+      "sample_id": "S0062",
+      "group_id": "G021",
+      "orig_intent": "Examination",
+      "orig_representation": "romanized",
+      "ai_assisted": "True",
+      "generation_method": "ai_rewrite_human_edited"
+    },
+    "BLIND_30": {
+      "sample_id": "S0018",
+      "group_id": "G006",
+      "orig_intent": "Admission",
+      "orig_representation": "code_mixed",
+      "ai_assisted": "False",
+      "generation_method": "human_independent"
+    }
+  }
+}
